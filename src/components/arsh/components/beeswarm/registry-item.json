@@ -1,0 +1,36 @@
+{
+  "builtFrom": [],
+  "categories": [
+    "components"
+  ],
+  "dependencies": [
+    "motion"
+  ],
+  "description": "Every item as a dot, packed without overlap along one axis, flowing to its new place when the metric or rows change, with a brush to select a range.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "beeswarm",
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "range-histogram-slider",
+    "data-grid",
+    "bar-chart",
+    "brush-chart"
+  ],
+  "tags": [
+    "data",
+    "chart",
+    "beeswarm",
+    "swarm-plot",
+    "dot-plot",
+    "brush",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "tier": "pro",
+  "title": "Beeswarm",
+  "type": "registry:ui"
+}

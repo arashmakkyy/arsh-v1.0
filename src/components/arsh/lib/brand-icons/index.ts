@@ -34,3 +34,8 @@ export { XLogo } from "./x";
 export { VercelLogo } from "./vercel";
 export { ZendeskLogo } from "./zendesk";
 export { GoogleSheetsLogo } from "./google-sheets";
+export { PostgresLogo } from "./postgres";
+export { VisaLogo } from "./visa";
+export { MastercardLogo } from "./mastercard";
+export { AmexLogo } from "./amex";
+export { DiscoverLogo } from "./discover";

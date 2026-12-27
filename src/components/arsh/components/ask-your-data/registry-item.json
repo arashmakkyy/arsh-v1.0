@@ -1,0 +1,44 @@
+{
+  "builtFrom": [],
+  "categories": [
+    "components"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "description": "A natural language to chart card: you ask a question, PostgreSQL streams into a collapsible, syntax highlighted panel, the query runs with a rolling row count, and the answer builds as stacked bars, lines or a table, with a one line insight streamed in underneath.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "ask-your-data",
+  "registryDependencies": [
+    "arsh-brand-icons",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "bar-chart",
+    "line-chart",
+    "tool-call"
+  ],
+  "tags": [
+    "ai",
+    "ask-your-data",
+    "text-to-sql",
+    "natural-language-query",
+    "ai-analytics",
+    "chart",
+    "postgresql",
+    "sql-generation",
+    "stacked-bar-chart",
+    "line-chart",
+    "data-table",
+    "insight",
+    "i18n",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "tier": "pro",
+  "title": "Ask Your Data",
+  "type": "registry:ui"
+}
