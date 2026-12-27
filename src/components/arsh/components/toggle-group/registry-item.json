@@ -1,0 +1,28 @@
+{
+  "name": "toggle-group",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Toggle Group",
+  "description": "A row of toggle buttons. In single mode one pressed fill glides from option to option; in multiple mode each fill fades in on its own and neighbours that are both on join into one shape.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "toggle",
+    "group",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

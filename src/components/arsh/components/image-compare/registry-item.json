@@ -1,0 +1,29 @@
+{
+  "name": "image-compare",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Image Compare",
+  "description": "A before and after image comparison slider with a draggable handle and keyboard control.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "image",
+    "compare",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

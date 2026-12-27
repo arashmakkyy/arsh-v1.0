@@ -1,0 +1,31 @@
+{
+  "name": "avatar-group",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Avatar Group",
+  "description": "An overlapping avatar group with a rolling overflow count for extra members.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "avatar",
+    "group",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "avatar"
+  ],
+  "entry": "index.ts"
+}

@@ -1,0 +1,16 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  root: "arsh-tabs-root [position:relative]",
+  listShell: "arsh-tabs-listShell [position:relative] [display:inline-flex] [max-width:100%] [min-width:0] [align-items:center] [isolation:isolate] [border:1px_solid_var(--border)] [border-radius:var(--radius-control)] [background:var(--surface-muted)]",
+  viewport: "arsh-tabs-viewport [min-width:0] [overflow-x:auto] [border-radius:inherit] [scrollbar-width:none] [&::-webkit-scrollbar]:[display:none] [.arsh-tabs-listShell[data-left=true]_&]:[mask-image:linear-gradient(to_right,transparent,black_35px,black)] [.arsh-tabs-listShell[data-right=true]_&]:[mask-image:linear-gradient(to_right,black,black_calc(100%_-_35px),transparent)] [.arsh-tabs-listShell[data-left=true][data-right=true]_&]:[mask-image:linear-gradient(to_right,transparent,black_35px,black_calc(100%_-_35px),transparent)]",
+  list: "arsh-tabs-list [isolation:isolate] [display:inline-flex] [width:max-content] [align-items:center] [gap:var(--space-1)] [padding:var(--space-1)]",
+  scrollButton: "arsh-tabs-scrollButton [position:absolute] [z-index:2] [top:0] [bottom:0] [display:grid] [width:33px] [place-items:center] [border:0] [background:var(--surface-muted)] [color:var(--foreground)] [&:disabled]:[opacity:0] [&:disabled]:[pointer-events:none] [&:focus-visible]:[--focus-outline-offset:-3px]",
+  scrollLeft: "arsh-tabs-scrollLeft [inset-inline-start:0] [border-start-start-radius:var(--radius-control)] [border-start-end-radius:0] [border-end-end-radius:0] [border-end-start-radius:var(--radius-control)]",
+  scrollRight: "arsh-tabs-scrollRight [inset-inline-end:0] [border-start-start-radius:0] [border-start-end-radius:var(--radius-control)] [border-end-end-radius:var(--radius-control)] [border-end-start-radius:0]",
+  trigger: "arsh-tabs-trigger [position:relative] [-webkit-tap-highlight-color:transparent] [display:inline-grid] [min-width:5.5rem] [place-items:center] [flex:0_0_auto] [min-height:var(--control-height-sm)] [border:0] [border-radius:calc(var(--radius-control)_-_3px)] [padding-block:0] [padding-inline:var(--space-3)] [background:transparent] [color:var(--text-muted)] [font:inherit] [font-size:var(--text-sm)] [font-weight:500] [white-space:nowrap] [cursor:pointer] [transition:color_var(--duration-fast)_var(--ease-standard)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover]:[color:var(--foreground)] [&:active]:[color:var(--foreground)] [&[data-state=active]]:[color:var(--accent-strong)] [&:disabled]:[cursor:not-allowed] [&:disabled]:[opacity:.5] motion-reduce:[transition:none]",
+  selection: "arsh-tabs-selection [position:absolute] [z-index:-1] [inset:0] [border:1px_solid_var(--border)] [border-radius:inherit] [background:var(--surface)] [box-shadow:var(--shadow-resting)] [will-change:transform]",
+  triggerLabel: "arsh-tabs-triggerLabel [position:relative] [z-index:1]",
+  content: "arsh-tabs-content [margin-top:var(--space-4)] [color:var(--text-secondary)] [font-size:var(--text-sm)] [line-height:var(--leading-body)] [&[data-motion-pop-id]]:[margin-top:0] [&[data-state=inactive]]:[pointer-events:none] [&:focus-visible]:[--focus-outline-offset:3px] [&:focus-visible]:[border-radius:var(--radius-control)]",
+};
+
+export default styles;

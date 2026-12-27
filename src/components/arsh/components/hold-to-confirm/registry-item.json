@@ -1,0 +1,30 @@
+{
+  "name": "hold-to-confirm",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Hold To Confirm",
+  "description": "A button that commits only after it is held, for destructive or hard to undo actions where a stray tap must not count.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "hold",
+    "to",
+    "confirm",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

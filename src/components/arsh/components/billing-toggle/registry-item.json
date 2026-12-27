@@ -1,0 +1,31 @@
+{
+  "name": "billing-toggle",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Billing Toggle",
+  "description": "A monthly and annual billing toggle whose thumb glides between periods.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "billing",
+    "toggle",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "animated-counter",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "animated-counter"
+  ],
+  "entry": "index.ts"
+}

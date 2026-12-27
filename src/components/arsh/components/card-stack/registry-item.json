@@ -1,0 +1,29 @@
+{
+  "name": "card-stack",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Card Stack",
+  "description": "A deck of cards reviewed one at a time: drag or flick the top card left or right, or use the buttons and arrow keys.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "card",
+    "stack",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

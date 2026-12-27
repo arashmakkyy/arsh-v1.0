@@ -1,0 +1,29 @@
+{
+  "name": "logo-marquee",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Logo Marquee",
+  "description": "An auto-scrolling logo marquee with seamless looping, color or monochrome marks, and edge fades.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "logo",
+    "marquee",
+    "rtl",
+    "dark-mode"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "related": [
+    "button"
+  ],
+  "entry": "index.ts"
+}

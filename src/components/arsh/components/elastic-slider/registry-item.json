@@ -1,0 +1,28 @@
+{
+  "name": "elastic-slider",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Elastic Slider",
+  "description": "A single-value slider with elastic rubber-band travel past its limits.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "elastic",
+    "slider",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

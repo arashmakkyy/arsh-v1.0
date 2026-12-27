@@ -1,0 +1,28 @@
+{
+  "name": "wave-text",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Wave Text",
+  "description": "Text whose letters ride a travelling wave. Hovering sends a ripple out from the letter under the pointer and a sweep can run when the text scrolls into view.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "wave",
+    "text",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "kbd",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Kbd",
+  "description": "A keyboard key cap that renders shortcut combinations with platform-aware key names.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "kbd",
+    "rtl",
+    "dark-mode"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "tailwind-merge"
+  ],
+  "registryDependencies": [],
+  "related": [],
+  "entry": "index.ts"
+}

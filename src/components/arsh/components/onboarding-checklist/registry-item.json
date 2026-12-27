@@ -1,0 +1,29 @@
+{
+  "name": "onboarding-checklist",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Onboarding Checklist",
+  "description": "A getting started checklist for a new account or workspace. The ring and count follow every check, finished steps strike through and fold into a completed row that opens again, and the next step opens and takes focus.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "onboarding",
+    "checklist",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

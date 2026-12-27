@@ -1,0 +1,6 @@
+@keyframes arsh-dialog-overlay-in {from { opacity: 0; } }
+@keyframes arsh-dialog-overlay-out {to { opacity: 0; } }
+@keyframes arsh-dialog-content-fade-in {from { opacity: 0; } }
+@keyframes arsh-dialog-content-rise-in {from { transform: translateY(8px) scale(.96); } }
+@keyframes arsh-dialog-content-out {to { opacity: 0; transform: translateY(4px) scale(.98); } }
+@keyframes arsh-dialog-content-fade-out {to { opacity: 0; } }

@@ -1,0 +1,30 @@
+{
+  "name": "metric-card",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Metric Card",
+  "description": "A metric card with a label, rolling value, change indicator, and context line.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "metric",
+    "card",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "animated-counter",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "animated-counter"
+  ],
+  "entry": "index.ts"
+}

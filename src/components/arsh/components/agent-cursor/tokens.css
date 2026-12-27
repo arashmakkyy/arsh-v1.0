@@ -1,0 +1,45 @@
+/* Agent cursor: scoped keyframes and text marks. Everything is scoped under .arsh-agent-cursor. */
+
+@keyframes arsh-agent-cursor-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes arsh-agent-cursor-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(2px, 1px, 0);
+  }
+}
+
+.arsh-agent-cursor .arsh-agent-cursor-spin {
+  animation: arsh-agent-cursor-spin 0.9s linear infinite;
+}
+
+.arsh-agent-cursor .arsh-agent-cursor-drift {
+  animation: arsh-agent-cursor-drift 3.4s ease-in-out infinite;
+}
+
+.arsh-agent-cursor .arsh-agent-cursor-flag {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--arsh-agent-color, var(--danger));
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+.arsh-agent-cursor[data-inview="false"] .arsh-agent-cursor-spin,
+.arsh-agent-cursor[data-inview="false"] .arsh-agent-cursor-drift {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arsh-agent-cursor .arsh-agent-cursor-spin,
+  .arsh-agent-cursor .arsh-agent-cursor-drift {
+    animation: none;
+  }
+}

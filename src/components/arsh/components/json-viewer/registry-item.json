@@ -1,0 +1,29 @@
+{
+  "name": "json-viewer",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Json Viewer",
+  "description": "A collapsible JSON tree viewer with syntax coloring, search, expand and collapse controls, and copy.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "json",
+    "viewer",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

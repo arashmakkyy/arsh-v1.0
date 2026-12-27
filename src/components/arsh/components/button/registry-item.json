@@ -1,0 +1,27 @@
+{
+  "name": "button",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Button",
+  "description": "A button with variants, sizes, icons, loading state, and press-scale motion.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "button",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

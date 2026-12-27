@@ -1,0 +1,36 @@
+{
+  "name": "login-centered",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Login Centered",
+  "description": "A centered passwordless login and signup card with email code, passkey, single sign-on options, and terms links.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "login",
+    "centered",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "input",
+    "otp-input",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button",
+    "input",
+    "otp-input"
+  ],
+  "entry": "index.ts"
+}

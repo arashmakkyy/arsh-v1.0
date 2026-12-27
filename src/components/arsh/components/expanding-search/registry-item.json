@@ -1,0 +1,29 @@
+{
+  "name": "expanding-search",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Expanding Search",
+  "description": "A search that waits as an icon button until it is needed. Use it in headers and toolbars where a full field would crowd the layout.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "expanding",
+    "search",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

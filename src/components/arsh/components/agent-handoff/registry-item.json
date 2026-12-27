@@ -1,0 +1,36 @@
+{
+  "name": "agent-handoff",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Agent Handoff",
+  "description": "A support conversation where an AI assistant hands off to a person, with a summary card, a step timeline and a built-in simulation.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "ai",
+    "support",
+    "chat",
+    "handoff",
+    "human-escalation",
+    "timeline",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "chat-thread",
+    "avatar"
+  ],
+  "entry": "index.ts"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "badge",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Badge",
+  "description": "A compact badge label with semantic tones, an optional dot or icon, and animated text swaps.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "badge",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

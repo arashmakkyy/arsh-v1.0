@@ -1,0 +1,38 @@
+{
+  "name": "contact-section",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Contact Section",
+  "description": "A contact section in three layouts: a validated form whose card springs into a confirmation, a list of support channels whose detail panel morphs to each channel, and office cards with live local times and open status.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "contact",
+    "section",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "copy-button",
+    "input",
+    "textarea",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button",
+    "copy-button",
+    "input",
+    "textarea"
+  ],
+  "entry": "index.ts"
+}

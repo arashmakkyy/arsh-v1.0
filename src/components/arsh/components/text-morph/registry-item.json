@@ -1,0 +1,27 @@
+{
+  "name": "text-morph",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Text Morph",
+  "description": "A text transition that morphs one short label into the next in place.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "text",
+    "morph",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "sortable-data-table",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Sortable Data Table",
+  "description": "A production-ready component with Tailwind CSS v4 styling, native RTL support, dual dark mode, and Arsh UI design tokens.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "sortable",
+    "data",
+    "table",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

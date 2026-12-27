@@ -1,0 +1,30 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  block: "arsh-code-block-block [width:100%] [min-width:0] [max-width:100%] [overflow:hidden] [border:1px_solid_var(--border)] [border-radius:var(--radius-panel)] [background:var(--surface)]",
+  header: "arsh-code-block-header [display:flex] [min-height:calc(var(--control-height-sm)_+_16px)] [align-items:center] [justify-content:space-between] [gap:var(--space-3)] [border-bottom:1px_solid_var(--border-subtle)] [padding-block:var(--space-2)_var(--space-2)] [padding-inline:var(--space-4)_var(--space-3)] [background:var(--surface-raised)] [@media(max-width:420px)]:[padding-inline-start:var(--space-3)] [@media(max-width:420px)]:[&_button]:[width:var(--control-height-sm)] [@media(max-width:420px)]:[&_button]:[padding-inline:0] [@media(max-width:420px)]:[&_button_>_span:last-of-type]:[display:none]",
+  file: "arsh-code-block-file [display:flex] [min-width:0] [align-items:baseline] [gap:var(--space-2)] [color:var(--text-secondary)] [font-family:var(--font-body)] [font-size:var(--text-sm)] [font-weight:500] [letter-spacing:var(--tracking-body)] [line-height:var(--leading-body)] [&_>_svg]:[flex:none] [&_>_svg]:[align-self:center] [&_>_svg]:[color:var(--text-muted)]",
+  filename: "arsh-code-block-filename [position:relative] [min-width:0] [overflow:hidden] [color:var(--foreground)]",
+  swap: "arsh-code-block-swap [display:inline-grid] [min-width:0] [white-space:nowrap] [&_>_span]:[grid-area:1_/_1] [&_>_span]:[min-width:0]",
+  swapStack: "arsh-code-block-swapStack [&_>_span]:[grid-area:1_/_1] [&_>_span]:[min-width:0] [display:grid] [min-width:0]",
+  swapText: "arsh-code-block-swapText [display:block] [overflow:hidden] [text-overflow:ellipsis]",
+  reserve: "arsh-code-block-reserve [visibility:hidden]",
+  sizer: "arsh-code-block-sizer [position:absolute] [top:0] [inset-inline-start:0] [white-space:nowrap] [visibility:hidden] [pointer-events:none]",
+  srOnly: "arsh-code-block-srOnly [position:absolute] [width:1px] [height:1px] [overflow:hidden] [clip:rect(0_0_0_0)] [white-space:nowrap]",
+  language: 'arsh-code-block-language [flex:none] [color:var(--text-muted)] [font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace] [font-size:var(--text-xs)] [font-weight:400] [&::before]:[content:"·"] [&::before]:[margin-inline-end:var(--space-2)] [&::before]:[color:var(--border-strong)]',
+  viewport: "arsh-code-block-viewport [--code-collapsed:calc(var(--code-lines,0)_*_var(--text-sm)_*_1.7_+_var(--space-5)_*_2)] [overflow:hidden] [@media(max-width:420px)]:[--code-collapsed:calc(var(--code-lines,0)_*_var(--text-xs)_*_1.7_+_var(--space-4)_*_2)]",
+  pre: 'arsh-code-block-pre [position:relative] [overflow:auto] [margin:0] [padding:var(--space-5)] [color:var(--foreground)] [font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation_Mono",monospace] [font-size:var(--text-sm)] [font-variant-ligatures:none] [line-height:1.7] [tab-size:2] [white-space:pre] [@media(max-width:420px)]:[padding:var(--space-4)] [@media(max-width:420px)]:[font-size:var(--text-xs)]',
+  code: "arsh-code-block-code [display:block]",
+  expand: "arsh-code-block-expand [display:flex] [width:100%] [min-height:var(--control-height-md)] [align-items:center] [justify-content:center] [gap:var(--space-2)] [border:0] [border-top:1px_solid_var(--border-subtle)] [padding-block:0] [padding-inline:var(--space-4)] [background:var(--surface-raised)] [color:var(--text-secondary)] [font:inherit] [font-size:var(--text-sm)] [font-weight:500] [cursor:pointer] [transition:color_var(--duration-fast)_var(--ease-standard),background-color_var(--duration-fast)_var(--ease-standard)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover]:[background:var(--surface-muted)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover]:[color:var(--foreground)] motion-reduce:[transition:none]",
+  chevron: "arsh-code-block-chevron [display:grid] [flex:none] [place-items:center] [color:var(--text-muted)] [@media(hover:hover)_and_(pointer:fine)]:[.arsh-code-block-expand:hover_&]:[color:var(--foreground)]",
+  comment: "arsh-code-block-comment [color:var(--text-muted)] [font-style:italic]",
+  string: "arsh-code-block-string [color:oklch(46%_.13_150)] dark:[color:oklch(77%_.15_150)]",
+  number: "arsh-code-block-number [color:oklch(50%_.14_55)] dark:[color:oklch(80%_.14_75)]",
+  keyword: "arsh-code-block-keyword [color:oklch(48%_.15_285)] dark:[color:oklch(78%_.16_285)]",
+  type: "arsh-code-block-type [color:oklch(46%_.13_230)] dark:[color:oklch(79%_.13_230)]",
+  function: "arsh-code-block-function [color:oklch(43%_.12_25)] dark:[color:oklch(80%_.13_25)]",
+  property: "arsh-code-block-property [color:oklch(44%_.12_85)] dark:[color:oklch(79%_.12_85)]",
+  tag: "arsh-code-block-tag [color:oklch(46%_.13_230)] dark:[color:oklch(79%_.13_230)]",
+  punctuation: "arsh-code-block-punctuation [color:var(--text-secondary)]",
+};
+
+export default styles;

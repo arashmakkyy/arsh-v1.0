@@ -1,0 +1,27 @@
+{
+  "name": "textarea",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Textarea",
+  "description": "A textarea with description and error states and an optional animated character count.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "textarea",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

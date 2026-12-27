@@ -1,0 +1,27 @@
+{
+  "name": "calendar",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Calendar",
+  "description": "A month calendar with a horizontally sliding month strip, single or range selection, and keyboard navigation.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "calendar",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

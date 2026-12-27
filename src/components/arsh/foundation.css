@@ -1,0 +1,259 @@
+/*
+ * Arsh UI Foundation — Complete OKLCH Design Tokens
+ *
+ * Uses standard raw semantic variable names (--background, --surface, --foreground,
+ * --border, --accent, --control-*, --series-*, --tone-*, --radius-*, --space-*, --text-*)
+ * so every @arsh component integrates seamlessly with host apps and shadcn themes.
+ *
+ * Arsh improvements:
+ * - Supports BOTH `.dark` (Tailwind/shadcn) and `[data-theme="dark"]` simultaneously.
+ * - Zero global element resets (never mutates html, body, #root, or global focus).
+ * - Full 8-accent preset matrix via `data-accent="..."` tuned for both light and dark.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* ── 12-step neutral scale ─────────────────────────────────────────── */
+  --neutral-0: oklch(100% 0 0);
+  --neutral-1: oklch(99% 0 0);
+  --neutral-2: oklch(97.8% 0 0);
+  --neutral-3: oklch(95.8% 0 0);
+  --neutral-4: oklch(91.5% 0 0);
+  --neutral-5: oklch(84% 0 0);
+  --neutral-6: oklch(72% 0 0);
+  --neutral-7: oklch(59% 0 0);
+  --neutral-8: oklch(46% 0 0);
+  --neutral-9: oklch(34% 0 0);
+  --neutral-10: oklch(23% 0 0);
+  --neutral-11: oklch(15% 0 0);
+
+  /* ── Core surfaces & ink ───────────────────────────────────────────── */
+  --background: var(--neutral-0);
+  --surface: var(--neutral-0);
+  --surface-raised: var(--neutral-0);
+  --surface-muted: var(--neutral-2);
+  --foreground: var(--neutral-11);
+  --text-secondary: var(--neutral-8);
+  --text-muted: var(--neutral-7);
+
+  /* ── Hairline borders ──────────────────────────────────────────────── */
+  --border: oklch(93.5% 0 0);
+  --border-subtle: oklch(96.5% 0 0);
+  --border-strong: oklch(82% 0 0);
+
+  /* ── Accent (neutral default) ──────────────────────────────────────── */
+  --accent: oklch(33% 0 0);
+  --accent-strong: oklch(24% 0 0);
+  --accent-subtle: oklch(33% 0 0 / 0.1);
+  --accent-foreground: var(--background);
+
+  /* ── Selection controls (switch, checkbox, radio, slider) ──────────── */
+  --control-on: oklch(23% 0 0);
+  --control-glyph: oklch(100% 0 0);
+  --control-track: oklch(89.5% 0 0);
+  --control-track-hover: oklch(86% 0 0);
+  --control-thumb: oklch(100% 0 0);
+  --control-thumb-on: oklch(100% 0 0);
+  --control-fill: var(--control-on);
+  --control-on-subtle: color-mix(in oklab, var(--control-on) 10%, transparent);
+  --control-thumb-shadow:
+    0 0 0 0.5px oklch(0% 0 0 / 0.07),
+    0 1px 2px oklch(0% 0 0 / 0.14),
+    0 2px 6px oklch(0% 0 0 / 0.06);
+  --control-height-sm: 2rem;
+  --control-height-md: 2.375rem;
+  --control-height-lg: 2.75rem;
+
+  /* ── Categorical & status tones ────────────────────────────────────── */
+  --tone-teal: oklch(50% 0.095 182);
+  --tone-sky: oklch(51% 0.11 240);
+  --tone-violet: oklch(51% 0.16 290);
+  --tone-orchid: oklch(52% 0.17 322);
+  --tone-rose: oklch(53% 0.18 10);
+  --tone-amber: oklch(55% 0.12 68);
+  --tone-green: oklch(50% 0.12 162);
+
+  --success: var(--tone-green);
+  --warning: var(--tone-amber);
+  --danger: var(--tone-rose);
+  --info: var(--tone-sky);
+
+  /* ── Chart series ──────────────────────────────────────────────────── */
+  --series-1: var(--tone-sky);
+  --series-2: var(--tone-violet);
+  --series-3: var(--tone-teal);
+  --series-4: var(--tone-amber);
+
+  /* ── Arsh brand gradients ──────────────────────────────────────────── */
+  --arsh-gradient-from: oklch(97% 0.02 250);
+  --arsh-gradient-to: oklch(97% 0.025 292);
+  --arsh-gradient: linear-gradient(135deg, var(--arsh-gradient-from), var(--arsh-gradient-to));
+  --arsh-gradient-soft: color-mix(in oklab, var(--accent) 8%, var(--surface));
+  --arsh-gradient-line: linear-gradient(90deg, transparent, var(--border-strong), transparent);
+  --arsh-gradient-ink: var(--foreground);
+  --arsh-gradient-foreground: var(--background);
+
+  /* ── Focus outline & ring ──────────────────────────────────────────── */
+  --focus-outline-width: 2px;
+  --focus-outline-offset: 2px;
+  --focus-outline: color-mix(in oklab, var(--accent-strong) 72%, transparent);
+  --focus-ring: 0 0 0 3px color-mix(in oklab, var(--accent) 18%, transparent);
+
+  /* ── Concentric radii ──────────────────────────────────────────────── */
+  --radius-control: 0.75rem;
+  --radius-panel: 1rem;
+  --radius-surface: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* ── Spacing scale ─────────────────────────────────────────────────── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-14: 3.5rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* ── Elevation ─────────────────────────────────────────────────────── */
+  --shadow-resting: 0 1px 2px oklch(0% 0 0 / 0.035);
+  --shadow-raised: 0 6px 18px oklch(0% 0 0 / 0.065), 0 1px 3px oklch(0% 0 0 / 0.035);
+  --shadow-floating: 0 20px 48px oklch(0% 0 0 / 0.105), 0 3px 10px oklch(0% 0 0 / 0.045);
+
+  /* ── Typography ────────────────────────────────────────────────────── */
+  --font-inter: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-geist: "Geist Variable", "Geist", var(--font-inter);
+  --font-body: var(--font-inter);
+  --font-display: var(--font-geist);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+
+  --leading-body: 1.4;
+  --leading-display: 1.12;
+  --tracking-body: -0.01em;
+  --tracking-display: -0.03em;
+
+  /* ── CSS Motion timings ────────────────────────────────────────────── */
+  --duration-instant: 0.1s;
+  --duration-fast: 0.15s;
+  --duration-standard: 0.22s;
+  --duration-considered: 0.36s;
+  --duration-spring: 0.48s;
+
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-exit: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: linear(
+    0, 0.0213, 0.0739, 0.1443, 0.2235, 0.305, 0.3849, 0.4606, 0.5305, 0.594,
+    0.6508, 0.7011, 0.7452, 0.7836, 0.8168, 0.8454, 0.8699, 0.8907, 0.9084,
+    0.9234, 0.9361, 0.9467, 0.9557, 0.9632, 0.9694, 0.9747, 0.979, 0.9826,
+    0.9857, 0.9882, 0.9902, 0.992, 0.9934, 0.9946, 0.9955, 0.9963, 1
+  );
+}
+
+/* ── Dark mode — tuned separately in OKLCH; supports .dark & [data-theme="dark"] ── */
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: oklch(19% 0 0);
+  --surface: oklch(21.5% 0 0);
+  --surface-raised: oklch(24% 0 0);
+  --surface-muted: oklch(26% 0 0);
+  --foreground: oklch(96% 0 0);
+  --text-secondary: oklch(77% 0 0);
+  --text-muted: oklch(64% 0 0);
+
+  --border: oklch(29% 0 0);
+  --border-subtle: oklch(25% 0 0);
+  --border-strong: oklch(40% 0 0);
+
+  --accent: oklch(80% 0 0);
+  --accent-strong: oklch(91% 0 0);
+  --accent-subtle: oklch(80% 0 0 / 0.14);
+  --accent-foreground: var(--background);
+
+  --control-on: oklch(93% 0 0);
+  --control-glyph: oklch(19% 0 0);
+  --control-track: oklch(34% 0 0);
+  --control-track-hover: oklch(39% 0 0);
+  --control-fill: oklch(66% 0 0);
+
+  --tone-teal: oklch(75% 0.115 182);
+  --tone-sky: oklch(76% 0.125 240);
+  --tone-violet: oklch(75% 0.15 290);
+  --tone-orchid: oklch(75% 0.16 322);
+  --tone-rose: oklch(71% 0.155 10);
+  --tone-amber: oklch(82% 0.13 75);
+  --tone-green: oklch(79% 0.14 162);
+
+  --arsh-gradient-from: oklch(24% 0.025 250);
+  --arsh-gradient-to: oklch(24% 0.03 292);
+
+  --shadow-resting: 0 1px 2px oklch(0% 0 0 / 0.18);
+  --shadow-raised: 0 8px 22px oklch(0% 0 0 / 0.24);
+  --shadow-floating: 0 22px 55px oklch(0% 0 0 / 0.36);
+}
+
+/* ── 8 built-in accent presets via data-accent="..." ───────────────── */
+[data-accent="neutral"] {
+  --accent: oklch(33% 0 0);
+  --accent-strong: oklch(24% 0 0);
+}
+:where(.dark, [data-theme="dark"])[data-accent="neutral"],
+:where(.dark, [data-theme="dark"]) [data-accent="neutral"] {
+  --accent: oklch(80% 0 0);
+  --accent-strong: oklch(91% 0 0);
+}
+[data-accent="violet"] {
+  --accent: oklch(54% 0.20 292);
+  --accent-strong: oklch(46% 0.21 292);
+  --control-on: var(--accent);
+}
+[data-accent="blue"] {
+  --accent: oklch(55% 0.18 255);
+  --accent-strong: oklch(47% 0.19 255);
+  --control-on: var(--accent);
+}
+[data-accent="green"] {
+  --accent: oklch(53% 0.15 154);
+  --accent-strong: oklch(45% 0.16 154);
+  --control-on: var(--accent);
+}
+[data-accent="amber"] {
+  --accent: oklch(64% 0.16 74);
+  --accent-strong: oklch(55% 0.17 68);
+  --control-on: var(--accent);
+}
+[data-accent="orange"] {
+  --accent: oklch(61% 0.18 48);
+  --accent-strong: oklch(52% 0.19 45);
+  --control-on: var(--accent);
+}
+[data-accent="coral"] {
+  --accent: oklch(60% 0.18 26);
+  --accent-strong: oklch(52% 0.19 24);
+  --control-on: var(--accent);
+}
+[data-accent="rose"] {
+  --accent: oklch(57% 0.19 10);
+  --accent-strong: oklch(49% 0.20 10);
+  --control-on: var(--accent);
+}

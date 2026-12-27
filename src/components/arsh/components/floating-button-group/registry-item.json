@@ -1,0 +1,33 @@
+{
+  "name": "floating-button-group",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Floating Button Group",
+  "description": "A floating toolbar of compact action buttons with tooltips and shortcuts, styled as a quiet tray.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "floating",
+    "button",
+    "group",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-tooltip",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "tooltip",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "tooltip"
+  ],
+  "entry": "index.ts"
+}

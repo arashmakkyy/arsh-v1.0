@@ -1,0 +1,32 @@
+{
+  "name": "theme-switch",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Theme Switch",
+  "description": "A compact light and dark theme toggle with an animated icon swap.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "theme",
+    "switch",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button"
+  ],
+  "entry": "index.ts"
+}

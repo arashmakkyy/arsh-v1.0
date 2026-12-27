@@ -1,0 +1,5 @@
+@keyframes arsh-select-select-in {from { opacity: 0; transform: translate(var(--menu-x), var(--menu-y)) scale(.97); } }
+@keyframes arsh-select-select-out {to { opacity: 0; transform: translate(calc(var(--menu-x) / 2), calc(var(--menu-y) / 2)) scale(.98); } }
+@keyframes arsh-select-indicator-in {from { opacity: 0; transform: scale(.7); filter: blur(2px); } }
+@keyframes arsh-select-select-fade {from { opacity: 0; } }
+@keyframes arsh-select-select-fade-out {to { opacity: 0; } }

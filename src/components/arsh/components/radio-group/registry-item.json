@@ -1,0 +1,27 @@
+{
+  "name": "radio-group",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Radio Group",
+  "description": "A radio group whose selection highlight glides between options on a spring.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "radio",
+    "group",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

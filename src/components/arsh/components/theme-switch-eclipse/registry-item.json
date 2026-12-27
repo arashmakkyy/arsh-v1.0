@@ -1,0 +1,33 @@
+{
+  "name": "theme-switch-eclipse",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Theme Switch Eclipse",
+  "description": "A light and dark theme switch variant that changes theme with an eclipse clip animation.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "theme",
+    "switch",
+    "eclipse",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button"
+  ],
+  "entry": "index.ts"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "confirm-morph",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Confirm Morph",
+  "description": "A button for destructive or important actions that asks in place. Pressing it morphs the same pill into an inline question with Cancel and Confirm, then into a spinner, then into a result with Undo.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "confirm",
+    "morph",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

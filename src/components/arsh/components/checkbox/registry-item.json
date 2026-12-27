@@ -1,0 +1,28 @@
+{
+  "name": "checkbox",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Checkbox",
+  "description": "A checkbox with a check mark that morphs into an indeterminate dash.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "checkbox",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-checkbox",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

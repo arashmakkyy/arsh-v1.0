@@ -1,0 +1,29 @@
+{
+  "name": "file-dropzone",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "File Dropzone",
+  "description": "A drag-and-drop file dropzone with a file queue, size and count limits, and progress feedback.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "file",
+    "dropzone",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

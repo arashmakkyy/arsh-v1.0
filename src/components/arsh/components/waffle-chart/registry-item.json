@@ -1,0 +1,28 @@
+{
+  "name": "waffle-chart",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Waffle Chart",
+  "description": "A unit chart: every cell is one share of the whole, so parts of a total read as countable squares.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "waffle",
+    "chart",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

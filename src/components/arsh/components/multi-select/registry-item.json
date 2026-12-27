@@ -1,0 +1,29 @@
+{
+  "name": "multi-select",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Multi Select",
+  "description": "A multi-select field with animated chips, search, and keyboard navigation.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "multi",
+    "select",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

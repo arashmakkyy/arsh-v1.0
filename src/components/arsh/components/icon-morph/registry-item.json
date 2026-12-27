@@ -1,0 +1,28 @@
+{
+  "name": "icon-morph",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Icon Morph",
+  "description": "A family of icons that morph between two states instead of swapping.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "icon",
+    "morph",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

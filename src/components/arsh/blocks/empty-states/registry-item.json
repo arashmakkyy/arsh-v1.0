@@ -1,0 +1,30 @@
+{
+  "name": "empty-states",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Empty States",
+  "description": "A set of empty-state scenes for no results, offline, caught-up, and not-found moments, each with loading and recovery states.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "empty",
+    "states",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button"
+  ],
+  "entry": "index.ts"
+}

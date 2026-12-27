@@ -1,0 +1,29 @@
+{
+  "name": "phone-input",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Phone Input",
+  "description": "A phone number input with a country picker and description or error states.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "phone",
+    "input",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

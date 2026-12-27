@@ -1,0 +1,44 @@
+{
+  "name": "agent-timeline",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Agent Timeline",
+  "description": "A compact replayable timeline of one orchestrated multi-agent run: parallel agent lanes share a time axis, handoff connectors draw in between rows, and the header counts time, tokens and cost while spans grow.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "ai",
+    "agents",
+    "multi-agent",
+    "orchestrator",
+    "timeline",
+    "gantt",
+    "handoff",
+    "tool-calls",
+    "run-replay",
+    "playhead",
+    "scrubber",
+    "tokens",
+    "cost",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "agent-loop",
+    "agent-handoff",
+    "agent-plan"
+  ],
+  "entry": "index.ts"
+}

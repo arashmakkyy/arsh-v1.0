@@ -1,0 +1,32 @@
+{
+  "name": "newsletter-signup",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Newsletter Signup",
+  "description": "A newsletter signup framed by the newsletter itself: a stack of recent issues. Subscribing drops the next issue, addressed to the new reader, onto the front of the stack and ticks the reader count up by one.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "newsletter",
+    "signup",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "animated-counter",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "animated-counter"
+  ],
+  "entry": "index.ts"
+}

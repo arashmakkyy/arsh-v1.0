@@ -1,0 +1,27 @@
+{
+  "name": "gauge",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Gauge",
+  "description": "A radial gauge that shows a value against tone-coded bands with a readout and label.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "gauge",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

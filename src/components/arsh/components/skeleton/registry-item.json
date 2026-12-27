@@ -1,0 +1,27 @@
+{
+  "name": "skeleton",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Skeleton",
+  "description": "A skeleton loading placeholder with shimmer lines, an optional avatar, and content-height morphing.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "skeleton",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

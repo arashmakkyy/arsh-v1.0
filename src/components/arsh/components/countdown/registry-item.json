@@ -1,0 +1,27 @@
+{
+  "name": "countdown",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Countdown",
+  "description": "A live countdown to a target time with rolling unit digits and an optional label.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "countdown",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

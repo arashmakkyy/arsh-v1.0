@@ -1,0 +1,28 @@
+{
+  "name": "usage-meter",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Usage Meter",
+  "description": "Use a usage meter for a fixed allowance, such as storage or seats, when people need to see what takes the space and how close they are to the limit.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "usage",
+    "meter",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

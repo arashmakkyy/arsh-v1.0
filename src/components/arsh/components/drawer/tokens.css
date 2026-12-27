@@ -1,0 +1,6 @@
+@keyframes arsh-drawer-overlay-in {from { opacity: 0; } }
+@keyframes arsh-drawer-overlay-out {to { opacity: 0; } }
+@keyframes arsh-drawer-drawer-in {from { transform: var(--drawer-from); } }
+@keyframes arsh-drawer-drawer-out {65% { opacity: 1; }to { opacity: 0; transform: var(--drawer-from); } }
+@keyframes arsh-drawer-drawer-fade-in {from { opacity: 0; } }
+@keyframes arsh-drawer-drawer-fade-out {to { opacity: 0; } }

@@ -1,0 +1,27 @@
+{
+  "name": "input",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Input",
+  "description": "A labeled text input with description and error states and an optional animated character count.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "input",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

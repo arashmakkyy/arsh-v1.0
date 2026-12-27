@@ -1,0 +1,43 @@
+{
+  "name": "page-header",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Page Header",
+  "description": "A project page header with breadcrumbs, status, lead, and tabs for updates, issues, files, milestones, and activity.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "page",
+    "header",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dropdown-menu",
+    "@radix-ui/react-tabs",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "animated-counter",
+    "avatar",
+    "avatar-group",
+    "badge",
+    "button",
+    "progress",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "animated-counter",
+    "avatar",
+    "avatar-group",
+    "badge",
+    "button",
+    "progress"
+  ],
+  "entry": "index.ts"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "tree-table",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Tree Table",
+  "description": "A table whose rows nest. Rows expand and collapse on a spring with indent guides, parents carry tri-state checkboxes, sorting reorders siblings without breaking the hierarchy, and children can load on first expand.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "tree",
+    "table",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "checkbox",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "checkbox"
+  ],
+  "entry": "index.ts"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "theme-switch-rise",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Theme Switch Rise",
+  "description": "A light and dark theme switch variant whose icon rises into the new theme.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "theme",
+    "switch",
+    "rise",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button"
+  ],
+  "entry": "index.ts"
+}

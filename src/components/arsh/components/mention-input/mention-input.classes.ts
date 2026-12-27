@@ -1,0 +1,24 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  root: "arsh-mention-input-root [position:relative] [width:100%] [color:var(--foreground)] [font-family:var(--font-body)] [letter-spacing:var(--tracking-body)] [&[data-disabled]]:[opacity:.55]",
+  field: "arsh-mention-input-field [position:relative] [box-sizing:content-box] [overflow:hidden] [border:1px_solid_var(--border)] [border-radius:var(--radius-control)] [background:var(--surface)] [transition:border-color_var(--duration-fast)_var(--ease-standard),background-color_var(--duration-fast)_var(--ease-standard)] [&[data-focused]]:[border-color:var(--border-strong)]",
+  backdrop: "arsh-mention-input-backdrop [box-sizing:border-box] [width:100%] [margin:0] [padding-block:11px] [padding-inline:14px] [border:0] [font:inherit] [font-size:var(--text-base)] [letter-spacing:var(--tracking-body)] [line-height:24px] [overflow-wrap:break-word] [white-space:pre-wrap] [word-break:break-word] [tab-size:4] [position:absolute] [top:0] [inset-inline-start:0] [color:var(--foreground)] [pointer-events:none] [will-change:transform]",
+  textarea: "arsh-mention-input-textarea [box-sizing:border-box] [width:100%] [margin:0] [padding-block:11px] [padding-inline:14px] [border:0] [font:inherit] [font-size:var(--text-base)] [letter-spacing:var(--tracking-body)] [line-height:24px] [overflow-wrap:break-word] [white-space:pre-wrap] [word-break:break-word] [tab-size:4] [position:absolute] [inset:0] [height:100%] [display:block] [resize:none] [overflow-y:auto] [background:transparent] [color:transparent] [caret-color:var(--foreground)] [outline:none] [scrollbar-width:none] [-webkit-text-fill-color:transparent] [&::-webkit-scrollbar]:[display:none] [&::placeholder]:[color:var(--text-muted)] [&::placeholder]:[-webkit-text-fill-color:var(--text-muted)] [&::placeholder]:[opacity:1] [&::selection]:[background:color-mix(in_oklab,var(--accent)_24%,transparent)] [&:disabled]:[cursor:not-allowed]",
+  token: "arsh-mention-input-token [margin-block:0] [margin-inline:-3px] [padding-block:1px] [padding-inline:3px] [border-radius:6px] [background:var(--accent-subtle)] [color:var(--accent-strong)] [box-decoration-break:clone] [-webkit-box-decoration-break:clone] [&[data-kind=channel]]:[background:color-mix(in_oklab,var(--foreground)_7%,transparent)] [&[data-kind=channel]]:[color:var(--foreground)]",
+  popover: "arsh-mention-input-popover [position:absolute] [z-index:30] [width:272px] [max-width:100%] [overflow:hidden] [border:1px_solid_var(--border)] [border-radius:18px] [background:var(--surface-raised)] [box-shadow:var(--shadow-floating)] [&[data-above]]:[translate:0_-100%]",
+  popoverBody: "arsh-mention-input-popoverBody [padding:6px]",
+  list: "arsh-mention-input-list [position:relative] [display:grid] [margin:0] [padding:0] [list-style:none]",
+  highlight: "arsh-mention-input-highlight [position:absolute] [top:0] [inset-inline-end:0] [inset-inline-start:0] [border-radius:12px] [background:color-mix(in_oklab,var(--foreground)_6.5%,transparent)] [pointer-events:none]",
+  option: "arsh-mention-input-option [position:relative] [display:flex] [min-width:0] [align-items:center] [gap:10px] [padding-block:7px_7px] [padding-inline:8px_10px] [border-radius:12px] [cursor:pointer] [font-size:var(--text-sm)] [-webkit-tap-highlight-color:transparent]",
+  avatar: "arsh-mention-input-avatar [display:grid] [width:28px] [height:28px] [flex:none] [overflow:hidden] [place-items:center] [border-radius:50%] [background:var(--surface-muted)] [color:var(--text-secondary)] [font-size:var(--text-xs)] [font-weight:500] [&_img]:[width:100%] [&_img]:[height:100%] [&_img]:[object-fit:cover]",
+  glyph: "arsh-mention-input-glyph [display:grid] [width:28px] [height:28px] [flex:none] [place-items:center] [color:var(--text-secondary)]",
+  optionText: "arsh-mention-input-optionText [display:grid] [min-width:0] [flex:1]",
+  optionLabel: "arsh-mention-input-optionLabel [overflow:hidden] [color:var(--text-secondary)] [font-weight:500] [text-overflow:ellipsis] [white-space:nowrap] [.arsh-mention-input-option[aria-selected=true]_&]:[color:var(--foreground)]",
+  match: "arsh-mention-input-match [background:none] [color:var(--foreground)]",
+  optionMeta: "arsh-mention-input-optionMeta [overflow:hidden] [color:var(--text-muted)] [font-size:var(--text-xs)] [text-overflow:ellipsis] [white-space:nowrap]",
+  count: "arsh-mention-input-count [flex:none] [color:var(--text-muted)] [font-size:var(--text-xs)] [font-variant-numeric:tabular-nums]",
+  empty: "arsh-mention-input-empty [margin:0] [padding-block:10px] [padding-inline:10px] [color:var(--text-secondary)] [font-size:var(--text-sm)]",
+  srOnly: "arsh-mention-input-srOnly [position:absolute] [width:1px] [height:1px] [overflow:hidden] [clip-path:inset(50%)] [white-space:nowrap]",
+};
+
+export default styles;

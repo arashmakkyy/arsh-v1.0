@@ -1,0 +1,29 @@
+{
+  "name": "inline-edit",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Inline Edit",
+  "description": "Click-to-edit text for names and short fields that are read far more often than they change, such as a project name or its description.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "inline",
+    "edit",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "expandable-card",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Expandable Card",
+  "description": "One morph: the box grows in width and height on the same spring, which never overshoots, so close is the exact mirror of open.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "expandable",
+    "card",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

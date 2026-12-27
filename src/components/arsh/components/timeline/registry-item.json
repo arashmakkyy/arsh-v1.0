@@ -1,0 +1,28 @@
+{
+  "name": "timeline",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Timeline",
+  "description": "A vertical activity feed grouped by day, for project history, audit logs, and deploy streams. Use it when order and recency matter; use a table when people need to sort or compare.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "timeline",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "comment-thread",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Comment Thread",
+  "description": "A comment thread with replies, reactions, mentions, editing, deletion, and a resolved state.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "comment",
+    "thread",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

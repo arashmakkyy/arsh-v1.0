@@ -1,0 +1,29 @@
+{
+  "name": "expandable-text",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Expandable Text",
+  "description": "Long text clamped to a few lines with a soft fade over the last one.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "expandable",
+    "text",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

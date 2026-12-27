@@ -1,0 +1,30 @@
+{
+  "name": "rich-text-editor",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Rich Text Editor",
+  "description": "A light rich text editor on contentEditable. Markdown shortcuts as you type, a floating selection toolbar that morphs into a link field, a slash menu for blocks, its own undo history, and HTML plus Markdown output.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "rich",
+    "text",
+    "editor",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

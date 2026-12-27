@@ -1,0 +1,28 @@
+{
+  "name": "carousel",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Carousel",
+  "description": "A row of slides people browse by dragging, flicking, a trackpad swipe, the arrow keys, or the controls below it.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "carousel",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

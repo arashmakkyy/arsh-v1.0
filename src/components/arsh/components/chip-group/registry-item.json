@@ -1,0 +1,28 @@
+{
+  "name": "chip-group",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Chip Group",
+  "description": "Selectable filter chips for narrowing a list by facets people toggle often, such as topics, statuses, or tags.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "chip",
+    "group",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

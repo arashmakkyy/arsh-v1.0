@@ -1,0 +1,18 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  field: "arsh-time-picker-field [display:grid] [gap:var(--space-2)] [min-width:0]",
+  label: "arsh-time-picker-label [font-size:var(--text-sm)] [font-weight:500] [line-height:var(--leading-body)]",
+  anchor: "arsh-time-picker-anchor [position:relative] [min-width:0]",
+  trigger: "arsh-time-picker-trigger [position:relative] [display:flex] [width:100%] [min-height:var(--control-height-md)] [align-items:center] [gap:9px] [border:1px_solid_var(--border)] [border-radius:var(--radius-control)] [padding-block:0] [padding-inline:12px] [background:var(--surface)] [color:var(--foreground)] [font:inherit] [font-size:var(--text-sm)] [text-align:start] [cursor:pointer] [transition:border-color_var(--duration-fast)_var(--ease-standard),background-color_var(--duration-fast)_var(--ease-standard),box-shadow_var(--duration-fast)_var(--ease-standard)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover:not(:disabled)]:[border-color:var(--border-strong)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover:not(:disabled)]:[background:var(--surface-muted)] [&:active:not(:disabled)]:[border-color:var(--border-strong)] [&:active:not(:disabled)]:[background:var(--surface-muted)] [&[aria-expanded=true]]:[border-color:var(--border-strong)] [&[aria-expanded=true]]:[background:var(--surface-muted)] [&:disabled]:[opacity:.5] [&:disabled]:[cursor:not-allowed] [&_>_svg:first-child]:[flex:0_0_auto] [&_>_svg:first-child]:[color:var(--text-muted)] motion-reduce:[transition:none]",
+  valueText: "arsh-time-picker-valueText [display:grid] [flex:1] [min-width:0] [grid-template-columns:minmax(0,1fr)] [&_>_span]:[grid-area:1_/_1] [&_>_span]:[min-width:0] [&_>_span]:[overflow:hidden] [&_>_span]:[text-overflow:ellipsis] [&_>_span]:[white-space:nowrap]",
+  value: "arsh-time-picker-value [font-variant-numeric:tabular-nums]",
+  placeholder: "arsh-time-picker-placeholder [color:var(--text-muted)]",
+  description: "arsh-time-picker-description [color:var(--text-muted)] [font-size:var(--text-xs)]",
+  srOnly: "arsh-time-picker-srOnly [position:absolute] [width:1px] [height:1px] [margin:-1px] [padding:0] [overflow:hidden] [clip:rect(0_0_0_0)] [white-space:nowrap] [border:0]",
+  chevron: "arsh-time-picker-chevron [flex:0_0_auto] [color:var(--text-muted)] [transition:transform_var(--duration-spring)_var(--ease-spring)] [.arsh-time-picker-trigger[aria-expanded=true]_&]:[transform:rotate(180deg)] motion-reduce:[transition:none]",
+  menu: "arsh-time-picker-menu [position:absolute] [z-index:80] [top:calc(100%_+_6px)] [inset-inline-end:0] [inset-inline-start:0] [max-height:250px] [overflow-y:auto] [overscroll-behavior:contain] [border:1px_solid_var(--border)] [border-radius:var(--radius-panel)] [padding:5px] [background:var(--surface-raised)] [box-shadow:var(--shadow-floating)] [transform-origin:top_center] [will-change:transform,opacity]",
+  option: "arsh-time-picker-option [display:flex] [width:100%] [min-height:36px] [align-items:center] [justify-content:space-between] [border:0] [border-radius:calc(var(--radius-panel)_-_5px)] [padding-block:0] [padding-inline:12px] [background:transparent] [color:var(--foreground)] [font:inherit] [font-size:var(--text-sm)] [font-variant-numeric:tabular-nums] [text-align:start] [cursor:pointer] [transition:background-color_80ms_var(--ease-standard)] [&[data-active=true]]:[background:var(--surface-muted)] motion-reduce:[transition:none]",
+  dot: "arsh-time-picker-dot [width:6px] [height:6px] [border-radius:999px] [background:var(--foreground)]",
+};
+
+export default styles;

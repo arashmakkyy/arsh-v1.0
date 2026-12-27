@@ -1,0 +1,32 @@
+{
+  "name": "date-picker",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Date Picker",
+  "description": "A date picker with a popover calendar and rolling date digits.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "date",
+    "picker",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "calendar",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "calendar"
+  ],
+  "entry": "index.ts"
+}

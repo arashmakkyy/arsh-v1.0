@@ -1,0 +1,28 @@
+{
+  "name": "combobox",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Combobox",
+  "description": "A searchable combobox with filtering, keyboard navigation, and a spring-animated listbox.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "combobox",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

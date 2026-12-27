@@ -1,0 +1,27 @@
+{
+  "name": "text-reveal",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Text Reveal",
+  "description": "Reveals a short headline or sentence once, as it mounts: each word rises out of its own clip while it sharpens from a soft blur.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "text",
+    "reveal",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

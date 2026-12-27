@@ -1,0 +1,30 @@
+{
+  "name": "date-range-picker",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Date Range Picker",
+  "description": "A range picker whose trigger grows into the panel it opens. The panel shows two months beside a preset rail, or one month with a scrolling preset row when space is tight.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "date",
+    "range",
+    "picker",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

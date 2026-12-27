@@ -1,0 +1,30 @@
+{
+  "name": "split-button",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Split Button",
+  "description": "A split button whose primary action morphs its icon and label while a dropdown holds secondary actions.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "split",
+    "button",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dropdown-menu",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

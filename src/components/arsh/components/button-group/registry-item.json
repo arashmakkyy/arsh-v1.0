@@ -1,0 +1,30 @@
+{
+  "name": "button-group",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Button Group",
+  "description": "A segmented group of related buttons with optional per-item confirmation and a chevron overflow menu.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "button",
+    "group",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dropdown-menu",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

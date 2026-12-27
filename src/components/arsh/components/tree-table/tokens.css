@@ -1,0 +1,2 @@
+@keyframes arsh-tree-table-spin {to { transform: rotate(360deg); } }
+@keyframes arsh-tree-table-breathe {to { opacity: .45; } }

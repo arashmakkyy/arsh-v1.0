@@ -1,0 +1,29 @@
+{
+  "name": "expanding-button-group",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Expanding Button Group",
+  "description": "A button group whose secondary actions expand out from the primary button on hover or focus.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "expanding",
+    "button",
+    "group",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "hover-card",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Hover Card",
+  "description": "A hover card that opens a rich preview after a short delay, with pointer grace to move into the card.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "hover",
+    "card",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-popover",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

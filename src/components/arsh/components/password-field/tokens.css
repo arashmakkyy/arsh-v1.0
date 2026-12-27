@@ -1,0 +1,2 @@
+@keyframes arsh-password-field-resolve-shown {from { opacity: .35; filter: blur(2px); } }
+@keyframes arsh-password-field-resolve-hidden {from { opacity: .35; filter: blur(2px); } }

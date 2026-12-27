@@ -1,0 +1,29 @@
+{
+  "name": "accordion",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Accordion",
+  "description": "A vertically stacked accordion with spring height transitions and optional large FAQ sizing.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "accordion",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-accordion",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "comparison-table",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Comparison Table",
+  "description": "A feature comparison table with sticky headers, a highlighted column, a differences-only toggle, and a stacked mobile layout.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "comparison",
+    "table",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "bar-chart",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Bar Chart",
+  "description": "Use a bar chart for one measure across a run of days, weeks, or months, when people compare each period against the rest and against the average.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "bar",
+    "chart",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

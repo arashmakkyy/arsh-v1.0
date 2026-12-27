@@ -1,0 +1,28 @@
+{
+  "name": "rating",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Rating",
+  "description": "A star rating input with hover preview, half-star support, keyboard control, and optional value display.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "rating",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

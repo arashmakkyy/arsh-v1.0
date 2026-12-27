@@ -1,0 +1,29 @@
+{
+  "name": "action-swap",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Action Swap",
+  "description": "A button that cycles through configured states in place, with pending labels and temporary success holds.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "action",
+    "swap",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

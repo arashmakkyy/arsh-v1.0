@@ -1,0 +1,42 @@
+{
+  "name": "hero-section",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Hero Section",
+  "description": "A full screen landing page hero in three designs: a product screenshot in perspective over a drifting mesh, a live workflow graph that routes sample events, and editorial type over a mesh gradient.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "hero",
+    "section",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "button",
+    "copy-button",
+    "line-chart",
+    "segmented-control",
+    "sparkline",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "avatar",
+    "button",
+    "copy-button",
+    "line-chart",
+    "segmented-control",
+    "sparkline"
+  ],
+  "entry": "index.ts"
+}

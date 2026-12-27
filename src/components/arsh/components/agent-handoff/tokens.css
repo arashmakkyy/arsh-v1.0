@@ -1,0 +1,106 @@
+/* Scoped motion keyframes for Agent Handoff. No global element resets. */
+.arsh-handoff-timeline-line {
+  background: linear-gradient(
+    to bottom,
+    var(--border) 0%,
+    var(--border) 84%,
+    transparent 100%
+  );
+}
+
+.arsh-handoff-dots > span {
+  animation: arsh-handoff-breathe 1.2s var(--ease-in-out) infinite;
+}
+
+.arsh-handoff-dots > span:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.arsh-handoff-dots > span:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+.arsh-handoff-spin {
+  animation: arsh-handoff-spin 0.9s linear infinite;
+}
+
+.arsh-handoff-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--text-muted) 0%,
+    var(--foreground) 45%,
+    var(--text-muted) 90%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: arsh-handoff-shimmer 1.6s linear infinite;
+}
+
+.arsh-handoff-travel {
+  animation: arsh-handoff-travel 1.55s var(--ease-in-out) infinite;
+  will-change: top, opacity;
+}
+
+.arsh-agent-handoff[data-paused="true"] .arsh-handoff-loop {
+  animation-play-state: paused;
+}
+
+@keyframes arsh-handoff-breathe {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes arsh-handoff-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes arsh-handoff-shimmer {
+  0% {
+    background-position: 110% 0;
+  }
+  100% {
+    background-position: -110% 0;
+  }
+}
+
+@keyframes arsh-handoff-travel {
+  0% {
+    top: 8px;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  82% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 8px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arsh-agent-handoff .arsh-handoff-loop {
+    animation: none !important;
+  }
+
+  .arsh-agent-handoff .arsh-handoff-shimmer {
+    background: none;
+    color: var(--text-muted);
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+  }
+}

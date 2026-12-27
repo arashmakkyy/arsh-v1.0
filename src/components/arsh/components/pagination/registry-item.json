@@ -1,0 +1,27 @@
+{
+  "name": "pagination",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Pagination",
+  "description": "Pagination with a sliding page window, previous and next controls, and belt-style number transitions.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "pagination",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

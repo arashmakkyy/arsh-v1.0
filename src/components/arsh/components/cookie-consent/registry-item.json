@@ -1,0 +1,34 @@
+{
+  "name": "cookie-consent",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Cookie Consent",
+  "description": "A consent bar that morphs into a preferences panel and, once a choice is saved, folds into a small floating button that reopens it. One surface springs between all three shapes.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "cookie",
+    "consent",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "switch",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button",
+    "switch"
+  ],
+  "entry": "index.ts"
+}

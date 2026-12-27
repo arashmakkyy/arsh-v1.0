@@ -1,0 +1,24 @@
+{
+  "name": "scroll-area",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Scroll Area",
+  "description": "A custom scroll area with styled scrollbars and edge fade shadows.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "scroll",
+    "area",
+    "rtl",
+    "dark-mode"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "tailwind-merge"
+  ],
+  "registryDependencies": [],
+  "related": [],
+  "entry": "index.ts"
+}

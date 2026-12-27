@@ -1,0 +1,30 @@
+{
+  "name": "swipe-actions",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Swipe Actions",
+  "description": "A list whose rows reveal actions on a horizontal swipe, the way a mail inbox does. Use it for short lists where people triage items quickly.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "swipe",
+    "actions",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dropdown-menu",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

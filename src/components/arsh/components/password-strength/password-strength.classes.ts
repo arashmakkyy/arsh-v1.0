@@ -1,0 +1,31 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  field: "arsh-password-strength-field [--tone:var(--border-strong)] [display:grid] [min-width:0] [&[data-level=1]]:[--tone:var(--danger)] [&[data-level=2]]:[--tone:var(--warning)] [&[data-level=3]]:[--tone:var(--success)] [&[data-level=4]]:[--tone:var(--success)]",
+  label: "arsh-password-strength-label [margin-bottom:var(--space-2)] [color:var(--foreground)] [font-size:var(--text-sm)] [font-weight:500] [line-height:var(--leading-body)]",
+  shell: "arsh-password-strength-shell [display:flex] [min-height:var(--control-height-md)] [align-items:center] [gap:var(--space-1)] [padding-block:0_0] [padding-inline:var(--space-4)_5px] [border:1px_solid_var(--border-strong)] [border-radius:var(--radius-control)] [background:var(--surface)] [transition:border-color_var(--duration-fast)_var(--ease-standard)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover:not(:focus-within)]:[border-color:var(--text-muted)] [&:focus-within]:[border-color:var(--foreground)] [&:has(.arsh-password-strength-input[aria-invalid=true])]:[border-color:var(--danger)] motion-reduce:[transition:none]",
+  input: "arsh-password-strength-input [width:100%] [min-width:0] [height:calc(var(--control-height-md)_-_2px)] [padding:0] [border:0] [background:transparent] [color:var(--foreground)] [font:inherit] [font-size:var(--text-sm)] [letter-spacing:var(--tracking-body)] [outline:0] [&::placeholder]:[color:var(--text-muted)] [@media(pointer:coarse)]:[font-size:var(--text-base)] [&[data-reveal=shown]]:[animation:arsh-password-strength-resolve-shown_var(--duration-standard)_var(--ease-enter)] [&[data-reveal=hidden]]:[animation:arsh-password-strength-resolve-hidden_var(--duration-standard)_var(--ease-enter)] motion-reduce:[&[data-reveal]]:[animation:none]",
+  reveal: "arsh-password-strength-reveal [display:grid] [width:34px] [height:34px] [flex:0_0_auto] [place-items:center] [padding:0] [border:0] [border-radius:calc(var(--radius-control)_-_5px)] [background:transparent] [color:var(--text-muted)] [cursor:pointer] [-webkit-tap-highlight-color:transparent] [transition:background-color_var(--duration-fast)_var(--ease-standard),color_var(--duration-fast)_var(--ease-standard),transform_var(--duration-spring)_var(--ease-spring)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover]:[background:var(--surface-muted)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover]:[color:var(--foreground)] [&:active]:[transform:scale(.96)] [&:active]:[transition:background-color_var(--duration-fast)_var(--ease-standard),color_var(--duration-fast)_var(--ease-standard),transform_var(--duration-instant)_var(--ease-standard)] [&[aria-pressed=true]]:[color:var(--foreground)] motion-reduce:[transition:none] motion-reduce:[&:active]:[transform:none]",
+  errorSlot: "arsh-password-strength-errorSlot [display:block] [overflow:hidden]",
+  error: "arsh-password-strength-error [position:relative] [display:block] [padding-top:var(--space-2)] [color:var(--danger)] [font-size:var(--text-xs)] [line-height:var(--leading-body)]",
+  errorText: "arsh-password-strength-errorText [display:block]",
+  meterRow: "arsh-password-strength-meterRow [display:flex] [align-items:center] [gap:var(--space-3)] [margin-top:var(--space-3)]",
+  meter: "arsh-password-strength-meter [display:grid] [flex:1_1_auto] [min-width:0] [grid-template-columns:repeat(4,minmax(0,1fr))] [gap:5px]",
+  segment: "arsh-password-strength-segment [position:relative] [height:4px] [overflow:hidden] [isolation:isolate] [border-radius:var(--radius-pill)] [background:var(--border)]",
+  fill: "arsh-password-strength-fill [position:absolute] [inset:0] [border-radius:inherit] [background:var(--tone)] [transition:background-color_var(--duration-standard)_var(--ease-standard)] motion-reduce:[transition:none]",
+  word: "arsh-password-strength-word [position:relative] [display:block] [flex:0_0_4.5rem] [height:1.4em] [color:var(--foreground)] [font-size:var(--text-sm)] [font-weight:500] [line-height:var(--leading-body)] [text-align:end] [white-space:nowrap]",
+  wordText: "arsh-password-strength-wordText [display:inline-block]",
+  rules: "arsh-password-strength-rules [display:grid] [gap:6px] [margin-block:var(--space-4)_0] [margin-inline:0] [padding:0] [list-style:none]",
+  rule: "arsh-password-strength-rule [display:flex] [min-height:1.25rem] [align-items:center] [gap:10px] [color:var(--text-muted)] [font-size:var(--text-sm)] [line-height:var(--leading-body)] [transition:color_var(--duration-standard)_var(--ease-standard)] [&[data-met]]:[color:var(--foreground)] motion-reduce:[transition:none]",
+  ruleLabel: "arsh-password-strength-ruleLabel [min-width:0]",
+  mark: "arsh-password-strength-mark [position:relative] [display:block] [width:16px] [height:16px] [flex:0_0_16px] [border:1.25px_solid_var(--border-strong)] [border-radius:var(--radius-pill)] [color:var(--success)] [transition:border-color_var(--duration-fast)_var(--ease-standard)] [.arsh-password-strength-rule[data-met]_&]:[border-color:transparent] motion-reduce:[transition:none]",
+  markFill: "arsh-password-strength-markFill [position:absolute] [inset:-1.25px] [border-radius:inherit] [background:color-mix(in_oklab,var(--success)_16%,transparent)]",
+  tick: "arsh-password-strength-tick [position:absolute] [inset:-1.25px] [width:16px] [height:16px]",
+  remaining: "arsh-password-strength-remaining [position:relative] [display:block] [margin-inline-start:auto] [padding-inline-start:var(--space-2)] [color:var(--text-muted)] [font-size:var(--text-xs)] [white-space:nowrap]",
+  remainingText: "arsh-password-strength-remainingText [display:inline-flex] [align-items:baseline] [gap:.28em]",
+  number: "arsh-password-strength-number [display:inline-flex] [font-variant-numeric:tabular-nums]",
+  place: "arsh-password-strength-place [position:relative] [display:inline-block] [overflow-x:clip]",
+  digit: "arsh-password-strength-digit [display:inline-block]",
+  srOnly: "arsh-password-strength-srOnly [position:absolute] [width:1px] [height:1px] [overflow:hidden] [clip-path:inset(50%)] [white-space:nowrap]",
+};
+
+export default styles;

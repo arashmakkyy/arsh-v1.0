@@ -1,0 +1,28 @@
+{
+  "name": "activity-heatmap",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Activity Heatmap",
+  "description": "A contribution style calendar: one square per day, weeks as columns, with four accent tints for how busy a day was.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "activity",
+    "heatmap",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

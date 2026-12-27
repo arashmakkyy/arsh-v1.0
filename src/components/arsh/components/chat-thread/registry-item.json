@@ -1,0 +1,29 @@
+{
+  "name": "chat-thread",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Chat Thread",
+  "description": "A chat thread with grouped messages, avatars, read receipts, typing indicator, reactions, attachments, and a composer.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "chat",
+    "thread",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

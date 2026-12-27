@@ -1,0 +1,28 @@
+{
+  "name": "scrub-input",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Scrub Input",
+  "description": "A compact number input whose label can be dragged to scrub the value, for inspector and property panels.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "scrub",
+    "input",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

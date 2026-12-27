@@ -1,0 +1,28 @@
+{
+  "name": "segmented-control",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Segmented Control",
+  "description": "A segmented control with a sliding active indicator for switching between views.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "segmented",
+    "control",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

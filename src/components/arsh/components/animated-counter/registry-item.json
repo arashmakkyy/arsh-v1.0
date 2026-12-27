@@ -1,0 +1,27 @@
+{
+  "name": "animated-counter",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Animated Counter",
+  "description": "A number counter that rolls changed digits into place when its value updates.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "animated",
+    "counter",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

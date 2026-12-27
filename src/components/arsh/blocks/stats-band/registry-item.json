@@ -1,0 +1,28 @@
+{
+  "name": "stats-band",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Stats Band",
+  "description": "A band of animated key statistics with trend, uptime, distribution, and map visuals in plain or divided layouts.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "stats",
+    "band",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

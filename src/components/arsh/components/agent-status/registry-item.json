@@ -1,0 +1,38 @@
+{
+  "name": "agent-status",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Agent Status",
+  "description": "A compact live status pill for a running AI agent: the agent's mark in a live ring, the current activity and an elapsed timer, opening into the steps so far.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "ai",
+    "agent",
+    "status",
+    "pill",
+    "timer",
+    "progress",
+    "approval",
+    "human-in-the-loop",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "agent-plan",
+    "text-shimmer"
+  ],
+  "entry": "index.ts"
+}

@@ -1,0 +1,11 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  card: "arsh-metric-card-card [min-width:0] [border:1px_solid_var(--border)] [border-radius:var(--radius-surface)] [padding:var(--space-6)] [background:var(--surface)] [box-shadow:var(--shadow-resting)] [&_p]:[margin-block:var(--space-4)_0] [&_p]:[margin-inline:0] [&_p]:[color:var(--text-muted)] [&_p]:[font-size:var(--text-sm)] [&_p]:[line-height:var(--leading-body)] [@media(max-width:380px)]:[padding:var(--space-4)]",
+  top: "arsh-metric-card-top [display:flex] [align-items:center] [justify-content:space-between] [gap:var(--space-3)] [margin-bottom:var(--space-8)] [&_span]:[color:var(--text-secondary)] [&_span]:[font-size:var(--text-sm)] [&_small]:[display:inline-flex] [&_small]:[flex:0_0_auto] [&_small]:[border:1px_solid_var(--border)] [&_small]:[border-radius:var(--radius-pill)] [&_small]:[padding-block:3px] [&_small]:[padding-inline:8px] [&_small]:[color:var(--text-secondary)] [&_small]:[font-size:var(--text-sm)] [&_small]:[font-variant-numeric:tabular-nums] [@media(max-width:380px)]:[align-items:flex-start] [@media(max-width:380px)]:[flex-wrap:wrap] [@media(max-width:380px)]:[margin-bottom:var(--space-6)] [&_small[data-trend]_span]:[color:inherit] [&_small[data-trend]]:[border-color:transparent] [&_small[data-trend]]:[transition:color_var(--duration-fast)_var(--ease-standard),background-color_var(--duration-fast)_var(--ease-standard)] [&_small[data-trend=up]]:[background:color-mix(in_oklab,var(--success)_11%,transparent)] [&_small[data-trend=up]]:[color:var(--success)] [&_small[data-trend=down]]:[background:color-mix(in_oklab,var(--danger)_11%,transparent)] [&_small[data-trend=down]]:[color:var(--danger)]",
+  swap: "arsh-metric-card-swap [position:relative] [max-width:100%] [display:inline-flex] [overflow-x:clip] [white-space:nowrap] [vertical-align:top]",
+  swapBlock: "arsh-metric-card-swapBlock [position:relative] [max-width:100%] [display:block]",
+  text: "arsh-metric-card-text [.arsh-metric-card-swap_>_&]:[display:inline-block] [.arsh-metric-card-swapBlock_>_&]:[display:block]",
+  sizer: "arsh-metric-card-sizer [position:absolute] [top:0] [inset-inline-start:0] [visibility:hidden] [white-space:nowrap] [pointer-events:none]",
+};
+
+export default styles;

@@ -1,0 +1,29 @@
+{
+  "name": "select",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Select",
+  "description": "A select dropdown with a rolling value display and spring-animated option list.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "select",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-select",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

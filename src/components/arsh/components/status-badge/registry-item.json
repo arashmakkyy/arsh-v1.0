@@ -1,0 +1,15 @@
+{
+  "name": "status-badge",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Status Badge",
+  "description": "A compact semantic status pill with optional indicator dot or icon, full RTL support, and reduced-motion layout transitions.",
+  "categories": ["feedback"],
+  "tags": ["badge", "status", "pill", "rtl", "motion"],
+  "builtFrom": [],
+  "dependencies": ["motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

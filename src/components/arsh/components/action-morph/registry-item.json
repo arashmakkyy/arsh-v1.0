@@ -1,0 +1,15 @@
+{
+  "name": "action-morph",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Action Morph",
+  "description": "A floating action button that springs into a quick-action menu, slides into an inline composer, and folds back with a check on success.",
+  "categories": ["actions", "forms"],
+  "tags": ["fab", "menu", "composer", "morph", "rtl", "motion"],
+  "builtFrom": [],
+  "dependencies": ["motion", "lucide-react"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

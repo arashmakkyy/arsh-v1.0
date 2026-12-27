@@ -1,0 +1,27 @@
+{
+  "name": "toast",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Toast",
+  "description": "A toast notification with swipe-to-dismiss, an optional action button, and semantic tones.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "toast",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

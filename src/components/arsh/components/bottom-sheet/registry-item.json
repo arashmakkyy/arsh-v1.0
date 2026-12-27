@@ -1,0 +1,30 @@
+{
+  "name": "bottom-sheet",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Bottom Sheet",
+  "description": "A sheet that rises from the bottom edge and rests at one or more heights (detents). Use it for secondary tasks where a peek is useful before committing to the full view: trip details, share options, filters.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "bottom",
+    "sheet",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dialog",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

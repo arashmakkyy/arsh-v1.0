@@ -1,0 +1,238 @@
+"use client";
+
+import { useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import { animate, motion, useMotionValue, useReducedMotion, useTransform } from "motion/react";
+import styles from "./range-histogram-slider.classes";
+import { cn } from "./cn";
+import { RangeHistogramSliderView } from "./range-histogram-slider-view";
+import { BIN_SNAP_PX, BUMP_PX, Thumb, histogram, kickSpring, project, rubber, thumbSpring } from "./range-histogram-slider-helpers";
+import type { Drag } from "./range-histogram-slider-helpers";
+export { histogram } from "./range-histogram-slider-helpers";
+
+export interface RangeHistogramSliderProps {
+  /** Visible label. The thumbs are named from it unless `thumbLabels` says otherwise. */
+  label: string;
+  /** The raw values the histogram counts, such as every listing's price. */
+  data: number[];
+  value?: [number, number];
+  defaultValue?: [number, number];
+  onValueChange?: (value: [number, number]) => void;
+  /** Runs once a drag is released or a key changes the value. */
+  onValueCommit?: (value: [number, number]) => void;
+  /** Defaults to the smallest and largest data values. */
+  min?: number;
+  max?: number;
+  step?: number;
+  /** How many bars the histogram draws. */
+  bins?: number;
+  /** A released thumb that lands near the edge of a bar settles on that edge, so a range never cuts a bar in half. */
+  snapToBins?: boolean;
+  /** The closest the two thumbs may sit, in steps. */
+  minStepsBetweenThumbs?: number;
+  /** Formats the readout and the spoken values. */
+  format?: (value: number) => string;
+  thumbLabels?: [string, string];
+  /** Submits the range with a form, one hidden input per thumb. */
+  name?: string;
+  disabled?: boolean;
+  className?: string;
+}
+
+const clamp = (value: number, low: number, high: number) => Math.min(high, Math.max(low, value));
+
+const decimalsOf = (value: number) => (String(value).split(".")[1] ?? "").length;
+
+/**
+ * A two thumb range over a histogram of the data it filters. Bars inside the range light up, cut exactly at each thumb on the frame it
+ * moves; the thumbs follow the pointer 1:1, never cross, rubber-band at the ends, and settle on bar edges with the release velocity. A
+ * press anywhere on the histogram or track springs the nearest thumb there. Arrows step, Shift+arrows and PageUp or PageDown move one
+ * bar, and Home or End go to a thumb's limit.
+ */
+export function RangeHistogramSlider({ label, data, value, defaultValue, onValueChange, onValueCommit, min: minProp, max: maxProp, step: stepProp = 1, bins = 32, snapToBins = true, minStepsBetweenThumbs = 1, format, thumbLabels, name, disabled, className }: RangeHistogramSliderProps) {
+  const reduced = useReducedMotion() ?? false;
+  const labelId = useId();
+  const step = stepProp > 0 ? stepProp : 1;
+  const min = minProp ?? Math.floor(Math.min(...data, 0));
+  const max = maxProp ?? Math.ceil(Math.max(...data, min + step));
+  const span = max - min || 1;
+  const decimals = Math.max(decimalsOf(step), decimalsOf(min));
+  const gap = minStepsBetweenThumbs * step;
+  const [internal, setInternal] = useState<[number, number]>(() => defaultValue ?? [min, max]);
+  const values: [number, number] = value ?? internal;
+  const formatValue = format ?? ((input: number) => input.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals }));
+  const counts = useMemo(() => histogram(data, min, max, bins), [data, min, max, bins]);
+  const tallest = Math.max(1, ...counts);
+  const binSpan = span / bins;
+
+  const pct = (input: number) => ((input - min) / span) * 100;
+  const valueAt = (percent: number) => min + (percent / 100) * span;
+  const snap = (input: number) => Number((min + Math.round((input - min) / step) * step).toFixed(decimals));
+  const lowOf = (index: number, current: [number, number]) => index === 1 ? current[0] + gap : min;
+  const highOf = (index: number, current: [number, number]) => index === 0 ? current[1] - gap : max;
+  const settle = (index: number, input: number, current: [number, number]) => clamp(snap(clamp(input, min, max)), lowOf(index, current), highOf(index, current));
+
+  const trackRef = useRef<HTMLDivElement>(null);
+  const thumbsRef = useRef<HTMLDivElement>(null);
+  const latest = useRef(values);
+  const goal = useRef(values.map(pct));
+  const drag = useRef<Drag | null>(null);
+  const [dragging, setDragging] = useState<number | null>(null);
+  const [lastActive, setLastActive] = useState(1);
+
+  const pos0 = useMotionValue(pct(values[0])), pos1 = useMotionValue(pct(values[1]));
+  const lag0 = useMotionValue(0), lag1 = useMotionValue(0);
+  const shown0 = useTransform(() => pos0.get() + lag0.get());
+  const shown1 = useTransform(() => pos1.get() + lag1.get());
+  // One clip reveals the lit copy of the bars and the track fill, so both cut at the thumb on the same frame.
+  const clipPath = useTransform(() => `inset(0 ${(100 - clamp(shown1.get(), 0, 100)).toFixed(3)}% 0 ${clamp(shown0.get(), 0, 100).toFixed(3)}%)`);
+  const thumbs = [{ pos: pos0, lag: lag0, shown: shown0 }, { pos: pos1, lag: lag1, shown: shown1 }];
+
+  function commit(index: number, next: number) {
+    const current = latest.current;
+    if (current[index] === next) return;
+    const updated: [number, number] = index === 0 ? [next, current[1]] : [current[0], next];
+    latest.current = updated;
+    if (value === undefined) setInternal(updated);
+    onValueChange?.(updated);
+  }
+
+  useLayoutEffect(() => {
+    latest.current = values;
+    values.forEach((item, index) => {
+      const target = pct(item), thumb = thumbs[index]!;
+      if (drag.current?.index === index || goal.current[index] === target) return;
+      goal.current[index] = target;
+      const from = thumb.pos.get() + thumb.lag.get();
+      thumb.lag.jump(0);
+      thumb.pos.jump(from);
+      if (reduced) thumb.pos.jump(target); else animate(thumb.pos, target, thumbSpring);
+    });
+  });
+
+  const trackWidth = () => trackRef.current?.getBoundingClientRect().width || 1;
+  const nearest = (at: number, current: [number, number]) => {
+    const low = Math.abs(at - pct(current[0])), high = Math.abs(at - pct(current[1]));
+    return low === high ? (at < pct(current[0]) ? 0 : 1) : low < high ? 0 : 1;
+  };
+  const focusThumb = (index: number) => thumbsRef.current?.querySelector<HTMLElement>(`[data-index="${index}"]`)?.focus({ preventScroll: true });
+
+  function begin(state: Drag, index: number, at: number, press: boolean) {
+    const thumb = thumbs[index]!;
+    const from = thumb.pos.get() + thumb.lag.get();
+    state.index = index;
+    state.grab = press ? 0 : at - from;
+    thumb.lag.jump(0);
+    thumb.pos.jump(from);
+    setDragging(index);
+    setLastActive(index);
+    focusThumb(index);
+    if (press) follow(state, at, 0, true);
+    state.samples = [{ t: 0, p: thumb.pos.get() }];
+  }
+  function follow(state: Drag, at: number, time: number, press = false) {
+    const index = state.index;
+    if (index === null) return;
+    const thumb = thumbs[index]!, current = latest.current, width = trackWidth();
+    const raw = at - state.grab;
+    const edge = clamp(raw, pct(lowOf(index, current)), pct(highOf(index, current)));
+    const placed = reduced ? edge : edge + (rubber(((raw - edge) / 100) * width) / width) * 100;
+    if (press && !reduced) {
+      const from = thumb.pos.get();
+      thumb.pos.jump(placed);
+      thumb.lag.jump(from - placed);
+      animate(thumb.lag, 0, thumbSpring);
+    } else thumb.pos.set(placed);
+    state.raw = raw;
+    state.samples.push({ t: time, p: placed });
+    if (state.samples.length > 6) state.samples.shift();
+    commit(index, settle(index, valueAt(raw), current));
+  }
+
+  function onPointerDown(event: PointerEvent<HTMLDivElement>) {
+    if (disabled || event.button !== 0 || !event.isPrimary) return;
+    const rect = trackRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const at = ((event.clientX - rect.left) / (rect.width || 1)) * 100;
+    const grabbed = (event.target as HTMLElement).closest<HTMLElement>("[data-thumb]");
+    const current = latest.current;
+    event.currentTarget.setPointerCapture(event.pointerId);
+    const state: Drag = { pointer: event.pointerId, index: null, grab: 0, x: event.clientX, raw: at, samples: [] };
+    drag.current = state;
+    // Stacked thumbs wait for the first movement to decide which one the pointer means.
+    if (grabbed && current[1] - current[0] <= gap) { focusThumb(Number(grabbed.dataset.index)); return; }
+    begin(state, grabbed ? Number(grabbed.dataset.index) : nearest(at, current), at, !grabbed);
+    state.samples = [{ t: event.timeStamp, p: thumbs[state.index ?? 0]!.pos.get() }];
+  }
+  function onPointerMove(event: PointerEvent<HTMLDivElement>) {
+    const state = drag.current;
+    if (!state || state.pointer !== event.pointerId) return;
+    const rect = trackRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const at = ((event.clientX - rect.left) / (rect.width || 1)) * 100;
+    if (state.index === null) {
+      const dx = event.clientX - state.x;
+      if (Math.abs(dx) < 2) return;
+      begin(state, dx < 0 ? 0 : 1, at - (dx / (rect.width || 1)) * 100, false);
+      state.samples = [{ t: event.timeStamp, p: thumbs[state.index ?? 0]!.pos.get() }];
+    }
+    follow(state, at, event.timeStamp);
+  }
+  function onPointerEnd(event: PointerEvent<HTMLDivElement>) {
+    const state = drag.current;
+    if (!state || state.pointer !== event.pointerId) return;
+    drag.current = null;
+    const index = state.index;
+    if (index === null) return;
+    const thumb = thumbs[index]!, current = latest.current, width = trackWidth();
+    const samples = state.samples, first = samples[0], last = samples[samples.length - 1];
+    const elapsed = last && first ? (last.t - first.t) / 1000 : 0;
+    const velocity = (elapsed > .008 && event.timeStamp - last!.t < 60 ? (last!.p - first!.p) / elapsed : 0) + thumb.lag.getVelocity();
+    // Momentum may carry the thumb at most one bar further; then a nearby bar edge claims it, so the range lines up with the data.
+    const binPct = 100 / bins;
+    const landing = clamp(state.raw + (event.type === "pointerup" ? clamp(project(velocity), -binPct, binPct) : 0), 0, 100);
+    let target = valueAt(landing);
+    if (snapToBins) {
+      const edgeValue = min + Math.round((target - min) / binSpan) * binSpan;
+      if ((Math.abs(pct(edgeValue) - landing) / 100) * width <= BIN_SNAP_PX) target = edgeValue;
+    }
+    const next = settle(index, target, current);
+    const from = thumb.pos.get() + thumb.lag.get(), goalPct = pct(next);
+    thumb.lag.jump(0);
+    thumb.pos.jump(from);
+    goal.current[index] = goalPct;
+    if (reduced) thumb.pos.jump(goalPct); else animate(thumb.pos, goalPct, { ...thumbSpring, velocity });
+    commit(index, next);
+    setDragging(null);
+    onValueCommit?.(latest.current);
+  }
+
+  function onKeyDown(index: number, event: KeyboardEvent<HTMLDivElement>) {
+    if (disabled) return;
+    const current = latest.current, now = current[index]!;
+    // A large move goes to the next bar edge in that direction, so keys walk the histogram bar by bar.
+    const edgeFrom = (direction: number) => { const at = (now - min) / binSpan; const next = direction > 0 ? Math.floor(at + 1e-6) + 1 : Math.ceil(at - 1e-6) - 1; return min + next * binSpan; };
+    const moves: Record<string, number> = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 2, PageDown: -2 };
+    let wanted: number;
+    if (event.key === "Home") wanted = lowOf(index, current);
+    else if (event.key === "End") wanted = highOf(index, current);
+    else if (event.key in moves) { const direction = Math.sign(moves[event.key]!); wanted = Math.abs(moves[event.key]!) === 2 || event.shiftKey ? edgeFrom(direction) : now + direction * step; }
+    else return;
+    event.preventDefault();
+    setLastActive(index);
+    const next = settle(index, wanted, current);
+    if (next === now) {
+      const toward = Math.sign(wanted - now);
+      if (toward && !reduced) animate(thumbs[index]!.pos, goal.current[index]!, { ...kickSpring, velocity: (toward * BUMP_PX / trackWidth()) * 100 });
+      return;
+    }
+    commit(index, next);
+    onValueCommit?.(latest.current);
+  }
+
+  const names = thumbLabels ?? [`${label}, minimum`, `${label}, maximum`];
+  const bars = counts.map((count, index) => <span key={index} className={styles.bar} style={{ height: `${count ? Math.max(4, (count / tallest) * 100) : 0}%` }} />);
+
+  return <RangeHistogramSliderView {...{ Thumb, bars, className, clipPath, cn, disabled, dragging, formatValue, highOf, label, labelId, lastActive, lowOf, motion, name, names, onKeyDown, onPointerDown, onPointerEnd, onPointerMove, reduced, styles, thumbs, thumbsRef, trackRef, values }} />;
+}
+
+export default RangeHistogramSlider;

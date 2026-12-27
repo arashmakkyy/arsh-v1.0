@@ -1,0 +1,32 @@
+{
+  "name": "faq-section",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Faq Section",
+  "description": "A searchable FAQ section with categorized questions, animated disclosure panels, and keyboard navigation.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "faq",
+    "section",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "search-field",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "search-field"
+  ],
+  "entry": "index.ts"
+}

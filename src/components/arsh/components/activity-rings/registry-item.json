@@ -1,0 +1,38 @@
+{
+  "name": "activity-rings",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Activity Rings",
+  "description": "Daily goals as concentric tick rings that sweep, count up, trace a second lap past 100%, and pair with a week picker and isolating legend.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "activity",
+    "rings",
+    "fitness",
+    "goals",
+    "week-picker",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "progress",
+    "gauge",
+    "usage-meter",
+    "activity-heatmap",
+    "animated-counter"
+  ],
+  "entry": "index.ts"
+}

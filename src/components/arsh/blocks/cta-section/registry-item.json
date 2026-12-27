@@ -1,0 +1,32 @@
+{
+  "name": "cta-section",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Cta Section",
+  "description": "A call-to-action section in centered, split, and dismissible banner layouts with buttons that confirm in place.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "cta",
+    "section",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button"
+  ],
+  "entry": "index.ts"
+}

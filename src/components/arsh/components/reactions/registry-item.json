@@ -1,0 +1,29 @@
+{
+  "name": "reactions",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Reactions",
+  "description": "A reaction bar for comments, posts, and release notes. Each pill shows one reaction and how many people chose it; the viewer's own reactions carry the accent.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "reactions",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-popover",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

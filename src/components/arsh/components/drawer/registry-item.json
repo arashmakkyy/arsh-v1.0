@@ -1,0 +1,29 @@
+{
+  "name": "drawer",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Drawer",
+  "description": "A slide-over drawer built on Radix with animated open and close transitions and configurable side placement.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "drawer",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dialog",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

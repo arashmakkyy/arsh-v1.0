@@ -1,0 +1,27 @@
+{
+  "name": "streamgraph",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Streamgraph",
+  "description": "Use a streamgraph for how the mix of several parts changes over time, when the overall shape matters more than exact values.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "streamgraph",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

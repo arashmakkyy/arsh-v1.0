@@ -1,0 +1,29 @@
+{
+  "name": "money-input",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Money Input",
+  "description": "A currency amount input with a currency picker, locale-aware formatting, and quick-add buttons.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "money",
+    "input",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

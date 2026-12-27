@@ -1,0 +1,29 @@
+{
+  "name": "blog-grid",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Blog Grid",
+  "description": "A journal-style blog grid with category filters, pagination, an optional featured post, and an in-place article reader.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "blog",
+    "grid",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

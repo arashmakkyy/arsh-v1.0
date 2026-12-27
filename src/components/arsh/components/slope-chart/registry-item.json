@@ -1,0 +1,28 @@
+{
+  "name": "slope-chart",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Slope Chart",
+  "description": "Use a slope chart to show how several items changed between exactly two moments, and how their order changed.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "slope",
+    "chart",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

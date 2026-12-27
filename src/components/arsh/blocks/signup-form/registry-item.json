@@ -1,0 +1,36 @@
+{
+  "name": "signup-form",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Signup Form",
+  "description": "A multi-step signup form with animated step transitions and validation.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "signup",
+    "form",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "checkbox",
+    "input",
+    "password-field",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button",
+    "checkbox",
+    "input",
+    "password-field"
+  ],
+  "entry": "index.ts"
+}

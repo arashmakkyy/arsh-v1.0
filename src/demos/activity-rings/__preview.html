@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Activity Rings preview</title>
+    <style>
+      html, body, #root { height: 100%; margin: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      import React from "react";
+      import { createRoot } from "react-dom/client";
+      import "@fontsource-variable/inter";
+      import "@fontsource-variable/geist";
+      import "/src/index.css";
+      import { ActivityRingsDemo } from "/src/demos/activity-rings/ActivityRingsDemo.tsx";
+
+      const params = new URLSearchParams(location.search);
+      if (params.get("theme") === "dark") {
+        document.documentElement.classList.add("dark");
+        document.documentElement.dataset.theme = "dark";
+      }
+      if (params.get("accent")) document.documentElement.dataset.accent = params.get("accent");
+      if (params.get("dir")) document.documentElement.dir = params.get("dir");
+
+      createRoot(document.getElementById("root")).render(React.createElement(ActivityRingsDemo));
+    </script>
+  </body>
+</html>

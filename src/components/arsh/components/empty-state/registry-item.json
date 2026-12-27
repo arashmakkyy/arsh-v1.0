@@ -1,0 +1,29 @@
+{
+  "name": "empty-state",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Empty State",
+  "description": "An empty-state panel with an illustration slot, title, description, and optional action.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "empty",
+    "state",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

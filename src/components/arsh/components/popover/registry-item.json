@@ -1,0 +1,24 @@
+{
+  "name": "popover",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Popover",
+  "description": "A popover panel anchored to a trigger with spring open and close animation and focus management.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "popover",
+    "rtl",
+    "dark-mode"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-popover",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [],
+  "related": [],
+  "entry": "index.ts"
+}

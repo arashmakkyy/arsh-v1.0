@@ -1,0 +1,29 @@
+{
+  "name": "form-field",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Form Field",
+  "description": "A form field wrapper that connects a label, hint, error message, and ARIA props to any control.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "form",
+    "field",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

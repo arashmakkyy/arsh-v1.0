@@ -1,0 +1,28 @@
+{
+  "name": "radio-cards",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Radio Cards",
+  "description": "Selectable option cards for choices that need more than a label: plans, shipping speeds, regions. One selection ring glides from card to card on a spring, so the eye follows the change.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "radio",
+    "cards",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

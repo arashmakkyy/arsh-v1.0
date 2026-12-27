@@ -1,0 +1,29 @@
+{
+  "name": "announcement-bar",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Announcement Bar",
+  "description": "A slim announcement bar that rotates through messages with optional controls, auto-play, action links, and dismiss.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "announcement",
+    "bar",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

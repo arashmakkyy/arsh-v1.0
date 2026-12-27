@@ -1,0 +1,27 @@
+{
+  "name": "stepper",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Stepper",
+  "description": "A steps indicator for onboarding, checkout, and setup flows. Place it above (horizontal) or beside (vertical) the step content and drive it with `current`; set `current` to `steps.length` once every step is done.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "stepper",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

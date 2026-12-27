@@ -1,0 +1,35 @@
+{
+  "name": "agent-loop",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Agent Loop",
+  "description": "An illustration of the agent loop: gather context, take action, verify, repeat, with a bright head circling three stations around the model.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "special",
+    "motion",
+    "illustration",
+    "ai",
+    "agent",
+    "agent-loop",
+    "tool-use",
+    "rtl",
+    "dark-mode"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-tooltip",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "text-shimmer"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

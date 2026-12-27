@@ -1,0 +1,38 @@
+{
+  "name": "sign-in",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Sign In",
+  "description": "A passwordless sign-in block with email, one-time code, and Google, Apple, and GitHub options.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "sign",
+    "in",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "button",
+    "input",
+    "otp-input",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "avatar",
+    "button",
+    "input",
+    "otp-input"
+  ],
+  "entry": "index.ts"
+}

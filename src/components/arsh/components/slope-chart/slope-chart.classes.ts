@@ -1,0 +1,31 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  figure: "arsh-slope-chart-figure [position:relative] [display:grid] [min-width:0] [margin:0] [color:var(--foreground)] [font-family:var(--font-body)] [letter-spacing:var(--tracking-body)]",
+  stage: "arsh-slope-chart-stage [position:relative] [min-width:0] [outline:none] [touch-action:pan-y] [user-select:none] [-webkit-user-select:none] [-webkit-tap-highlight-color:transparent]",
+  columns: "arsh-slope-chart-columns [position:relative] [height:28px]",
+  column: "arsh-slope-chart-column [position:absolute] [top:0] [color:var(--text-muted)] [font-size:var(--text-sm)] [line-height:20px] [white-space:nowrap]",
+  plot: "arsh-slope-chart-plot [position:relative]",
+  svg: "arsh-slope-chart-svg [display:block] [overflow:visible]",
+  axis: "arsh-slope-chart-axis [stroke:var(--border)] [stroke-width:1] [shape-rendering:crispEdges]",
+  item: "arsh-slope-chart-item [--ink:color-mix(in_oklab,var(--foreground)_36%,var(--surface))] [transition:opacity_var(--duration-standard)_var(--ease-standard)] [&[data-accent]]:[--ink:var(--series-1)] [&[data-on]:not([data-accent])]:[--ink:var(--foreground)] [&[data-dim]]:[opacity:.14] motion-reduce:[transition:none]",
+  line: "arsh-slope-chart-line [stroke:var(--ink)] [stroke-width:2] [stroke-linecap:round] [fill:none] [transition:stroke_var(--duration-fast)_var(--ease-standard)] motion-reduce:[transition:none]",
+  dot: "arsh-slope-chart-dot [fill:var(--ink)] [stroke:var(--surface)] [stroke-width:2] [transform-box:fill-box] [transform-origin:center] [transition:fill_var(--duration-fast)_var(--ease-standard)] motion-reduce:[transition:none]",
+  leader: "arsh-slope-chart-leader [fill:none] [stroke:var(--border-strong)] [stroke-width:1]",
+  labels: "arsh-slope-chart-labels [transition:opacity_var(--duration-standard)_var(--ease-standard)] [&[data-dim]]:[opacity:.3] motion-reduce:[transition:none]",
+  start: "arsh-slope-chart-start [position:absolute] [top:0] [display:flex] [height:20px] [align-items:center] [gap:8px] [margin-top:-10px] [font-size:var(--text-sm)] [line-height:20px] [white-space:nowrap] [pointer-events:none] [justify-content:flex-end] [max-width:100%] [.arsh-slope-chart-stage[data-narrow]_&]:[gap:6px] [.arsh-slope-chart-stage[data-narrow]_&]:[font-size:var(--text-xs)]",
+  end: "arsh-slope-chart-end [position:absolute] [top:0] [display:flex] [height:20px] [align-items:center] [gap:8px] [margin-top:-10px] [font-size:var(--text-sm)] [line-height:20px] [white-space:nowrap] [pointer-events:none] [.arsh-slope-chart-stage[data-narrow]_&]:[gap:6px] [.arsh-slope-chart-stage[data-narrow]_&]:[font-size:var(--text-xs)]",
+  name: "arsh-slope-chart-name [min-width:0] [overflow:hidden] [color:var(--text-secondary)] [text-overflow:ellipsis] [.arsh-slope-chart-labels[data-on]_&]:[color:var(--foreground)] [.arsh-slope-chart-labels[data-accent]_&]:[color:var(--foreground)]",
+  value: "arsh-slope-chart-value [color:var(--foreground)] [font-variant-numeric:tabular-nums] [.arsh-slope-chart-labels[data-accent]_&]:[font-weight:500]",
+  rank: "arsh-slope-chart-rank [display:inline-flex] [min-width:30px] [align-items:center] [gap:2px] [color:var(--text-muted)] [font-size:var(--text-xs)] [font-variant-numeric:tabular-nums] [&[data-move=up]]:[color:var(--text-secondary)]",
+  rankSwap: "arsh-slope-chart-rankSwap [position:relative] [display:inline-flex] [overflow:hidden]",
+  tooltip: "arsh-slope-chart-tooltip [position:absolute] [top:0] [inset-inline-start:0] [z-index:2] [display:grid] [min-width:168px] [max-width:min(240px,100%)] [gap:3px] [padding-block:10px] [padding-inline:12px] [border:1px_solid_var(--border)] [border-radius:14px] [background:var(--surface-raised)] [box-shadow:var(--shadow-floating)] [opacity:0] [pointer-events:none] [scale:.96] [transition:opacity_var(--duration-fast)_var(--ease-standard),scale_var(--duration-fast)_var(--ease-standard)] [.arsh-slope-chart-stage[data-active]_&]:[opacity:1] [.arsh-slope-chart-stage[data-active]_&]:[scale:1] motion-reduce:[transition:none]",
+  tipTitle: "arsh-slope-chart-tipTitle [margin-block:0_2px] [margin-inline:0] [color:var(--foreground)] [font-size:var(--text-sm)] [font-weight:500] [line-height:var(--leading-body)] [white-space:nowrap]",
+  tipRow: "arsh-slope-chart-tipRow [display:flex] [align-items:center] [justify-content:space-between] [gap:12px] [margin:0] [font-size:var(--text-sm)] [line-height:1.3]",
+  tipName: "arsh-slope-chart-tipName [color:var(--text-secondary)]",
+  tipValue: "arsh-slope-chart-tipValue [color:var(--foreground)] [font-weight:500] [font-variant-numeric:tabular-nums]",
+  tipMeta: "arsh-slope-chart-tipMeta [margin-block:2px_0] [margin-inline:0] [color:var(--text-muted)] [font-size:var(--text-xs)] [line-height:var(--leading-body)] [font-variant-numeric:tabular-nums]",
+  message: "arsh-slope-chart-message [display:grid] [min-height:160px] [place-items:center] [margin:0] [color:var(--text-muted)] [font-size:var(--text-sm)]",
+  srOnly: "arsh-slope-chart-srOnly [position:absolute] [width:1px] [height:1px] [overflow:hidden] [clip-path:inset(50%)] [white-space:nowrap]",
+};
+
+export default styles;

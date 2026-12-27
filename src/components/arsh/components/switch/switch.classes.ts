@@ -1,0 +1,9 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  switch: "arsh-switch-switch [display:inline-flex] [min-height:var(--control-height-md)] [align-items:center] [gap:var(--space-3)] [padding:0] [border:0] [color:var(--foreground)] [background:transparent] [font:inherit] [font-size:var(--text-sm)] [cursor:pointer] [-webkit-tap-highlight-color:transparent] [&:disabled]:[cursor:not-allowed] [&:disabled]:[opacity:.5] [&:focus-visible]:[outline:none]",
+  track: 'arsh-switch-track [position:relative] [box-sizing:border-box] [display:flex] [flex:0_0_auto] [width:42px] [height:24px] [align-items:center] [padding:3px] [border-radius:var(--radius-pill)] [background:var(--control-track)] [isolation:isolate] [transition:background-color_var(--duration-fast)_var(--ease-standard)] [&::before]:[content:""] [&::before]:[position:absolute] [&::before]:[inset:0] [&::before]:[z-index:-1] [&::before]:[border-radius:inherit] [&::before]:[background:var(--control-on)] [&::before]:[opacity:0] [&::before]:[transition:opacity_var(--duration-standard)_var(--ease-standard)] [.arsh-switch-switch[data-state=checked]_&::before]:[opacity:1] [@media(hover:hover)_and_(pointer:fine)]:[.arsh-switch-switch[data-state=unchecked]:hover:not(:disabled)_&]:[background:var(--control-track-hover)] motion-reduce:[transition:none] motion-reduce:[&::before]:[transition:none]',
+  thumb: "arsh-switch-thumb [flex:0_0_auto] [width:18px] [height:18px] [border-radius:var(--radius-pill)] [background:var(--control-thumb)] [box-shadow:var(--control-thumb-shadow)] [will-change:transform] [transition:background-color_var(--duration-standard)_var(--ease-standard)] [.arsh-switch-switch[data-state=checked]_&]:[background:var(--control-thumb-on)] motion-reduce:[transition:none]",
+  label: "arsh-switch-label [line-height:var(--leading-body)]",
+};
+
+export default styles;

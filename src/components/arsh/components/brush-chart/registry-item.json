@@ -1,0 +1,28 @@
+{
+  "name": "brush-chart",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Brush Chart",
+  "description": "Use a brush chart for a long, dense time series where people need the whole history and a close look at any stretch of it.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "brush",
+    "chart",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "password-field",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Password Field",
+  "description": "A password input with a reveal toggle and description or error states.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "password",
+    "field",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

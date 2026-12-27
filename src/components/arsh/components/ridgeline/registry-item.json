@@ -1,0 +1,27 @@
+{
+  "name": "ridgeline",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Ridgeline",
+  "description": "Use a ridgeline to compare the shape of many distributions at once, such as daily temperatures by month or response times by region.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "ridgeline",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

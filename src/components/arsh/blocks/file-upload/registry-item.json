@@ -1,0 +1,29 @@
+{
+  "name": "file-upload",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "File Upload",
+  "description": "A file-upload block with drag-and-drop, an upload queue, per-file progress, size validation, and cancel or retry handling.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "file",
+    "upload",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

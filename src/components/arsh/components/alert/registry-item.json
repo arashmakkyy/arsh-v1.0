@@ -1,0 +1,28 @@
+{
+  "name": "alert",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Alert",
+  "description": "An inline alert with semantic tones, an icon, title, description, and optional action or dismiss button.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "alert",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

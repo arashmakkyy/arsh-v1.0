@@ -1,0 +1,29 @@
+{
+  "name": "shortcut-recorder",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Shortcut Recorder",
+  "description": "A keyboard shortcut recorder field that captures key combinations and displays them as key caps.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "shortcut",
+    "recorder",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

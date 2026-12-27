@@ -1,0 +1,29 @@
+{
+  "name": "search-field",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Search Field",
+  "description": "A search input with a leading icon, clear button, and label.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "search",
+    "field",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

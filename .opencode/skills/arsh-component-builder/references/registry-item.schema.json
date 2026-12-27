@@ -1,0 +1,23 @@
+{
+  "$comment": "Canonical registry-item.json manifest placed inside src/components/arsh/<components|blocks|screens>/<name>/registry-item.json",
+  "name": "example-item",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "free",
+  "title": "Example Item",
+  "description": "One-to-two sentence intent description surfaced in MCP search_components, catalog.json, and llms.txt.",
+  "categories": ["actions"],
+  "tags": ["button", "motion", "rtl"],
+  "builtFrom": [],
+  "dependencies": ["motion", "lucide-react"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "$rules": {
+    "type": "Use 'registry:ui' for components/, and 'registry:block' for both blocks/ and screens/.",
+    "kind": "Must match folder: 'component' (components/), 'block' (blocks/), or 'screen' (screens/).",
+    "tier": "'free' publishes to dist-registry/r/<name>.json; 'pro' publishes to dist-registry/r/pro/<name>.json.",
+    "registryDependencies": "Never include 'arsh-foundation'. Use 'arsh-motion-tokens' and any sibling arsh item names.",
+    "dependencies": "Must include every external npm package imported in the folder (excluding react and react-dom)."
+  }
+}

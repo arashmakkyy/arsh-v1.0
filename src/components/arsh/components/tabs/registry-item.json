@@ -1,0 +1,29 @@
+{
+  "name": "tabs",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Tabs",
+  "description": "Animated tabs with a sliding active indicator, directional panel transitions, and keyboard navigation.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "tabs",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-tabs",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

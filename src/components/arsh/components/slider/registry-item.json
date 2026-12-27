@@ -1,0 +1,27 @@
+{
+  "name": "slider",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Slider",
+  "description": "A value or a range on a track. The thumb follows the pointer 1:1, rubber-bands past its limits, and settles on the step grid with the velocity of the release; pressing the track springs the nearest thumb there.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "slider",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

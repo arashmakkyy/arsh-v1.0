@@ -1,0 +1,29 @@
+{
+  "name": "dialog",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Dialog",
+  "description": "A modal dialog built on Radix with animated open and close transitions, focus trapping, and scroll locking.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "dialog",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dialog",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

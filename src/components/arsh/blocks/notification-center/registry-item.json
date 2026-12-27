@@ -1,0 +1,33 @@
+{
+  "name": "notification-center",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Notification Center",
+  "description": "A notification bell and popover center with unread state, mark-as-read, dismiss, and cascading bulk actions.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "notification",
+    "center",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-popover",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "avatar"
+  ],
+  "entry": "index.ts"
+}

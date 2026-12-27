@@ -1,0 +1,28 @@
+{
+  "name": "filter-toolbar",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Filter Toolbar",
+  "description": "An Add filter button that grows into its own menu: pick a field, then a value. The shape springs between the button and the panel, and the panel renders in place, so keep its ancestors free of overflow clipping.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "filter",
+    "toolbar",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

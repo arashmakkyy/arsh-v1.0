@@ -1,0 +1,29 @@
+{
+  "name": "mention-input",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Mention Input",
+  "description": "A textarea with `@` people and `#` channel mentions. Mentions are atomic: the caret steps over them and one Backspace removes the whole token.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "mention",
+    "input",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

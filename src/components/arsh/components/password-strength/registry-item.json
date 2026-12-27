@@ -1,0 +1,28 @@
+{
+  "name": "password-strength",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Password Strength",
+  "description": "A password input with a reveal toggle, rule checklist, and animated strength meter.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "password",
+    "strength",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

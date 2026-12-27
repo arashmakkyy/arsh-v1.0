@@ -1,0 +1,28 @@
+{
+  "name": "reorderable-list",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Reorderable List",
+  "description": "A drag-and-drop reorderable list with keyboard support and spring-settled drop animation.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "reorderable",
+    "list",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

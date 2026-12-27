@@ -1,0 +1,40 @@
+{
+  "name": "ai-command",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "AI Command",
+  "description": "A Cmd+K command palette with an AI mode: search pages and actions, press Tab to ask a question, and watch the answer stream in place with numbered sources and runnable next steps.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "special",
+    "ai",
+    "command-palette",
+    "cmd-k",
+    "keyboard",
+    "streaming",
+    "citations",
+    "motion",
+    "rtl",
+    "dark-mode"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "kbd",
+    "text-shimmer"
+  ],
+  "related": [
+    "command-palette",
+    "kbd",
+    "text-shimmer"
+  ],
+  "entry": "index.ts"
+}

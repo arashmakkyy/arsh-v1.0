@@ -1,0 +1,29 @@
+{
+  "name": "tree-view",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Tree View",
+  "description": "A hierarchical tree view with expandable rows, indent guides, selection, and keyboard navigation.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "tree",
+    "view",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

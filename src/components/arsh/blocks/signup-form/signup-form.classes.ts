@@ -1,0 +1,32 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles: Record<string, string> = {
+  block: "arsh-signup-form-block [container:signup_/_inline-size] [width:min(100%,432px)] [min-width:0] [overflow:hidden] [border:1px_solid_var(--border)] [border-radius:var(--radius-surface)] [background:var(--surface)] [color:var(--foreground)] [font-family:var(--font-body)] [letter-spacing:var(--tracking-body)] [@media(max-width:480px)]:[border-radius:var(--radius-panel)]",
+  viewport: "arsh-signup-form-viewport [overflow:hidden]",
+  track: "arsh-signup-form-track [position:relative]",
+  step: "arsh-signup-form-step [display:grid] [min-width:0] [padding:var(--space-8)] [@container_signup_(max-width:380px)]:[padding-block:var(--space-6)] [@container_signup_(max-width:380px)]:[padding-inline:var(--space-5)]",
+  heading: "arsh-signup-form-heading [display:grid] [gap:var(--space-2)] [margin-bottom:var(--space-6)] [&_h2]:[margin:0] [&_h2]:[font-family:var(--font-display)] [&_h2]:[font-size:var(--text-3xl)] [&_h2]:[font-weight:400] [&_h2]:[letter-spacing:var(--tracking-display)] [&_h2]:[line-height:var(--leading-display)] [&_h2]:[text-wrap:balance] [&_h2]:[outline:none] [&_p]:[margin:0] [&_p]:[color:var(--text-secondary)] [&_p]:[font-size:var(--text-sm)] [&_p]:[line-height:var(--leading-body)] [&_p]:[text-wrap:pretty] [@container_signup_(max-width:380px)]:[&_h2]:[font-size:var(--text-2xl)]",
+  address: "arsh-signup-form-address [color:var(--foreground)] [overflow-wrap:anywhere]",
+  sso: "arsh-signup-form-sso [display:grid] [grid-template-columns:repeat(3,minmax(0,1fr))] [gap:var(--space-2)]",
+  ssoButton: "arsh-signup-form-ssoButton [.arsh-signup-form-sso_&]:[min-width:0] [.arsh-signup-form-sso_&]:[padding-inline:var(--space-2)] [@container_signup_(max-width:380px)]:[.arsh-signup-form-sso_&]:[gap:6px] [@container_signup_(max-width:380px)]:[.arsh-signup-form-sso_&]:[font-size:var(--text-xs)]",
+  providerMark: "arsh-signup-form-providerMark [flex:none]",
+  divider: 'arsh-signup-form-divider [display:flex] [align-items:center] [gap:var(--space-3)] [margin-block:var(--space-5)] [margin-inline:0] [color:var(--text-muted)] [font-size:var(--text-xs)] [line-height:1] [&::before]:[flex:1] [&::before]:[height:1px] [&::before]:[background:var(--border)] [&::before]:[content:""] [&::after]:[flex:1] [&::after]:[height:1px] [&::after]:[background:var(--border)] [&::after]:[content:""]',
+  form: "arsh-signup-form-form [display:grid] [gap:var(--space-4)]",
+  wide: "arsh-signup-form-wide [width:100%]",
+  passwordGroup: "arsh-signup-form-passwordGroup [display:grid] [min-width:0]",
+  feedback: "arsh-signup-form-feedback [display:flex] [min-height:18px] [align-items:center] [justify-content:space-between] [gap:var(--space-3)] [margin-top:var(--space-2)] [font-size:var(--text-xs)] [line-height:var(--leading-body)]",
+  feedbackText: "arsh-signup-form-feedbackText [position:relative] [min-width:0] [flex:1] [color:var(--text-muted)] [&_>_span]:[display:block] [&[data-error]]:[color:var(--danger)]",
+  meter: "arsh-signup-form-meter [display:flex] [flex:none] [gap:3px] [&_span]:[width:20px] [&_span]:[height:3px] [&_span]:[border-radius:var(--radius-pill)] [&_span]:[background:var(--border)] [&_span]:[transition:background-color_var(--duration-fast)_var(--ease-standard)] [&_span[data-on]]:[background:var(--accent)] [&[data-level=1]_span[data-on]]:[background:var(--danger)] [&[data-level=2]_span[data-on]]:[background:var(--warning)] [&[data-level=4]_span[data-on]]:[background:var(--success)] [@container_signup_(max-width:380px)]:[&_span]:[width:14px] motion-reduce:[&_span]:[transition:none]",
+  updates: "arsh-signup-form-updates [margin-block:calc(var(--space-2)_*_-1)_calc(var(--space-2)_*_-1)] [margin-inline:calc((var(--control-height-md)_-_18px)_/_-2)_0]",
+  row: "arsh-signup-form-row [overflow:hidden]",
+  submitError: "arsh-signup-form-submitError [margin:0] [color:var(--danger)] [font-size:var(--text-xs)] [line-height:var(--leading-body)]",
+  legal: "arsh-signup-form-legal [margin-block:var(--space-4)_0] [margin-inline:0] [color:var(--text-muted)] [font-size:var(--text-xs)] [line-height:var(--leading-body)] [text-wrap:pretty]",
+  textButton: "arsh-signup-form-textButton [border:0] [padding:0] [background:none] [color:var(--text-secondary)] [font:inherit] [text-decoration:underline] [text-decoration-color:var(--border-strong)] [text-underline-offset:3px] [cursor:pointer] [transition:color_var(--duration-fast)_var(--ease-standard),text-decoration-color_var(--duration-fast)_var(--ease-standard)] [.arsh-signup-form-switch_&]:[color:var(--foreground)] [.arsh-signup-form-switch_&]:[font-weight:500] [.arsh-signup-form-switch_&]:[text-decoration-color:transparent] [@media(hover:hover)_and_(pointer:fine)]:[&:hover]:[color:var(--foreground)] [@media(hover:hover)_and_(pointer:fine)]:[&:hover]:[text-decoration-color:currentColor] motion-reduce:[transition:none]",
+  success: "arsh-signup-form-success [display:block] [width:48px] [height:48px] [margin-bottom:var(--space-6)] [overflow:visible] [color:var(--success)]",
+  details: "arsh-signup-form-details [display:grid] [margin-block:0_var(--space-6)] [margin-inline:0] [border-top:1px_solid_var(--border)] [padding:0] [&_div]:[display:flex] [&_div]:[justify-content:space-between] [&_div]:[gap:var(--space-4)] [&_div]:[border-bottom:1px_solid_var(--border)] [&_div]:[padding-block:var(--space-3)] [&_div]:[padding-inline:0] [&_div]:[font-size:var(--text-sm)] [&_div]:[line-height:var(--leading-body)] [&_dt]:[color:var(--text-secondary)] [&_dd]:[margin:0] [&_dd]:[text-align:end]",
+  footer: "arsh-signup-form-footer [display:flex] [min-height:48px] [flex-wrap:wrap] [align-items:center] [justify-content:space-between] [gap:var(--space-1)_var(--space-4)] [border-top:1px_solid_var(--border)] [padding-block:var(--space-3)] [padding-inline:var(--space-8)] [color:var(--text-muted)] [font-size:var(--text-xs)] [line-height:var(--leading-body)] [@container_signup_(max-width:380px)]:[padding-inline:var(--space-5)]",
+  status: "arsh-signup-form-status [position:relative] [display:block] [min-width:0] [flex:1_1_12rem] [&_>_span]:[display:block] [&_>_span]:[overflow:hidden] [&_>_span]:[text-overflow:ellipsis] [&_>_span]:[white-space:nowrap]",
+  switch: "arsh-signup-form-switch [color:var(--text-secondary)] [white-space:nowrap]",
+  srOnly: "arsh-signup-form-srOnly [position:absolute] [width:1px] [height:1px] [overflow:hidden] [clip-path:inset(50%)] [white-space:nowrap]",
+};
+
+export default styles;

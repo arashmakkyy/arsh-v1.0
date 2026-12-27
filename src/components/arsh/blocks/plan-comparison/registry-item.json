@@ -1,0 +1,36 @@
+{
+  "name": "plan-comparison",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Plan Comparison",
+  "description": "A two-plan comparison table: pricing animates when the billing period changes, rows spring when shared features are filtered out, and selecting a plan highlights its column. Fully responsive down to narrow widths.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "plan",
+    "comparison",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "segmented-control",
+    "switch",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button",
+    "segmented-control",
+    "switch"
+  ],
+  "entry": "index.ts"
+}

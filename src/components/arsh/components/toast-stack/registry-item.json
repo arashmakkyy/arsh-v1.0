@@ -1,0 +1,29 @@
+{
+  "name": "toast-stack",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Toast Stack",
+  "description": "The viewport for a toast stack. Render it once inside a `ToastStackProvider` and call `useToastStack()` anywhere below.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "toast",
+    "stack",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

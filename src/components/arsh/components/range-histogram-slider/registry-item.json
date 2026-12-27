@@ -1,0 +1,29 @@
+{
+  "name": "range-histogram-slider",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Range Histogram Slider",
+  "description": "A two-thumb range slider over a histogram of the data it filters.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "range",
+    "histogram",
+    "slider",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

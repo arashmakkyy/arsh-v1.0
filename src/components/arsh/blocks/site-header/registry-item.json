@@ -1,0 +1,29 @@
+{
+  "name": "site-header",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Site Header",
+  "description": "A responsive website header in mega-menu, simple, and centered layouts with sticky scroll behavior and mobile navigation.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "site",
+    "header",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

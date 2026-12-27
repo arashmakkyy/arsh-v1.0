@@ -1,0 +1,3 @@
+@keyframes arsh-text-reveal-rise {from { transform: translateY(.62em); } }
+@keyframes arsh-text-reveal-fade {from { opacity: 0; } }
+@keyframes arsh-text-reveal-focus {from { filter: blur(var(--reveal-blur, 4px)); } }

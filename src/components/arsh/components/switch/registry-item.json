@@ -1,0 +1,28 @@
+{
+  "name": "switch",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Switch",
+  "description": "A toggle switch with a spring-animated thumb, label, and accessible checked state.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "switch",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-switch",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "command-palette",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Command Palette",
+  "description": "A keyboard-first command palette with grouped search results, recent history, and nested pages.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "command",
+    "palette",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

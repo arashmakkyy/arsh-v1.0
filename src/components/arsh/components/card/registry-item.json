@@ -1,0 +1,29 @@
+{
+  "name": "card",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Card",
+  "description": "A surface card with a title, description, metadata row, status, and an expandable details section.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "card",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dialog",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

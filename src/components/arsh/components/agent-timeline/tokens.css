@@ -1,0 +1,903 @@
+/* Scoped rules for Agent Timeline. All geometry is logical; no global element resets. */
+
+.arsh-agent-timeline {
+  --arsh-at-tint: 24%;
+  --arsh-at-shine: color-mix(in oklab, var(--background) 62%, transparent);
+  --arsh-at-edge: -2px;
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+  color: var(--foreground);
+  font-size: var(--text-sm, 0.8125rem);
+  line-height: 1.4;
+  letter-spacing: var(--tracking-body, -0.01em);
+}
+
+.dark .arsh-agent-timeline,
+[data-theme="dark"] .arsh-agent-timeline,
+.arsh-agent-timeline.dark,
+.arsh-agent-timeline[data-theme="dark"] {
+  --arsh-at-tint: 34%;
+  --arsh-at-shine: color-mix(in oklab, var(--foreground) 22%, transparent);
+}
+
+.arsh-agent-timeline[data-rtl="true"] {
+  --arsh-at-edge: 2px;
+}
+
+.arsh-at-inner {
+  --arsh-at-gutter: 20px;
+  --arsh-at-label-w: 176px;
+  --arsh-at-plot-min: 320px;
+  --arsh-at-row: 44px;
+  --arsh-at-bar: 16px;
+  --arsh-at-pad: 6px;
+  --arsh-at-axis-h: 30px;
+  display: grid;
+  min-width: 0;
+  gap: var(--space-4, 1rem);
+  padding-block: 18px;
+}
+
+.arsh-at-header {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  padding-inline: var(--arsh-at-gutter);
+}
+
+.arsh-at-title {
+  margin: 0;
+  color: var(--foreground);
+  font-size: var(--text-base, 0.9375rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: var(--tracking-body, -0.01em);
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+.arsh-at-status {
+  display: grid;
+  min-width: 0;
+  color: var(--text-secondary);
+}
+
+.arsh-at-layer {
+  grid-area: 1 / 1;
+  min-width: 0;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--duration-instant, 0.1s) var(--ease-standard),
+    visibility 0s linear var(--duration-instant, 0.1s);
+}
+
+.arsh-at-layer[data-on] {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity var(--duration-fast, 0.15s) var(--ease-enter),
+    visibility 0s;
+}
+
+.arsh-at-word {
+  display: inline-grid;
+  color: var(--foreground);
+}
+
+.arsh-at-word-item {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transition: opacity var(--duration-instant, 0.1s) var(--ease-standard);
+}
+
+.arsh-at-word-item[data-on] {
+  opacity: 1;
+  transition: opacity var(--duration-fast, 0.15s) var(--ease-enter);
+}
+
+.arsh-at-shimmer {
+  display: inline-block;
+  background-image: linear-gradient(
+    90deg,
+    var(--text-secondary) 0%,
+    var(--foreground) 48%,
+    var(--text-secondary) 100%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.arsh-at-shimmer[data-animated] {
+  animation: arsh-at-shimmer 1.5s var(--ease-in-out) infinite;
+}
+
+.arsh-at-part {
+  color: var(--foreground);
+  white-space: nowrap;
+}
+
+.arsh-at-unit {
+  color: var(--text-secondary);
+}
+
+.arsh-at-count {
+  display: inline-grid;
+  justify-items: end;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.arsh-at-count > * {
+  grid-area: 1 / 1;
+}
+
+.arsh-at-count-sizer {
+  visibility: hidden;
+}
+
+.arsh-at-count-value {
+  color: var(--foreground);
+}
+
+.arsh-at-sep {
+  color: var(--text-muted);
+}
+
+.arsh-at-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.arsh-at-done-icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-inline-end: 6px;
+  color: var(--success);
+  vertical-align: -3px;
+}
+
+.arsh-at-scroller {
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.arsh-at-body {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: var(--arsh-at-label-w) minmax(
+      calc(var(--arsh-at-plot-min) + 12px + var(--arsh-at-gutter)),
+      1fr
+    );
+}
+
+.arsh-at-labels {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 6;
+  min-width: 0;
+  padding-block-start: var(--arsh-at-pad);
+  padding-inline-end: 12px;
+  padding-block-end: var(--arsh-at-axis-h);
+  padding-inline-start: var(--arsh-at-gutter);
+  background: var(--surface);
+  transition: box-shadow var(--duration-fast, 0.15s) var(--ease-standard);
+}
+
+.arsh-at-scroller[data-scrolled] .arsh-at-labels {
+  box-shadow: 1px 0 0 var(--border);
+}
+
+.arsh-agent-timeline[data-rtl="true"] .arsh-at-scroller[data-scrolled] .arsh-at-labels {
+  box-shadow: -1px 0 0 var(--border);
+}
+
+.arsh-at-label {
+  display: grid;
+  height: var(--arsh-at-row);
+  min-width: 0;
+  grid-template-columns: 8px minmax(0, 1fr);
+  grid-template-areas:
+    "dot name"
+    ". model";
+  align-content: center;
+  align-items: center;
+  column-gap: 10px;
+}
+
+.arsh-at-label-text {
+  display: contents;
+}
+
+.arsh-at-dot {
+  grid-area: dot;
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--c);
+}
+
+.arsh-at-name {
+  grid-area: name;
+  overflow: hidden;
+  color: var(--foreground);
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.arsh-at-model {
+  grid-area: model;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-muted);
+  font-size: var(--text-xs, 0.75rem);
+}
+
+.arsh-at-model-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.arsh-at-mark {
+  display: inline-grid;
+  width: 12px;
+  height: 12px;
+  flex: none;
+  color: var(--text-secondary);
+}
+
+.arsh-at-mark > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.arsh-at-track {
+  min-width: 0;
+  padding-inline-start: 12px;
+  padding-inline-end: var(--arsh-at-gutter);
+}
+
+.arsh-at-plot {
+  position: relative;
+  height: calc(var(--rows-h, 0px) + var(--arsh-at-axis-h));
+}
+
+.arsh-at-grid {
+  position: absolute;
+  inset-block: 0 var(--arsh-at-axis-h);
+  inset-inline: 0;
+  pointer-events: none;
+}
+
+.arsh-at-gridline {
+  position: absolute;
+  inset-block: 0;
+  width: 1px;
+  margin-inline-start: -0.5px;
+  background: var(--border-subtle);
+}
+
+.arsh-at-row {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: calc(var(--arsh-at-pad) + var(--arsh-at-row) * var(--row-index));
+  z-index: 2;
+  height: var(--arsh-at-row);
+  pointer-events: none;
+}
+
+.arsh-at-span {
+  --fill: color-mix(in oklab, var(--c) var(--arsh-at-tint), var(--surface));
+  position: absolute;
+  inset-block-start: calc((var(--arsh-at-row) - var(--arsh-at-bar)) / 2);
+  inset-inline-start: calc(var(--s) / var(--axis) * 100% + 0.75px);
+  display: grid;
+  width: max(
+    0px,
+    calc(clamp(0, var(--now, 0) - var(--s), var(--d)) / var(--axis) * 100% - 1.5px)
+  );
+  height: var(--arsh-at-bar);
+  place-items: center;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: var(--fill);
+  color: var(--surface);
+  font: inherit;
+  cursor: pointer;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    opacity var(--duration-fast, 0.15s) var(--ease-standard),
+    background-color var(--duration-fast, 0.15s) var(--ease-standard),
+    box-shadow var(--duration-fast, 0.15s) var(--ease-standard),
+    border-radius var(--duration-fast, 0.15s) var(--ease-standard);
+}
+
+.arsh-at-span[data-kind="tool"] {
+  --fill: var(--c);
+}
+
+.arsh-at-span[data-kind="waiting"] {
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      color-mix(in oklab, var(--c) 30%, transparent) 0 1px,
+      transparent 1px 5px
+    ),
+    color-mix(in oklab, var(--c) 5%, var(--surface));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--c) 24%, transparent);
+}
+
+.arsh-at-span[data-state="active"] {
+  border-start-end-radius: 1.5px;
+  border-end-end-radius: 1.5px;
+  box-shadow: inset var(--arsh-at-edge) 0 0 var(--c);
+}
+
+.arsh-at-span[data-kind="tool"][data-state="active"] {
+  box-shadow: inset var(--arsh-at-edge) 0 0 color-mix(in oklab, var(--c) 70%, var(--foreground));
+}
+
+.arsh-at-span[data-kind="waiting"][data-state="active"] {
+  box-shadow:
+    inset 0 0 0 1px color-mix(in oklab, var(--c) 24%, transparent),
+    inset var(--arsh-at-edge) 0 0 var(--c);
+}
+
+.arsh-at-span[data-state="active"]:not([data-kind="waiting"])::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, var(--arsh-at-shine), transparent) no-repeat;
+  background-size: 28px 100%;
+  animation: arsh-at-shine 1.5s var(--ease-in-out) infinite;
+}
+
+.arsh-at-span[data-failed] {
+  background: color-mix(in oklab, var(--danger) 14%, var(--surface));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--danger) 55%, transparent);
+  color: var(--danger);
+}
+
+.arsh-at-span[data-dim] {
+  opacity: 0.28;
+}
+
+.arsh-at-span:focus-visible {
+  outline: 2px solid var(--focus-outline, var(--accent));
+  outline-offset: 2px;
+}
+
+.arsh-at-span-icon {
+  width: 11px;
+  height: 11px;
+  animation: arsh-at-appear var(--duration-fast, 0.15s) var(--ease-enter);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .arsh-at-span:hover {
+    --fill: color-mix(in oklab, var(--c) calc(var(--arsh-at-tint) + 10%), var(--surface));
+  }
+
+  .arsh-at-span[data-kind="tool"]:hover {
+    --fill: color-mix(in oklab, var(--c) 86%, var(--foreground));
+  }
+}
+
+.arsh-at-links,
+.arsh-at-ports {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.arsh-at-links {
+  z-index: 1;
+}
+
+.arsh-at-ports {
+  z-index: 3;
+}
+
+.arsh-at-link {
+  position: absolute;
+  box-sizing: border-box;
+  border: 0 solid var(--c);
+  transition: opacity var(--duration-fast, 0.15s) var(--ease-standard);
+}
+
+.arsh-at-link[data-shape="out"][data-dir="down"] {
+  border-block-end-width: 1.5px;
+  border-inline-start-width: 1.5px;
+  border-end-start-radius: 7px;
+}
+
+.arsh-at-link[data-shape="out"][data-dir="up"] {
+  border-block-start-width: 1.5px;
+  border-inline-start-width: 1.5px;
+  border-start-start-radius: 7px;
+}
+
+.arsh-at-link[data-shape="in"][data-dir="up"] {
+  border-block-end-width: 1.5px;
+  border-inline-end-width: 1.5px;
+  border-end-end-radius: 7px;
+}
+
+.arsh-at-link[data-shape="in"][data-dir="down"] {
+  border-block-start-width: 1.5px;
+  border-inline-end-width: 1.5px;
+  border-start-end-radius: 7px;
+}
+
+.arsh-at-link[data-shape="line"] {
+  border-inline-start-width: 1.5px;
+}
+
+.arsh-at-link[data-draw][data-dir="down"] {
+  animation: arsh-at-draw-down var(--duration-considered, 0.36s) var(--ease-standard) backwards;
+}
+
+.arsh-at-link[data-draw][data-dir="up"] {
+  animation: arsh-at-draw-up var(--duration-considered, 0.36s) var(--ease-standard) backwards;
+}
+
+.arsh-at-port {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  margin-block-start: -3.5px;
+  margin-inline-start: -3.5px;
+  border-radius: 50%;
+  background: var(--c);
+  box-shadow: 0 0 0 1.5px var(--surface);
+  transition: opacity var(--duration-fast, 0.15s) var(--ease-standard);
+}
+
+.arsh-at-port[data-draw] {
+  animation: arsh-at-port-in var(--duration-fast, 0.15s) var(--ease-enter) var(--delay)
+    backwards;
+}
+
+.arsh-at-plot[data-path] .arsh-at-link:not([data-hot]),
+.arsh-at-plot[data-path] .arsh-at-port:not([data-hot]) {
+  opacity: 0.16;
+}
+
+.arsh-at-playhead {
+  position: absolute;
+  z-index: 4;
+  inset-block-start: 0;
+  inset-inline-start: calc(min(var(--now, 0), var(--axis)) / var(--axis) * 100%);
+  width: 1px;
+  height: var(--rows-h);
+  margin-inline-start: -0.5px;
+  background: var(--link-accent, var(--accent));
+  opacity: 0.5;
+  pointer-events: none;
+  transition: opacity var(--duration-standard, 0.22s) var(--ease-standard);
+}
+
+.arsh-at-playhead[data-settled] {
+  opacity: 0;
+}
+
+.arsh-at-axis {
+  position: absolute;
+  z-index: 5;
+  inset-block-start: var(--rows-h);
+  inset-inline: 0;
+  height: var(--arsh-at-axis-h);
+  border-block-start: 1px solid var(--border);
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.arsh-at-axis[data-live] {
+  cursor: default;
+}
+
+.arsh-at-tick {
+  position: absolute;
+  inset-block-start: 9px;
+  color: var(--text-muted);
+  font-size: var(--text-xs, 0.75rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.arsh-agent-timeline[data-rtl="true"] .arsh-at-tick {
+  transform: translateX(50%);
+}
+
+.arsh-at-knob {
+  position: absolute;
+  inset-block-start: -1px;
+  inset-inline-start: calc(min(var(--now, 0), var(--axis)) / var(--axis) * 100%);
+  width: 9px;
+  height: 9px;
+  margin-block-start: -4.5px;
+  margin-inline-start: -4.5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--surface);
+  pointer-events: none;
+  transition: transform var(--duration-fast, 0.15s) var(--ease-standard);
+}
+
+.arsh-at-knob:focus-visible {
+  outline: 2px solid var(--focus-outline, var(--accent));
+  outline-offset: 2px;
+  transform: scale(1.3);
+}
+
+.arsh-at-knob[data-active] {
+  transform: scale(1.3);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .arsh-at-axis:not([data-live]):hover .arsh-at-knob {
+    transform: scale(1.3);
+  }
+}
+
+.arsh-at-footer {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  padding-inline: var(--arsh-at-gutter);
+}
+
+.arsh-at-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.arsh-at-glyph {
+  display: grid;
+  width: 16px;
+  height: 16px;
+}
+
+.arsh-at-glyph > svg {
+  grid-area: 1 / 1;
+  transition: opacity var(--duration-instant, 0.1s) var(--ease-standard);
+}
+
+.arsh-at-glyph-play {
+  transform: translateX(0.5px);
+  transition-duration: var(--duration-fast, 0.15s);
+}
+
+.arsh-at-glyph-pause {
+  opacity: 0;
+}
+
+.arsh-agent-timeline[data-rtl="true"] .arsh-at-glyph-play {
+  transform: translateX(-0.5px) scaleX(-1);
+}
+
+.arsh-at-glyph[data-playing] .arsh-at-glyph-play {
+  opacity: 0;
+  transition-duration: var(--duration-instant, 0.1s);
+}
+
+.arsh-at-glyph[data-playing] .arsh-at-glyph-pause {
+  opacity: 1;
+  transition-duration: var(--duration-fast, 0.15s);
+}
+
+.arsh-at-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  margin: 0;
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: var(--text-xs, 0.75rem);
+  line-height: 1.4;
+  list-style: none;
+}
+
+.arsh-at-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.arsh-at-swatch {
+  --c: var(--text-secondary);
+  width: 14px;
+  height: 8px;
+  border-radius: 3px;
+}
+
+.arsh-at-swatch[data-kind="thinking"] {
+  background: color-mix(in oklab, var(--c) 28%, var(--surface));
+}
+
+.arsh-at-swatch[data-kind="tool"] {
+  background: var(--c);
+}
+
+.arsh-at-swatch[data-kind="waiting"] {
+  background: repeating-linear-gradient(
+    -45deg,
+    color-mix(in oklab, var(--c) 40%, transparent) 0 1px,
+    transparent 1px 4px
+  );
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--c) 30%, transparent);
+}
+
+.arsh-at-legend-icon,
+.arsh-at-legend-failed {
+  width: 13px;
+  height: 13px;
+}
+
+.arsh-at-legend-icon {
+  color: var(--text-muted);
+}
+
+.arsh-at-legend-failed {
+  color: var(--danger);
+}
+
+.arsh-agent-timeline[data-rtl="true"] .arsh-at-legend-icon {
+  transform: scaleX(-1);
+}
+
+.arsh-at-card-layer {
+  position: absolute;
+  z-index: 20;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: min(280px, calc(100% - 16px));
+  pointer-events: none;
+}
+
+.arsh-at-card {
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-raised);
+  box-shadow: var(--shadow-floating);
+  text-align: start;
+}
+
+.arsh-at-card-body {
+  display: grid;
+  gap: 3px;
+  padding: 12px 14px;
+}
+
+.arsh-at-card-head {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: var(--text-xs, 0.75rem);
+  line-height: 1.4;
+}
+
+.arsh-at-card-agent {
+  flex: none;
+  color: var(--foreground);
+  font-weight: 500;
+}
+
+.arsh-at-card-model {
+  overflow: hidden;
+  color: var(--text-muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.arsh-at-card-label {
+  margin: 0;
+  color: var(--foreground);
+  font-size: var(--text-sm, 0.8125rem);
+  line-height: 1.4;
+}
+
+.arsh-at-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+  margin: 2px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--text-xs, 0.75rem);
+  line-height: 1.4;
+}
+
+.arsh-at-card-tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.arsh-at-card-note,
+.arsh-at-card-failed {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 2px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--text-xs, 0.75rem);
+  line-height: 1.4;
+}
+
+.arsh-at-card-failed {
+  color: var(--danger);
+}
+
+.arsh-at-card-note svg,
+.arsh-at-card-failed svg {
+  width: 13px;
+  height: 13px;
+  flex: none;
+  margin-block-start: 1.5px;
+}
+
+.arsh-at-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@keyframes arsh-at-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+
+  70%,
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@keyframes arsh-at-shine {
+  0% {
+    background-position: -28px 0;
+  }
+
+  70%,
+  100% {
+    background-position: calc(100% + 28px) 0;
+  }
+}
+
+@keyframes arsh-at-draw-down {
+  0% {
+    clip-path: inset(0 0 100% 0);
+  }
+
+  100% {
+    clip-path: inset(0);
+  }
+}
+
+@keyframes arsh-at-draw-up {
+  0% {
+    clip-path: inset(100% 0 0 0);
+  }
+
+  100% {
+    clip-path: inset(0);
+  }
+}
+
+@keyframes arsh-at-port-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes arsh-at-appear {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@container (max-width: 520px) {
+  .arsh-at-inner {
+    --arsh-at-gutter: 16px;
+    --arsh-at-label-w: 132px;
+    --arsh-at-plot-min: 300px;
+  }
+
+  .arsh-at-label {
+    grid-template-areas: "dot name";
+  }
+
+  .arsh-at-model {
+    display: none;
+  }
+}
+
+@container (max-width: 440px) {
+  .arsh-at-inner {
+    --arsh-at-gutter: 8px;
+    --arsh-at-label-w: 112px;
+    --arsh-at-plot-min: 180px;
+  }
+
+  .arsh-at-label {
+    column-gap: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arsh-at-span[data-state="active"]:not([data-kind="waiting"])::after,
+  .arsh-at-shimmer[data-animated] {
+    animation: none;
+  }
+
+  .arsh-at-link[data-draw][data-dir],
+  .arsh-at-port[data-draw],
+  .arsh-at-span-icon {
+    animation: none;
+  }
+
+  .arsh-at-glyph > svg,
+  .arsh-at-glyph[data-playing] .arsh-at-glyph-play,
+  .arsh-at-glyph[data-playing] .arsh-at-glyph-pause,
+  .arsh-at-knob,
+  .arsh-at-labels,
+  .arsh-at-layer,
+  .arsh-at-layer[data-on],
+  .arsh-at-link,
+  .arsh-at-playhead,
+  .arsh-at-port,
+  .arsh-at-span,
+  .arsh-at-word-item,
+  .arsh-at-word-item[data-on] {
+    transition: none;
+  }
+}

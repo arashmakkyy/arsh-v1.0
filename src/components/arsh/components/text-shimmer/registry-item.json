@@ -1,0 +1,28 @@
+{
+  "name": "text-shimmer",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Text Shimmer",
+  "description": "Text with an animated shimmer highlight sweeping across it.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "text",
+    "shimmer",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "morph-select",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Morph Select",
+  "description": "A select whose trigger morphs into the option list when opened.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "morph",
+    "select",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

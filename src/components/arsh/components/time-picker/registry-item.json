@@ -1,0 +1,29 @@
+{
+  "name": "time-picker",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Time Picker",
+  "description": "A time picker with a rolling clock-style time display and popover selection.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "time",
+    "picker",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

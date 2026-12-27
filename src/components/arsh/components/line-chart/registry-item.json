@@ -1,0 +1,28 @@
+{
+  "name": "line-chart",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Line Chart",
+  "description": "Use a line chart for one or more measures over time, when the shape of the trend matters more than any single value.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "line",
+    "chart",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

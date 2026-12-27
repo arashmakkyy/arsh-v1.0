@@ -1,0 +1,41 @@
+{
+  "name": "agent-cursor",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Agent Cursor",
+  "description": "A live document where an AI agent edits beside a collaborator: a labeled cursor selects, rewrites, inserts and fixes text, then hands the changes over for review with accept and undo.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "ai",
+    "agent",
+    "cursor",
+    "collaborative-editing",
+    "live-document",
+    "suggested-edits",
+    "review",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "button"
+  ],
+  "related": [
+    "agent-handoff",
+    "agent-plan",
+    "text-shimmer",
+    "avatar",
+    "button"
+  ],
+  "entry": "index.ts"
+}

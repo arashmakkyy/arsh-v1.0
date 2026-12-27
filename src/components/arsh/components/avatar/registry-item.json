@@ -1,0 +1,27 @@
+{
+  "name": "avatar",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Avatar",
+  "description": "A circular user avatar that shows a photo or initials, with four sizes and optional online or offline status.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "avatar",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

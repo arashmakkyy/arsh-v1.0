@@ -1,0 +1,27 @@
+{
+  "name": "treemap",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Treemap",
+  "description": "Use a treemap for a hierarchy of parts, such as revenue by region, country, and plan, when sizes matter more than exact comparisons.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "treemap",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

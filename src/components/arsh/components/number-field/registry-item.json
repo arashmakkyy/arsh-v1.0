@@ -1,0 +1,29 @@
+{
+  "name": "number-field",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Number Field",
+  "description": "A bounded number with odometer digits. Buttons and arrow keys repeat and speed up while held, PageUp and PageDown take large steps, Home and End jump to the limits, and `scrub` lets the label be dragged.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "number",
+    "field",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

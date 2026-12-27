@@ -1,0 +1,32 @@
+{
+  "name": "site-footer",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Site Footer",
+  "description": "A website footer in three layouts: link columns with a newsletter signup, a single quiet row, and a closing variant where the Arsh arch rises in, oversized and cropped by the bottom edge, fading into the page.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "site",
+    "footer",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "button",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "button"
+  ],
+  "entry": "index.ts"
+}

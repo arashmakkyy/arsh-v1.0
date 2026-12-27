@@ -1,0 +1,27 @@
+{
+  "name": "tooltip",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Tooltip",
+  "description": "A tooltip bubble with delayed open, spring sizing, and crossfading text updates.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "tooltip",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-tooltip",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,31 @@
+// Tailwind utility map generated for this Arsh UI item. Do not edit by hand.
+const styles = {
+  badge: "arsh-badge-badge [--badge-tone:var(--text-secondary)] [--badge-tint:10%] [--badge-ink:84%] [--badge-background:color-mix(in_oklab,var(--badge-tone)_var(--badge-tint),var(--surface))] [--badge-foreground:color-mix(in_oklab,var(--badge-tone)_var(--badge-ink),var(--foreground))] [--badge-color:color-mix(in_oklab,var(--badge-tone)_88%,var(--foreground))] [--badge-border:transparent] [--badge-radius:6px] [--badge-height:24px] [--badge-pad:10px] [--badge-gap:5px] [--badge-icon:14px] [--badge-dot:6px] [box-sizing:border-box] [display:inline-flex] [min-height:var(--badge-height)] [flex:none] [align-items:center] [justify-content:center] [vertical-align:middle] [border:1px_solid_var(--badge-border)] [border-radius:var(--badge-radius)] [padding-block:0] [padding-inline:var(--badge-pad)] [color:var(--badge-foreground)] [background:var(--badge-background)] [font-family:var(--font-body)] [font-size:var(--text-xs)] [font-weight:500] [font-variant-numeric:tabular-nums] [letter-spacing:-.005em] [line-height:1] [white-space:nowrap] [overflow:clip] [transition:border-color_var(--duration-standard)_var(--ease-standard),background-color_var(--duration-standard)_var(--ease-standard),color_var(--duration-standard)_var(--ease-standard)] dark:[--badge-tint:12%] dark:[--badge-ink:94%] motion-reduce:[transition-duration:var(--duration-instant)]",
+  outline: "arsh-badge-outline [--badge-border:color-mix(in_oklab,var(--badge-tone)_14%,var(--border))] dark:[--badge-border:color-mix(in_oklab,var(--badge-tone)_22%,var(--border))]",
+  sm: "arsh-badge-sm [--badge-height:20px] [--badge-radius:5px] [--badge-pad:8px] [--badge-gap:4px] [--badge-icon:12px] [--badge-dot:5px] [font-size:11px]",
+  md: "arsh-badge-md [--badge-height:24px] [--badge-radius:6px] [--badge-pad:10px] [--badge-gap:5px] [--badge-icon:14px] [--badge-dot:6px]",
+  lg: "arsh-badge-lg [--badge-height:28px] [--badge-radius:7px] [--badge-pad:12px] [--badge-gap:6px] [--badge-icon:16px] [--badge-dot:7px] [font-size:var(--text-sm)]",
+  pill: "arsh-badge-pill [--badge-radius:var(--radius-pill)]",
+  withIcon: "arsh-badge-withIcon [padding-inline-start:calc(var(--badge-pad)_-_2px)]",
+  withDot: "arsh-badge-withDot [padding-inline-start:calc(var(--badge-pad)_-_1px)]",
+  body: "arsh-badge-body [display:flex] [align-items:center]",
+  content: "arsh-badge-content [position:relative] [display:flex] [width:max-content] [align-items:center] [gap:var(--badge-gap)]",
+  label: "arsh-badge-label [position:relative] [display:inline-flex] [align-items:center]",
+  glyph: "arsh-badge-glyph [position:relative] [display:inline-flex] [align-items:center] [&_>_svg]:[display:block] [&_>_svg]:[width:var(--badge-icon)] [&_>_svg]:[height:var(--badge-icon)]",
+  text: "arsh-badge-text [display:block] [text-box:trim-both_cap_alphabetic]",
+  icon: "arsh-badge-icon [position:relative] [display:inline-flex] [flex:none] [align-items:center] [justify-content:center] [color:var(--badge-color)] [line-height:0]",
+  dot: "arsh-badge-dot [display:block] [width:var(--badge-dot)] [height:var(--badge-dot)] [flex:none] [border-radius:50%] [background:var(--badge-color)]",
+  neutral: "arsh-badge-neutral [--badge-tone:var(--text-secondary)]",
+  info: "arsh-badge-info [--badge-tone:var(--info,var(--tone-sky))]",
+  success: "arsh-badge-success [--badge-tone:var(--success)]",
+  warning: "arsh-badge-warning [--badge-tone:var(--warning)] [--badge-ink:76%]",
+  danger: "arsh-badge-danger [--badge-tone:var(--danger)]",
+  teal: "arsh-badge-teal [--badge-tone:var(--tone-teal)]",
+  sky: "arsh-badge-sky [--badge-tone:var(--tone-sky)]",
+  orchid: "arsh-badge-orchid [--badge-tone:var(--tone-orchid)]",
+  violet: "arsh-badge-violet [--badge-tone:var(--tone-violet)]",
+  rose: "arsh-badge-rose [--badge-tone:var(--tone-rose)]",
+  amber: "arsh-badge-amber [--badge-tone:var(--tone-amber)] [--badge-ink:76%]",
+} as const;
+
+export default styles;

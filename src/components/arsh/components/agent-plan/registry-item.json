@@ -1,0 +1,33 @@
+{
+  "name": "agent-plan",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Agent Plan",
+  "description": "The plan an agent writes before it acts: edit, reorder or add steps while it is a draft, then watch it work through them as a live checklist.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "ai",
+    "agent",
+    "plan",
+    "checklist",
+    "reorder",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "text-shimmer"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

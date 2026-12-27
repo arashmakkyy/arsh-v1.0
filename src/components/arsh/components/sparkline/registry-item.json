@@ -1,0 +1,27 @@
+{
+  "name": "sparkline",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Sparkline",
+  "description": "A compact sparkline chart with optional area fill, interactive readout, value, and trend change.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "sparkline",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

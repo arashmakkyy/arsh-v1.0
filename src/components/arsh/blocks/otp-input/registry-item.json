@@ -1,0 +1,28 @@
+{
+  "name": "otp-input",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Otp Input",
+  "description": "A one-time passcode input with per-digit slots, paste and auto-advance support, validation states, and resend handling.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "otp",
+    "input",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

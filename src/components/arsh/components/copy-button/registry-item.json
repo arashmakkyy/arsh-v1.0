@@ -1,0 +1,28 @@
+{
+  "name": "copy-button",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Copy Button",
+  "description": "A copy-to-clipboard button whose icon springs to a check mark with confirmation feedback.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "copy",
+    "button",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

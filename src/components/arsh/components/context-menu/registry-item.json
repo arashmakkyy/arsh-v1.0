@@ -1,0 +1,29 @@
+{
+  "name": "context-menu",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Context Menu",
+  "description": "A right-click context menu with keyboard navigation, icons, checkable items, and a sliding highlight.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "context",
+    "menu",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,2 @@
+@keyframes arsh-chat-thread-breathe {0%, 60%, 100% { opacity: .35; transform: translateY(0); }30% { opacity: 1; transform: translateY(-3px); }
+}

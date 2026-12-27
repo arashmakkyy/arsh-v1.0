@@ -1,0 +1,29 @@
+{
+  "name": "resizable-panels",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Resizable Panels",
+  "description": "A resizable panel group with draggable dividers, collapsible panes, and persisted sizes.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "resizable",
+    "panels",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

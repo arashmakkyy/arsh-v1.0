@@ -1,0 +1,28 @@
+{
+  "name": "ruler-slider",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Ruler Slider",
+  "description": "A ruler-style slider with tick marks, spring-settled thumb motion, and keyboard stepping.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "ruler",
+    "slider",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

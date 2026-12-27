@@ -1,0 +1,5 @@
+@keyframes arsh-swipe-actions-menu-fade-in {from { opacity: 0; } }
+@keyframes arsh-swipe-actions-menu-rise-in {from { transform: translate(var(--menu-x), var(--menu-y)) scale(.97); } }
+@keyframes arsh-swipe-actions-menu-out {to { opacity: 0; transform: translate(calc(var(--menu-x) * .5), calc(var(--menu-y) * .5)) scale(.985); } }
+@keyframes arsh-swipe-actions-menu-item-in {from { opacity: 0; transform: translate(calc(var(--menu-x) * .4), calc(var(--menu-y) * .4)); } }
+@keyframes arsh-swipe-actions-menu-fade-out {to { opacity: 0; } }

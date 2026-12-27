@@ -1,0 +1,32 @@
+{
+  "name": "changelog-feed",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Changelog Feed",
+  "description": "A release-notes feed grouped by month with expandable entries, version and change-type badges, and optional photo or code media.",
+  "categories": [
+    "blocks"
+  ],
+  "tags": [
+    "changelog",
+    "feed",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "copy-button",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "copy-button"
+  ],
+  "entry": "index.ts"
+}

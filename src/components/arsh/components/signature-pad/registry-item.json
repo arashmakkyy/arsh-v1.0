@@ -1,0 +1,29 @@
+{
+  "name": "signature-pad",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Signature Pad",
+  "description": "A signature drawing pad with pointer and touch support, undo and clear controls, and a signer label.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "signature",
+    "pad",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "donut-chart",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Donut Chart",
+  "description": "Use a donut chart for a few parts of one whole, when the share of each part matters more than precise comparison.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "donut",
+    "chart",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

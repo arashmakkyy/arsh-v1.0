@@ -1,0 +1,27 @@
+{
+  "name": "breadcrumb",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Breadcrumb",
+  "description": "A breadcrumb trail with animated crumb entry and a collapsed overflow menu.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "breadcrumb",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}

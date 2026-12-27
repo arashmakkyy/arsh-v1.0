@@ -1,0 +1,29 @@
+{
+  "name": "user-menu",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "User Menu",
+  "description": "The account menu behind a person's photo in an app's top bar. It holds a compact identity header, a short group of account destinations, an inline theme switch, and sign out.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "user",
+    "menu",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [],
+  "entry": "index.ts"
+}
