@@ -12,6 +12,7 @@ Always load and follow `.opencode/skills/arsh-component-builder/SKILL.md` before
 - `incoming/` — Staging folder for MIT-licensed open-source reference components to refactor into Tailwind v4 + RTL + Arsh tokens (retain required third-party MIT attribution in `THIRD_PARTY_LICENSES.md`).
 - `src/components/arsh/foundation.css` — Shared OKLCH foundation tokens (do not duplicate or modify per item).
 - `src/components/arsh/lib/motion-tokens.ts` — Shared motion presets (`motionTokens`, `pickTransition`).
+- `src/components/arsh/lib/brand-icons/` — Shared REAL brand logos (AI models/providers/app tools), coordinator-owned. Items import from `../../lib/brand-icons` (blocks/screens via a root `brand-icons.ts` bridge) and list `"arsh-brand-icons"` in `registryDependencies`.
 - `src/components/arsh/components/<name>/` — Production UI components (`kind: "component"`, `type: "registry:ui"`).
 - `src/components/arsh/blocks/<name>/` — Production UI blocks (`kind: "block"`, `type: "registry:block"`).
 - `src/components/arsh/screens/<name>/` — Production full screens (`kind: "screen"`, `type: "registry:block"`).
@@ -33,3 +34,5 @@ npm run typecheck
 npm run build:registry
 npm run build
 ```
+
+6. **Real Brand Logos Only:** Whenever the reference shows a tool/model/app logo (Slack, Gmail, Claude, …), use the real mark from `lib/brand-icons` — never a geometric approximation, generic spark/hash, or hand-drawn substitute. If the logo is missing from the library, flag it to the coordinator instead of approximating; the coordinator adds it from Lobe Icons / Devicon (MIT) or Simple Icons (CC0) with attribution in `THIRD_PARTY_LICENSES.md`. Fictional sample brands in the reference (invented workspace names) keep a clean geometric mark.

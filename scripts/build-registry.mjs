@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Arsh UI Registry Compiler (All-Paid @arsh Model)
- * - Bootstrap items (arsh-foundation, arsh-motion-tokens) -> dist-registry/r/
+ * - Bootstrap items (arsh-foundation, arsh-motion-tokens, arsh-brand-icons) -> dist-registry/r/
  * - All product items (components, blocks, screens) -> dist-registry/r/pro/ (token-gated)
  * - Public metadata & MCP index (no source code) -> dist-registry/r/catalog.json, llms.txt, llms-small.txt
  */
@@ -46,7 +46,7 @@ function walkSourceFiles(dir, baseDir) {
 
 function resolveRegistryDep(dep) {
   if (dep.startsWith("http://") || dep.startsWith("https://")) return dep;
-  if (dep === "arsh-motion-tokens" || dep === "arsh-foundation") return `${BASE_URL}/r/${dep}.json`;
+  if (dep === "arsh-motion-tokens" || dep === "arsh-foundation" || dep === "arsh-brand-icons") return `${BASE_URL}/r/${dep}.json`;
   const clean = dep.replace(/^@arsh(?:-pro)?\//, "");
   return `${BASE_URL}/r/pro/${clean}.json`;
 }
@@ -103,7 +103,35 @@ const motionItem = {
   meta: { tier: "bootstrap", kind: "foundation", docs: `${BASE_URL}/docs/ai` },
 };
 
+const brandIconsDir = path.join(ARSH_ROOT, "lib/brand-icons");
+const brandIconFiles = fs
+  .readdirSync(brandIconsDir)
+  .filter((f) => /\.(ts|tsx)$/.test(f))
+  .sort()
+  .map((f) => ({
+    path: `components/arsh/lib/brand-icons/${f}`,
+    type: "registry:lib",
+    target: `@components/arsh/lib/brand-icons/${f}`,
+    content: fs.readFileSync(path.join(brandIconsDir, f), "utf8"),
+  }));
+
+const brandIconsItem = {
+  $schema: "https://ui.shadcn.com/schema/registry-item.json",
+  name: "arsh-brand-icons",
+  type: "registry:item",
+  title: "Arsh Brand Icons",
+  description:
+    "Shared real brand logos (AI models, providers, and app tools) for Arsh UI items. Sourced from Lobe Icons and Devicon (MIT) and Simple Icons (CC0); trademarks belong to their owners.",
+  categories: ["foundation"],
+  dependencies: [],
+  registryDependencies: [],
+  files: brandIconFiles,
+  docs: `${BASE_URL}/docs/brand-icons`,
+  meta: { tier: "bootstrap", kind: "foundation", docs: `${BASE_URL}/docs/ai` },
+};
+
 writeJson(path.join(OUT_ROOT, "r/arsh-foundation.json"), foundationItem);
+writeJson(path.join(OUT_ROOT, "r/arsh-brand-icons.json"), brandIconsItem);
 writeJson(path.join(OUT_ROOT, "r/arsh-motion-tokens.json"), motionItem);
 
 const catalogItems = [];

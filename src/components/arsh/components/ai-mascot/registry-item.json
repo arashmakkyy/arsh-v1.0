@@ -1,0 +1,15 @@
+{
+  "name": "ai-mascot",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "AI Mascot",
+  "description": "A small assistant character, a soft pebble with pill eyes and a companion dot, that shows what the AI is doing across idle, listening, thinking, writing, done and error states.",
+  "categories": ["components", "ai"],
+  "tags": ["ai", "mascot", "assistant character", "thinking animation", "loading character", "agent face", "listening", "writing", "done sparkle", "error shake", "empty state", "eyes follow cursor", "svg animation", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["agent-status", "text-shimmer", "ai-spark"],
+  "entry": "index.ts"
+}

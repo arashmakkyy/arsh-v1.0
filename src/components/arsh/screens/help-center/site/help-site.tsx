@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
-import { ChevronRight, Hash } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import type { HelpModel } from "../state";
+import { SlackLogo } from "../brand-icons";
 import type { HelpArticle } from "../types";
 import { fill } from "../labels";
 import { focusRing, scrollArea } from "../classes";
@@ -101,7 +102,7 @@ export function HelpSite({ model }: { model: HelpModel }) {
                   className={`flex h-[61px] w-full items-center gap-3 rounded-[8px] px-3 py-[11px] text-start transition-colors hover:bg-surface-muted ${focusRing}`}
                 >
                   {item.id === "connect-slack" ? (
-                    <Hash className="size-4 shrink-0 text-tone-rose" aria-hidden />
+                    <SlackLogo size={16} className="shrink-0" />
                   ) : category ? (
                     <CategoryIcon category={category} size="size-4" />
                   ) : null}

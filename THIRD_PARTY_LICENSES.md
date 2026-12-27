@@ -35,3 +35,16 @@ SOFTWARE.
 ## Demo fixture media
 
 The people and photo fixtures in `src/demos/_shared/media.ts` and the per-demo fixture data are synthetic demo data created for Arsh UI previews. They are not part of the installable registry items.
+
+---
+
+## Brand Icons — Lobe Icons (MIT), Devicon (MIT), Simple Icons (CC0)
+
+`src/components/arsh/lib/brand-icons/` contains real brand logo artwork sourced from:
+
+- **Lobe Icons** (https://github.com/lobehub/lobe-icons, `@lobehub/icons-static-svg`) — MIT License, Copyright (c) 2023 LobeHub.
+- **Devicon** (https://github.com/devicons/devicon) — MIT License, Copyright (c) 2015 konpa.
+- **Simple Icons** (https://simpleicons.org) — CC0-1.0 (public domain dedication).
+- **Iconify Logos** (https://iconify.design, `@iconify-json/logos`) — multicolor brand marks (e.g. Gmail) reproduced for identification.
+
+Each icon file notes its source. All product names, logos, and brands are trademarks of their respective owners and are used for identification only; no endorsement is implied.

@@ -5,9 +5,28 @@
   "tier": "pro",
   "title": "Help Center",
   "description": "A help center workspace with a drag-to-reorder article library grouped by collection, an in-place reader/editor with publish flow, an insights panel with views, votes and landing searches, a live help site preview with instant search, search insights that turn missed searches into drafts, and a reader feedback inbox.",
-  "categories": ["support", "knowledge-base", "admin"],
-  "tags": ["help center", "knowledge base", "articles", "cms", "search insights", "feedback", "drag to reorder", "rtl", "motion"],
-  "builtFrom": ["search-field", "command-palette", "card", "button"],
+  "categories": [
+    "support",
+    "knowledge-base",
+    "admin"
+  ],
+  "tags": [
+    "help center",
+    "knowledge base",
+    "articles",
+    "cms",
+    "search insights",
+    "feedback",
+    "drag to reorder",
+    "rtl",
+    "motion"
+  ],
+  "builtFrom": [
+    "search-field",
+    "command-palette",
+    "card",
+    "button"
+  ],
   "dependencies": [
     "@radix-ui/react-dropdown-menu",
     "@radix-ui/react-popover",
@@ -15,7 +34,14 @@
     "lucide-react",
     "motion"
   ],
-  "registryDependencies": ["arsh-motion-tokens"],
-  "related": ["support-conversation", "faq-section", "search-results"],
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "arsh-brand-icons"
+  ],
+  "related": [
+    "support-conversation",
+    "faq-section",
+    "search-results"
+  ],
   "entry": "index.ts"
 }

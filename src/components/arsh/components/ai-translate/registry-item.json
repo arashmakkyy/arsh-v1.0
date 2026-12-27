@@ -1,0 +1,40 @@
+{
+  "builtFrom": [],
+  "categories": [
+    "components"
+  ],
+  "dependencies": [
+    "@radix-ui/react-dropdown-menu",
+    "lucide-react",
+    "motion"
+  ],
+  "description": "A message card where picking a language streams the AI translation in place, sentence by sentence over the dimmed original, with a detected-language chip, an Original toggle and a status line credited to the model mark.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "ai-translate",
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "arsh-brand-icons"
+  ],
+  "related": [
+    "chat-thread",
+    "text-shimmer",
+    "dropdown-menu"
+  ],
+  "tags": [
+    "ai",
+    "translation",
+    "inline-translation",
+    "language-picker",
+    "detected-language",
+    "streaming-text",
+    "multilingual",
+    "i18n",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "tier": "pro",
+  "title": "AI Translate",
+  "type": "registry:ui"
+}
