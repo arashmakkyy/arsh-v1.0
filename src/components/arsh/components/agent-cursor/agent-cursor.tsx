@@ -102,7 +102,6 @@ export function AgentCursor({
     engine.phase === "editing" && engine.editStep === "grow" && currentEdit?.type === "insert"
       ? currentEdit.block.id
       : null;
-  const busy = engine.phase === "thinking" || engine.phase === "editing";
   const inReview = engine.phase === "review";
 
   return (
@@ -121,18 +120,15 @@ export function AgentCursor({
     >
       <div ref={layerRef} className="relative flex min-w-0 flex-col">
         <AgentCursorHeader
-          titleId={titleId}
           phase={engine.phase}
-          meta={meta}
           agentName={agentName}
           agentMark={agent?.mark}
-          agentColor={agentColor}
+          collaborator={collab}
           editCount={engine.edits.length}
           edit={currentEdit}
           blockType={blockType}
           autoPlay={autoPlay}
           reduced={reduced}
-          headerMarkRef={headerMarkRef}
           onStop={engine.stop}
           onStart={engine.start}
         />
@@ -146,13 +142,13 @@ export function AgentCursor({
           <div ref={docRef} className="min-w-0">
             <DocumentView
               blocks={engine.doc}
-              agentColor={agentColor}
+              meta={meta}
+              titleId={titleId}
               pending={engine.pending}
               streaming={engine.streaming}
               fadeId={fadeId}
               growingId={growingId}
               reduced={reduced}
-              busy={busy}
             />
           </div>
         </div>

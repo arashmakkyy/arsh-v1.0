@@ -11,7 +11,8 @@
     "audit": "node scripts/audit-arsh.js",
     "audit:all": "node scripts/audit-arsh.js --all src/components/arsh",
     "build:registry": "node scripts/build-registry.mjs",
-    "status": "node scripts/queue-status.mjs"
+    "status": "node scripts/queue-status.mjs",
+    "qa:item": "node scripts/qa-item.mjs"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.3.1",
@@ -36,6 +37,7 @@
     "@types/react": "^19.1.6",
     "@types/react-dom": "^19.1.5",
     "@vitejs/plugin-react": "^4.5.2",
+    "playwright-core": "^1.66.1",
     "tailwindcss": "^4.1.8",
     "typescript": "^5.8.3",
     "vite": "^6.3.5"

@@ -47,7 +47,7 @@ function reduceSend(state: SupportState, text: string, time: string, closeAfter?
     attachments: state.attachments.length > 0 ? [...state.attachments] : undefined,
   };
   const items: SupportThreadItem[] = [message];
-  let status = active.status;
+  let status: SupportConversationRecord["status"] = active.status;
   let snoozedUntil = active.snoozedUntil ?? null;
   let announcement: string = L.composer.sentAnnounce;
   if (active.status === "snoozed") {

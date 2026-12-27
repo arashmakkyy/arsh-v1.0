@@ -1,9 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import type { CSSProperties, ReactNode } from "react";
+import type { ReactNode } from "react";
 import { motion } from "motion/react";
-import type { MotionValue } from "motion/react";
+import type { MotionStyle, MotionValue } from "motion/react";
 import { AgentMark } from "./agent-mark";
 import { cn } from "./cn";
 
@@ -16,6 +16,7 @@ export interface CursorMarkerProps {
   x: MotionValue<number>;
   y: MotionValue<number>;
   flipX: boolean;
+  flipY: boolean;
   rtl: boolean;
   showTag: boolean;
   drift?: boolean;
@@ -43,6 +44,7 @@ export function CursorMarker({
   x,
   y,
   flipX,
+  flipY,
   rtl,
   showTag,
   drift = false,
@@ -55,7 +57,7 @@ export function CursorMarker({
   return (
     <motion.div
       className="arsh-agent-cursor-marker pointer-events-none absolute start-0 top-0"
-      style={{ x, y, "--arsh-cursor-color": color } as CSSProperties}
+      style={{ x, y, "--arsh-cursor-color": color } as MotionStyle}
       aria-hidden="true"
       data-agent={isAgent ? "true" : "false"}
     >
@@ -64,17 +66,19 @@ export function CursorMarker({
           viewBox="0 0 20 20"
           width="20"
           height="20"
-          className="arsh-agent-cursor-arrow absolute start-[-3px] top-[-3px] block size-5 origin-center overflow-visible rtl:-scale-x-100"
+          className={cn("arsh-agent-cursor-arrow absolute start-[-3px] top-[-3px] block size-5 origin-center overflow-visible", rtl && "-scale-x-100")}
           aria-hidden="true"
         >
           <path d="M4.4 2.9 16.6 9.1c.8.4.7 1.5-.2 1.7l-5 1.2a1.1 1.1 0 0 0-.8.6l-2.2 4.7c-.4.8-1.6.7-1.8-.2L2.8 4.2c-.2-.9.8-1.7 1.6-1.3Z" />
         </svg>
         <span
           className={cn(
-            "arsh-agent-cursor-tag absolute start-3 top-[18px] inline-flex h-6 items-center gap-1.5 whitespace-nowrap rounded-[14px] border ps-[5px] pe-[9px] text-xs font-medium leading-none text-foreground shadow-raised transition-[opacity,transform] duration-[var(--duration-standard)] ease-standard motion-reduce:transition-none",
+            "arsh-agent-cursor-tag absolute start-3 inline-flex h-6 items-center gap-1.5 whitespace-nowrap rounded-[14px] border ps-[5px] pe-[9px] text-xs font-medium leading-none text-foreground shadow-raised transition-[opacity,transform] duration-[var(--duration-standard)] ease-standard motion-reduce:transition-none",
+            flipY ? "bottom-[18px]" : "top-[18px]",
             showTag ? "opacity-100" : "opacity-0",
           )}
           data-flip={flipX ? "true" : "false"}
+          data-flip-y={flipY ? "true" : "false"}
         >
           {isAgent ? (
             <span className="arsh-agent-cursor-tag-mark inline-flex text-[var(--arsh-cursor-color)] [&_svg]:size-3.5">

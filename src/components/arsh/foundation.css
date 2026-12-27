@@ -257,3 +257,8 @@
   --accent-strong: oklch(49% 0.20 10);
   --control-on: var(--accent);
 }
+
+/* ── Refined Lucide icon stroke weight (matches Arc-grade visual crispness) ── */
+svg.lucide {
+  stroke-width: 1.5;
+}

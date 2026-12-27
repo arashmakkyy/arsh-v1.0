@@ -11,7 +11,7 @@ import { SidebarNav } from "./sidebar-nav";
 import { WorkspaceMenu } from "./workspace-menu";
 
 function SidebarTop({ collapsed, compact }: { collapsed: boolean; compact: boolean }) {
-  const { state, actions } = useSupport();
+  const { actions } = useSupport();
 
   if (compact) {
     return (
@@ -93,12 +93,10 @@ export function Sidebar() {
       }
       className={cn(
         "flex h-full flex-col overflow-hidden font-sans",
-        compact
-          ? [
-              "absolute inset-y-0 z-[8] border-e border-border bg-background shadow-floating transition-[inset-inline-start,visibility] duration-200 ease-[var(--ease-standard)] dark:bg-surface",
-              open ? "visible" : "invisible",
-            ]
-          : "relative flex-none transition-[width] duration-200 ease-[var(--ease-standard)]",
+        compact &&
+          "absolute inset-y-0 z-[8] border-e border-border bg-background shadow-floating transition-[inset-inline-start,visibility] duration-200 ease-[var(--ease-standard)] dark:bg-surface",
+        compact && (open ? "visible" : "invisible"),
+        !compact && "relative flex-none transition-[width] duration-200 ease-[var(--ease-standard)]",
       )}
     >
       <div className="flex h-full min-h-0 w-full flex-col p-2">

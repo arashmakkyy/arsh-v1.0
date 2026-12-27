@@ -47,6 +47,7 @@ export const supportLabels = {
     you: "You",
     assign: "Assign",
     nobody: "nobody",
+    unassigned: "Unassigned",
     snooze: "Snooze",
     closeAria: "Close conversation",
     close: "Close",
