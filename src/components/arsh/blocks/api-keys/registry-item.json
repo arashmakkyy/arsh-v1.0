@@ -1,0 +1,15 @@
+{
+  "name": "api-keys",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "API Keys",
+  "description": "API key management where Create key unfolds into a form with scopes and environment, each new secret is shown once, and keys revoke with hold to confirm.",
+  "categories": ["blocks"],
+  "tags": ["api-keys", "developer-settings", "secret-reveal", "revoke", "scopes", "rtl", "dark-mode", "motion"],
+  "builtFrom": ["hold-to-confirm", "copy-button", "input", "segmented-control", "checkbox", "badge", "avatar", "button"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["webhooks", "integrations", "hold-to-confirm", "copy-button", "roles-permissions"],
+  "entry": "index.ts"
+}

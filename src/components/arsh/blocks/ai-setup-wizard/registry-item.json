@@ -1,0 +1,14 @@
+{
+  "name": "ai-setup-wizard",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "AI Setup Wizard",
+  "description": "A three-step setup card for turning on an AI feature: connect data sources with live sync counts, pick the model, tone and guardrails, then ask a test question whose answer streams with numbered citations before going live.",
+  "categories": ["blocks"],
+  "tags": ["ai setup wizard", "onboarding wizard", "stepper", "connect data sources", "knowledge base sync", "model picker", "guardrails", "test ai answer", "citations", "go live", "ai feature onboarding", "rag setup", "rtl", "dark-mode", "motion"],
+  "dependencies": ["@radix-ui/react-switch", "lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["agent-builder", "ai-chat", "ai-answer"],
+  "entry": "index.ts"
+}

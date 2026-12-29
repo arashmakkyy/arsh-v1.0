@@ -1,0 +1,15 @@
+{
+  "name": "ai-insight-card",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "AI Insight Card",
+  "description": "A KPI card that explains itself: Explain streams a short reason for the change, ranks three drivers with contribution bars, lights up a chart annotation as each driver is read, and follow-up chips ask the next question in place.",
+  "categories": ["blocks"],
+  "tags": ["ai-insight-card", "kpi", "explain-metric", "drivers", "sparkline", "analytics", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

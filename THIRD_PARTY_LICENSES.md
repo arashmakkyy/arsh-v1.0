@@ -45,6 +45,7 @@ The people and photo fixtures in `src/demos/_shared/media.ts` and the per-demo f
 - **Lobe Icons** (https://github.com/lobehub/lobe-icons, `@lobehub/icons-static-svg`) — MIT License, Copyright (c) 2023 LobeHub.
 - **Devicon** (https://github.com/devicons/devicon) — MIT License, Copyright (c) 2015 konpa.
 - **Simple Icons** (https://simpleicons.org) — CC0-1.0 (public domain dedication).
+- **Official brand sites / selfh.st icons** — Ramp glyph (ramp.com) and Zoom camera variant, reproduced for identification.
 - **Iconify Logos** (https://iconify.design, `@iconify-json/logos`) — multicolor brand marks (e.g. Gmail) reproduced for identification.
 
 Each icon file notes its source. All product names, logos, and brands are trademarks of their respective owners and are used for identification only; no endorsement is implied.

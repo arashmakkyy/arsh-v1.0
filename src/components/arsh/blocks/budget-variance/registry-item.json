@@ -1,0 +1,15 @@
+{
+  "name": "budget-variance",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Budget Variance",
+  "description": "Budget against actual operating spend by department as aligned bullet charts, with favorable and unfavorable variance, a month, quarter and year to date switch that springs every bar, in-place drill-down into budget lines, and a total row.",
+  "categories": ["blocks"],
+  "tags": ["budget-variance", "budget", "variance", "bullet-chart", "finance", "fp&a", "opex", "cost-center", "plan-vs-actual", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

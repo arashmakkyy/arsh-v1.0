@@ -1,0 +1,15 @@
+{
+  "name": "cancel-flow",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Cancel Flow",
+  "description": "A three-step subscription cancellation flow that answers each reason with a tailored retention offer (discount, pause, free month or downgrade) and ends in a calm hold-to-cancel with impact timeline.",
+  "categories": ["blocks"],
+  "tags": ["cancel-flow", "cancellation", "churn-prevention", "retention-offer", "pause-subscription", "hold-to-confirm", "billing", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["billing-overview"],
+  "entry": "index.ts"
+}
