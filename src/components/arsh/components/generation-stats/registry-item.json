@@ -1,0 +1,15 @@
+{
+  "name": "generation-stats",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Generation Stats",
+  "description": "A live stats strip for a streaming LLM response where time to first token, speed with a sparkline, output tokens and cost count up in tabular numerals beside the model's real mark, then settle and open into a latency and token cost breakdown.",
+  "categories": ["components"],
+  "tags": ["ai", "llm", "tokens-per-second", "ttft", "latency", "token-usage", "cost", "streaming", "sparkline", "prompt-cache", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["context-window", "agent-status"],
+  "entry": "index.ts"
+}

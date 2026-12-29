@@ -1,0 +1,36 @@
+{
+  "builtFrom": [],
+  "categories": [
+    "components"
+  ],
+  "dependencies": [
+    "motion"
+  ],
+  "description": "A tapered conversion funnel with drop-off at every step, a device split that morphs the band, and dots that stream through it.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "funnel-chart",
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "sankey-flow",
+    "bar-chart",
+    "waffle-chart",
+    "chord-diagram"
+  ],
+  "tags": [
+    "data",
+    "chart",
+    "funnel",
+    "conversion",
+    "drop-off",
+    "segments",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "tier": "pro",
+  "title": "Funnel chart",
+  "type": "registry:ui"
+}

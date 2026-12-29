@@ -1,0 +1,32 @@
+{
+  "name": "glass-segmented",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Glass Segmented",
+  "description": "A glass segmented control whose liquid indicator stretches between segments and can be dragged and flung.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "glass",
+    "segmented-control",
+    "liquid",
+    "input",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "segmented-control",
+    "billing-toggle"
+  ],
+  "entry": "index.ts"
+}

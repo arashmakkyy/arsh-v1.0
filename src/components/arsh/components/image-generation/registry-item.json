@@ -1,0 +1,15 @@
+{
+  "builtFrom": [],
+  "categories": ["components"],
+  "dependencies": ["@radix-ui/react-tooltip", "lucide-react", "motion"],
+  "description": "An image studio where each image forms on a dot matrix: a soft halftone wave breathes across the grid, the dots take the colours of the coming photo and grow into a coloured halftone, then blur away into the sharp photo. One large canvas with a mono size label, a filmstrip of four variations, a prompt bar with model and ratio, and upscale with a sweeping dot band, vary or download, with real provider marks and a built-in simulation.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "image-generation",
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["image-reveal", "ai-composer", "model-picker"],
+  "tags": ["ai", "image-generation", "text-to-image", "diffusion", "prompt", "upscale", "variations", "filmstrip", "aspect-ratio", "dot-matrix", "halftone", "loading-state", "i18n", "rtl", "dark-mode"],
+  "tier": "pro",
+  "title": "Image Generation",
+  "type": "registry:ui"
+}

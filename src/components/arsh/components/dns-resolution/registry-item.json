@@ -1,0 +1,15 @@
+{
+  "name": "dns-resolution",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "DNS Resolution",
+  "description": "An animated DNS lookup on a layered 2.5D stage: the query hops from the resolver to the root, TLD and authoritative servers, the answer is cached with a draining TTL ring, and the next lookup is answered from cache.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "illustration", "dns", "resolver", "ttl", "cache", "isometric", "animated-diagram", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

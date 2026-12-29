@@ -1,0 +1,38 @@
+{
+  "name": "glass-tabbar",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Glass Tab Bar",
+  "description": "A floating Liquid Glass tab bar that refracts what scrolls beneath it, with a glass lens that glides, magnifies and can be dragged between tabs, and an optional search bubble; it compacts on scroll down.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "glass",
+    "navigation",
+    "liquid-glass",
+    "tab-bar",
+    "bottom-navigation",
+    "lens",
+    "draggable",
+    "collapsing",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "glass-segmented",
+    "glass-menu",
+    "glass-card",
+    "dock"
+  ],
+  "entry": "index.ts"
+}

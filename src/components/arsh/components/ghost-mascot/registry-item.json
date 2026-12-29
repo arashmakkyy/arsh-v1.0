@@ -1,0 +1,15 @@
+{
+  "name": "ghost-mascot",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Ghost Mascot",
+  "description": "A floating ghost mascot whose soft sheet ripples at the hem while it hovers, showing idle, listening, thinking, writing, done and error states.",
+  "categories": ["components", "ai"],
+  "tags": ["ai", "mascot", "assistant character", "ghost", "thinking animation", "listening", "writing", "done sparkle", "error wobble", "empty state", "svg path morph", "wavy hem", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["ai-mascot", "agent-status", "ai-spark"],
+  "entry": "index.ts"
+}
