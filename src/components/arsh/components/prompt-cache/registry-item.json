@@ -1,0 +1,15 @@
+{
+  "name": "prompt-cache",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Prompt Cache",
+  "description": "An animated explainer for prompt caching: the shared prefix of each request is cached once, later requests read it back, and the cost and time saved add up.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "illustration", "prompt-caching", "cache-hit", "cache-write", "cache-read", "prefix-matching", "ttl", "time-to-first-token", "token-cost", "llm-cost", "claude", "api-pricing", "animated-diagram", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["@radix-ui/react-tooltip", "lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["context-window", "llm-cost-calculator", "generation-stats"],
+  "entry": "index.ts"
+}

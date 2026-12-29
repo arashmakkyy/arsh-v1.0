@@ -1,0 +1,15 @@
+{
+  "name": "stretch-refresh",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Stretch refresh",
+  "description": "Pull a feed down and a line stretches to tell you when to let go; the sheet rubber-bands, rows spread apart, then the line runs while new entries settle in.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "pull-to-refresh", "refresh", "feed", "rubber-band", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["timeline", "skeleton-morph", "toast"],
+  "entry": "index.ts"
+}

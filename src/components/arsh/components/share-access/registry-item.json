@@ -1,0 +1,15 @@
+{
+  "name": "share-access",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Share Access",
+  "description": "A share panel: invite people as validated email chips with suggestions, change roles from a compact menu, remove with undo, switch link access and copy the link, with every change landing in place.",
+  "categories": ["components"],
+  "tags": ["overlay", "sharing", "permissions", "share", "access", "invite", "email-chips", "roles", "link-sharing", "copy-link", "collaborators", "popover", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["@radix-ui/react-dropdown-menu", "lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

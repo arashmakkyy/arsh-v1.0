@@ -1,0 +1,15 @@
+{
+  "builtFrom": [],
+  "categories": ["components"],
+  "dependencies": ["lucide-react", "motion"],
+  "description": "A status card for the AI providers your product depends on. Each row shows the provider's real mark, its health as an icon and label, p50 latency and a 30-day uptime bar with a tooltip for each day. An incident row expands into its timeline of updates, and the card checks again on a visible countdown.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "provider-status",
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["agent-status", "provider-keys", "llm-cost-calculator"],
+  "tags": ["ai", "provider-status", "llm-uptime", "status-page", "incident", "uptime-bar", "latency", "health-check", "monitoring", "motion", "i18n", "rtl", "dark-mode"],
+  "tier": "pro",
+  "title": "Provider Status",
+  "type": "registry:ui"
+}

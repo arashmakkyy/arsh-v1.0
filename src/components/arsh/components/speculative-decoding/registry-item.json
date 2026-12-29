@@ -1,0 +1,15 @@
+{
+  "name": "speculative-decoding",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Speculative Decoding",
+  "description": "An illustration of speculative decoding: a fast draft model guesses a few tokens, the target model checks them in one pass, and accepted guesses join the answer.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "illustration", "speculative-decoding", "draft-model", "target-model", "assisted-generation", "inference-speed", "llm-latency", "token-acceptance", "tokens-per-pass", "verify", "ai-illustration", "explainer", "decoding", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["@radix-ui/react-switch", "lucide-react", "motion"],
+  "registryDependencies": [],
+  "related": ["mixture-of-experts", "context-window", "prompt-cache"],
+  "entry": "index.ts"
+}

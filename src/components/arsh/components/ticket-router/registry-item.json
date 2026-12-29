@@ -1,0 +1,15 @@
+{
+  "name": "ticket-router",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Ticket Router",
+  "description": "A support ticket router: messages from Gmail, Intercom, Slack and Zendesk arrive one at a time, an AI classifier labels intent, sentiment and confidence, and each ticket lands in a team lane with a round-robin assignee. Low-confidence tickets wait in a review lane where one click confirms the suggested team.",
+  "categories": ["components"],
+  "tags": ["ai", "ticket-routing", "support-triage", "classifier", "helpdesk", "intent", "sentiment", "confidence", "queue", "assignment", "intercom", "zendesk", "gmail", "slack", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

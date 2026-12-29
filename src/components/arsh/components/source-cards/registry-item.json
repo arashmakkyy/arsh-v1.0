@@ -1,0 +1,15 @@
+{
+  "builtFrom": [],
+  "categories": ["components"],
+  "dependencies": ["lucide-react", "motion"],
+  "description": "A row of cited sources under an AI answer where cards stream in with real site marks while the model searches, the overflow collapses into a stack of favicons, hovering lifts a preview with the passage, and an inline [n] citation highlights its card.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "source-cards",
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["tool-call", "agent-status", "text-shimmer", "response-feedback"],
+  "tags": ["ai", "sources", "citations", "ai-search", "references", "web-search", "favicon", "cited-answer", "rag", "search-progress", "motion", "i18n", "rtl", "dark-mode"],
+  "tier": "pro",
+  "title": "Source Cards",
+  "type": "registry:ui"
+}

@@ -1,0 +1,35 @@
+{
+  "builtFrom": [],
+  "categories": [
+    "components"
+  ],
+  "dependencies": [
+    "motion"
+  ],
+  "description": "Flows between stages as ribbons with drifting particles; hover any node or ribbon to pour its share through the whole journey.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "sankey-flow",
+  "registryDependencies": [],
+  "related": [
+    "funnel-chart",
+    "chord-diagram",
+    "sunburst",
+    "bar-chart"
+  ],
+  "tags": [
+    "data",
+    "chart",
+    "sankey",
+    "flow",
+    "funnel",
+    "journey",
+    "particles",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "tier": "pro",
+  "title": "Sankey flow",
+  "type": "registry:ui"
+}

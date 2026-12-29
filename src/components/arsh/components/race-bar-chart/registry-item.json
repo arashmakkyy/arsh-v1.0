@@ -1,0 +1,37 @@
+{
+  "builtFrom": [],
+  "categories": [
+    "components"
+  ],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "description": "A ranking over time: bars overtake each other on springs, values count up, and a timeline you can play or scrub.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "race-bar-chart",
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "bar-chart",
+    "line-chart",
+    "streamgraph",
+    "slope-chart"
+  ],
+  "tags": [
+    "data",
+    "chart",
+    "bar-chart-race",
+    "ranking",
+    "leaderboard",
+    "timeline",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "tier": "pro",
+  "title": "Race bar chart",
+  "type": "registry:ui"
+}

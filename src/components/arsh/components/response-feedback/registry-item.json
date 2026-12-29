@@ -1,0 +1,15 @@
+{
+  "name": "response-feedback",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Response Feedback",
+  "description": "A feedback control for AI replies where thumbs down opens an inline panel with reason chips and an optional note, thumbs up fills and asks what was good, and a submit shows a short thank-you before folding back into the row.",
+  "categories": ["components", "ai"],
+  "tags": ["ai", "thumbs-up", "thumbs-down", "feedback", "response-rating", "message-actions", "rlhf", "helpful", "chat-feedback", "reasons", "llm-evaluation", "rtl", "dark-mode", "motion"],
+  "dependencies": ["@radix-ui/react-tooltip", "lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens", "arsh-brand-icons"],
+  "related": ["feedback-morph", "reasoning-block", "pii-redaction"],
+  "entry": "index.ts",
+  "builtFrom": []
+}

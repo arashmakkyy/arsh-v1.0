@@ -1,0 +1,15 @@
+{
+  "name": "reply-draft",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Reply Draft",
+  "description": "An AI email reply drafter where the model streams a reply under a received Gmail message. Quick replies steer a fresh draft, tone and length rewrite it with a single crossfade, and you can edit the finished draft before you insert it.",
+  "categories": ["components", "ai"],
+  "tags": ["ai", "reply", "email", "smart-reply", "draft", "gmail", "tone", "rewrite", "quick-replies", "streaming", "inbox", "support", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": ["ghost-text", "reasoning-block", "pii-redaction"],
+  "entry": "index.ts",
+  "builtFrom": []
+}

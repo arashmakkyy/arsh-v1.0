@@ -1,0 +1,15 @@
+{
+  "name": "time-dial",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Time dial",
+  "description": "A 24 hour rotary dial for choosing a time across time zones, with city marks, a working-hours band, and a rolling home-city readout.",
+  "categories": ["components"],
+  "tags": ["time", "timezone", "world-clock", "dial", "meeting", "planner", "gesture", "rtl", "dark-mode"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": [],
+  "related": ["time-picker", "date-reel", "calendar", "slider"],
+  "entry": "index.ts",
+  "builtFrom": []
+}

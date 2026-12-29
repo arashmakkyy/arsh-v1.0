@@ -1,0 +1,15 @@
+{
+  "builtFrom": [],
+  "categories": ["components", "data"],
+  "dependencies": ["motion"],
+  "description": "A hierarchy in rings: click a segment and every arc swings around it as the new centre, with a breadcrumb back and a rolling total.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "sunburst",
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["donut-chart", "sankey-flow", "chord-diagram", "tree-table"],
+  "tags": ["data", "chart", "sunburst", "hierarchy", "drill-down", "rings", "zoom", "rtl", "dark-mode", "motion"],
+  "tier": "pro",
+  "title": "Sunburst",
+  "type": "registry:ui"
+}

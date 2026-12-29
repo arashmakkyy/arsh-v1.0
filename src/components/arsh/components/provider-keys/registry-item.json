@@ -1,0 +1,15 @@
+{
+  "name": "provider-keys",
+  "title": "Provider Keys",
+  "description": "A settings card for bring-your-own-key AI products. Each provider row shows its real mark, the masked key, a status and when the key was last used. Reveal a key for five seconds, copy, rotate or remove it with undo; adding or rotating opens an inline form that checks the format as you type, then tests the connection before saving.",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "entry": "index.ts",
+  "categories": ["components", "ai"],
+  "dependencies": ["@radix-ui/react-tooltip", "lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens", "arsh-brand-icons"],
+  "related": ["usage-meter", "connector-setup", "llm-cost-calculator"],
+  "tags": ["ai", "provider-keys", "api-keys", "byok", "bring-your-own-key", "anthropic", "openai", "google-ai", "mistral", "xai", "secret", "settings", "rotate-key", "masked-key", "connection-test", "rtl", "dark-mode", "motion"],
+  "builtFrom": []
+}

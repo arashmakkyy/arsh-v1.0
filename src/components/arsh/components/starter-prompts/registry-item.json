@@ -1,0 +1,15 @@
+{
+  "name": "starter-prompts",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Starter Prompts",
+  "description": "A greeting and a grid of starter cards for the empty state of an AI app, grouped into category tabs with a shuffle and a composer the cards fill.",
+  "categories": ["components", "ai"],
+  "tags": ["starter prompts", "empty state", "ai chat", "composer", "shuffle", "integrations", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

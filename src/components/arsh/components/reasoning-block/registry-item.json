@@ -1,0 +1,40 @@
+{
+  "name": "reasoning-block",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Reasoning Block",
+  "description": "The collapsible thinking block of an AI reply. While the model thinks, a shimmering label counts the seconds and the latest reasoning streams underneath. When it finishes, it folds to \"Thought for 7s\" and opens to show the full reasoning as calm steps with headings.",
+  "categories": [
+    "components"
+  ],
+  "tags": [
+    "ai",
+    "reasoning",
+    "thinking",
+    "thought for",
+    "extended thinking",
+    "chain of thought",
+    "collapsible",
+    "streaming",
+    "llm",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-brand-icons",
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "agent-status",
+    "agent-plan",
+    "text-shimmer"
+  ],
+  "entry": "index.ts"
+}

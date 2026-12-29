@@ -1,0 +1,36 @@
+{
+    "builtFrom": [],
+    "categories": [
+        "components"
+    ],
+    "dependencies": [
+        "lucide-react",
+        "motion"
+    ],
+    "description": "A workspace switcher: a trigger with the current workspace's logo and plan, and a menu with search, roles, Cmd/Ctrl+number shortcuts, and inline create and join views.",
+    "entry": "index.ts",
+    "kind": "component",
+    "name": "team-switcher",
+    "registryDependencies": [
+        "arsh-brand-icons"
+    ],
+    "related": [],
+    "tags": [
+        "special",
+        "saas",
+        "team-switcher",
+        "workspace-switcher",
+        "organization-switcher",
+        "org-picker",
+        "account-switcher",
+        "tenant-switcher",
+        "project-switcher",
+        "multi-tenant",
+        "dropdown",
+        "rtl",
+        "dark-mode"
+    ],
+    "tier": "pro",
+    "title": "Team Switcher",
+    "type": "registry:ui"
+}
