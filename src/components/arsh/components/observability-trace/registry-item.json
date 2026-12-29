@@ -1,0 +1,15 @@
+{
+  "name": "observability-trace",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Observability Trace",
+  "description": "An animated distributed trace waterfall that builds itself span by span as a playhead sweeps the trace, highlighting the slow span and a failed span while the linked services light up in a small service map.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "illustration", "distributed-tracing", "trace-waterfall", "spans", "service-map", "observability", "apm", "latency", "slow-span", "opentelemetry", "animated-diagram", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": ["data-flow", "dns-resolution", "model-training"],
+  "entry": "index.ts"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "model-training",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Model Training",
+  "description": "An animated model training illustration: batches feed a small neural network, signals flow forward, the error flows back and strengthens the useful connections, the loss curve descends over the epochs, and the held-out evaluation passes its target.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "illustration", "model-training", "machine-learning", "neural-network", "backpropagation", "loss-curve", "epochs", "evaluation", "animated-diagram", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react"],
+  "registryDependencies": [],
+  "related": [],
+  "entry": "index.ts"
+}

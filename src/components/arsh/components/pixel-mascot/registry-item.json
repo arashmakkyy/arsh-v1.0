@@ -1,0 +1,41 @@
+{
+  "name": "pixel-mascot",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Pixel Mascot",
+  "description": "A pixel-art robot that shows what an AI assistant is doing across idle, thinking, writing, done and error states in frame-stepped sprite animations, crisp at every integer size from 24px to 192px.",
+  "categories": [
+    "components",
+    "ai"
+  ],
+  "tags": [
+    "ai",
+    "pixel art",
+    "8-bit",
+    "sprite",
+    "mascot",
+    "robot",
+    "thinking indicator",
+    "typing indicator",
+    "generating",
+    "assistant avatar",
+    "retro",
+    "loader",
+    "empty state",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "builtFrom": [],
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "related": [
+    "ai-mascot",
+    "cube-mascot",
+    "ghost-mascot"
+  ],
+  "entry": "index.ts"
+}

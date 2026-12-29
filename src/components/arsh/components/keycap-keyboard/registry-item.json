@@ -1,0 +1,15 @@
+{
+  "name": "keycap-keyboard",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Keycap keyboard",
+  "description": "Mechanical keycaps that sink and light up as you type, with the text above the board.",
+  "categories": ["components"],
+  "tags": ["keyboard", "keycap", "typing", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": [],
+  "registryDependencies": [],
+  "related": [],
+  "entry": "index.ts"
+}

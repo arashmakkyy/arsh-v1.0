@@ -1,0 +1,15 @@
+{
+  "name": "payment-flow",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Payment Flow",
+  "description": "An animated card payment illustration: a tap sends the amount as a chip through the processor and card network to the issuing bank, approval travels back, then settlement clears, the processor takes its fee, and the payout lands in the merchant balance.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "illustration", "payment", "authorization", "settlement", "processor", "card-network", "issuer", "fees", "animated-diagram", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "mixture-of-experts",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Mixture of Experts",
+  "description": "An illustration of mixture of experts routing: each token is scored by a router, travels to its top experts, and their outputs merge into the token's result, with capacity drops and a live load balance readout.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "illustration", "mixture-of-experts", "moe", "expert-routing", "router", "top-k", "load-balancing", "llm-architecture", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

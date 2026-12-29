@@ -1,0 +1,15 @@
+{
+  "name": "pii-redaction",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "PII Redaction",
+  "description": "A guardrail card where personal data is redacted before the prompt reaches the model. Scan marks each name, email, phone number and card with its type and swaps it for a placeholder like [EMAIL_1]. The safe prompt travels to the model, and the reply comes back with the original values put back for the person.",
+  "categories": ["components", "ai"],
+  "tags": ["ai", "pii", "redaction", "guardrail", "privacy", "data-loss-prevention", "dlp", "anonymize", "mask", "placeholder", "llm-safety", "prompt", "personal-data", "gdpr", "support-assistant", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens", "arsh-brand-icons"],
+  "related": ["ai-translate", "meeting-summary", "llm-cost-calculator"],
+  "entry": "index.ts",
+  "builtFrom": []
+}

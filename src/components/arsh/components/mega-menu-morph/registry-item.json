@@ -1,0 +1,15 @@
+{
+  "name": "mega-menu-morph",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Mega Menu Morph",
+  "description": "A site header whose menus share one floating panel that morphs in size, slides content in from the side and glides its caret under the new trigger, with hover intent, a safe triangle and an accordion sheet on narrow screens.",
+  "categories": ["components"],
+  "tags": ["navigation", "menu", "mega-menu", "header", "navbar", "dropdown", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

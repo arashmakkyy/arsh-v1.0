@@ -1,0 +1,15 @@
+{
+  "builtFrom": [],
+  "categories": ["components"],
+  "dependencies": ["@radix-ui/react-dropdown-menu", "@radix-ui/react-switch", "lucide-react", "motion"],
+  "description": "A model details card where switching models rolls every price, limit and score in place, a token slider estimates monthly cost live, and benchmark tracks place every rival's mark by score. Compare crossfades to a side-by-side table against any rival with the better values marked, and the card never changes size.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "model-card",
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": ["model-picker", "context-window", "llm-cost-calculator"],
+  "tags": ["ai", "model-card", "model-details", "model-picker", "llm", "compare-models", "benchmark", "context-window", "pricing", "cost-estimator", "tokens", "copy-model-id", "marketplace", "motion", "i18n", "rtl", "dark-mode"],
+  "tier": "pro",
+  "title": "Model Card",
+  "type": "registry:ui"
+}
