@@ -1,0 +1,15 @@
+{
+  "name": "cohort-retention",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Cohort Retention",
+  "description": "A cohort retention triangle that morphs into retention curves and rewashes by segment, with size-weighted averages, headline retention figures, a keyboard-navigable cell cursor and a hover tooltip.",
+  "categories": ["blocks"],
+  "tags": ["cohort-retention", "cohort", "retention", "heatmap", "curves", "churn", "saas", "growth", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}
