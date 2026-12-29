@@ -1,0 +1,15 @@
+{
+  "name": "agent-gallery",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Agent Gallery",
+  "description": "A marketplace card of AI agent templates with team filters, search, sample-run previews and an inline install flow with per-app access grants.",
+  "categories": ["blocks"],
+  "tags": ["agents", "marketplace", "templates", "install", "integrations", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

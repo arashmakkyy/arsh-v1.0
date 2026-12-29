@@ -1,0 +1,15 @@
+{
+  "name": "account-health",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Account Health",
+  "description": "A customer success card with a health score gauge, renewal countdown, five sourced signals with sparklines, an AI risk summary and one recommended next step.",
+  "categories": ["blocks"],
+  "tags": ["account-health", "customer-success", "churn-risk", "renewal", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": [],
+  "entry": "index.ts"
+}

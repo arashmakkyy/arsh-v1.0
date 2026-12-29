@@ -52,3 +52,69 @@ Remaining defects (exact, from final independent re-review):
    edge (clear in RTL shot); reference tab within plate.
 4. Ready dot overcorrected tiny grey-green; reference brighter green with visible glow.
 5. Screws improved but smaller/darker than reference.
+
+## card-to-article (wave 3, quarantined 2026-12-27)
+- Branch: `feat/card-to-article` @ c9cb7ae (preserved, do not merge as-is)
+- All 5 gates pass; layout/typography/data/dark/RTL/mobile match reference.
+- Defect: demo scene imagery still reads cartoon-flat illustration vs photographic reference at card/hero/mobile (Lisbon tram, chef hands/plate, pool house). Procedural SVG did not reach parity after 2 fix rounds. Needs real media assets or a dedicated art pass.
+
+## cart-fly — quarantined 2026-12-27 (wave 4)
+- Branch: `feat/cart-fly`, HEAD `6548913`, worktree `~/workspace/arsh-worktrees/cart-fly`
+- Final reject after 2 fix rounds. All 5 gates pass; lamp/cups/carafe painterly-close.
+- Remaining defect: linen throw reads as golden rolled bolster/loaf with horizontal banding + straw fringe at right end vs reference folded rectangular throw stack with layered fold edges + fringe along front drape edge. Needs real media asset or dedicated art pass.
+
+## cover-flow — quarantined 2026-12-27 (wave 4, final reject fix 2 @58bcdcb, branch feat/cover-flow)
+Mirror reflection/geometry match, but demo scene imagery still graphic/cartoon vs photographic reference (Lago Limides orange faceted cones/speckle caps/dotted-disc trees; Bixby Creek/Yosemite flat shapes). Needs real media assets or dedicated art pass.
+
+## image-reveal — quarantined 2026-12-27 (fix round 2 final reject)
+- Branch: `feat/image-reveal` @ fd74440 (worktree ~/workspace/arsh-worktrees/image-reveal)
+- Gates: all 5 PASS (audit, typecheck, build:registry, build, qa:item). Same-state evidence OK.
+- Defects: scene imagery still flat cartoon at tile size — Drive car rounded yellow beetle/schematic occupants vs modeled front-three-quarter convertible; Villa pale flat disc/flat turquoise pool band/glyph loungers vs curved villa caustics/shadow; Sail flat red triangle/plank hull vs modeled yacht/wake. Island closest.
+- Needs: real media assets or dedicated art pass. Do not merge.
+
+## lightbox-gallery — quarantined 2026-12-27 (fix round 2 final reject)
+- Branch: `feat/lightbox-gallery` @ 3a6af21 (worktree ~/workspace/arsh-worktrees/lightbox-gallery)
+- Gates: all 5 PASS. Same-state evidence OK.
+- Defects: scenes still flat cartoon at viewer size — Oranges stacked flat circles/graphic bowl vs modeled fruit/chrome bowl; Chair flat blue rectangles/wire frame; Wave graphic teal dome; Balcony/Cliff/Stairs/Gull flat. Umbrella/Tram closest.
+- Needs: real media assets or dedicated art pass. Do not merge.
+
+## now-playing — quarantined 2026-12-27 (fix round 2 final reject)
+- Branch: `feat/now-playing` @ 6b1276a (worktree ~/workspace/arsh-worktrees/now-playing)
+- Gates: all 5 PASS.
+- Defect: Undertow still near-symmetric towers + narrow inverted-V wedge vs reference wide asymmetric sky wedge/right tower sweep. Other tracks painterly-close.
+- Needs: dedicated art pass. Do not merge.
+
+## orbit-menu — quarantined 2026-12-28 (fix round 2 final reject)
+- Branch: `feat/orbit-menu` @ f5a890a (worktree ~/workspace/arsh-worktrees/orbit-menu)
+- Gates: all 5 PASS.
+- Defects: hut flat red triangle/schematic window; white-triangle snow on flat ridges; flat ochre foreground; dark evidence mismatched.
+- Needs: real media assets or dedicated art pass. Do not merge.
+
+## page-curl — quarantined 2026-12-28 (fix round 2 final reject)
+- Branch: `feat/page-curl` @ f9f558c (worktree ~/workspace/arsh-worktrees/page-curl)
+- Gates: all 5 PASS. Same-state dark/mobile evidence OK.
+- Defects: cover flat blue blob chair/twiggy plant; sunroom cartoon chairs/lollipop plants; woven schematic chair. Lamp/bed closest.
+- Needs: real media assets or dedicated art pass. Do not merge.
+
+## photo-grid — quarantined 2026-12-28 (fix round 2 final reject)
+- Branch: `feat/photo-grid` @ d0d0152 (worktree ~/workspace/arsh-worktrees/photo-grid)
+- Gates: all 5 PASS.
+- Defects: scenes flat cartoon — Palm Canyon schematic palms/flat road, pool graphic water, Orange flat wall, motel/car/door/sunset flat.
+- Needs: real media assets or dedicated art pass. Do not merge.
+
+## product-gallery — quarantined 2026-12-28 (fix round 2 final reject)
+- Branch: `feat/product-gallery` @ 175f94e (worktree ~/workspace/arsh-worktrees/product-gallery)
+- Gates: all 5 PASS. Paired RTL evidence OK.
+- Defects: bedroom frontal rectangular pillows/duvet, glyph lamp; forest flat slabs; viewer flat beige rects.
+- Needs: real media assets or dedicated art pass. Do not merge.
+
+## spoiler-dust — quarantined 2026-12-28 (fix round 2 final reject)
+- Branch: `feat/spoiler-dust` @ edf2300 (worktree ~/workspace/arsh-worktrees/spoiler-dust)
+- Gates: all 5 PASS. Chat geometry, dust veil, dark/mobile/RTL, iridescent avatar orb OK.
+- Defects: revealed venue photo still flat illustration vs photographic reference at 292px bubble (counter flat blue-tile slab, glyph stools, schematic alcove tree, flat bottle rows/globes) after 2 fix rounds.
+- Needs: real media assets or dedicated art pass. Do not merge.
+
+## activity-terrain (block) — quarantined 2026-12-28
+- Branch: `feat/activity-terrain` @651970d (fix round 2 FINAL, rejected)
+- Defect: column height/saturation profile still off after 2 fix rounds — fix1 tall slender deep pillars, fix2 plateau undershot with pale gray-blue sides vs reference saturated blue modeled faces (desktop/dark/mobile/errors).
+- Needs: dedicated terrain-projection fitting pass against measured reference profile.
