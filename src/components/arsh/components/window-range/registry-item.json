@@ -1,0 +1,15 @@
+{
+  "builtFrom": [],
+  "categories": ["components"],
+  "dependencies": ["motion"],
+  "description": "A time window over a live area chart: drag its edges to resize, drag or flick it to pan with momentum, and the dates roll to their new values.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "window-range",
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["brush-chart", "date-range-picker", "sparkline", "lens-range"],
+  "tags": ["inputs", "slider", "range", "chart", "date-range", "time-window", "brush", "timeline", "analytics", "area-chart", "momentum", "pan", "rtl", "dark-mode"],
+  "tier": "pro",
+  "title": "Window range",
+  "type": "registry:ui"
+}

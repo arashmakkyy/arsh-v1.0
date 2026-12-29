@@ -1,0 +1,20 @@
+{
+  "name": "trial-banner",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Trial Banner",
+  "description": "A trial status banner where a ring counts down the days left, the copy names what the workspace loses, and the upgrade path is one click away. Slim banner, sidebar card, or header pill, with warning, expired, and upgraded states.",
+  "categories": ["components"],
+  "tags": ["saas", "trial", "billing", "upgrade", "banner", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": [
+    "@radix-ui/react-dropdown-menu",
+    "@radix-ui/react-popover",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["agent-status", "button", "dropdown-menu", "popover", "segmented-control"],
+  "entry": "index.ts"
+}

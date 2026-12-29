@@ -1,0 +1,15 @@
+{
+  "name": "voice-orb",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Voice Orb",
+  "description": "A voice mode orb that listens, thinks, and speaks, with a live transcript and call controls.",
+  "categories": ["components"],
+  "tags": ["voice", "orb", "microphone", "transcript", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

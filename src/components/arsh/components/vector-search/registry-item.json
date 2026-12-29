@@ -1,0 +1,15 @@
+{
+  "name": "vector-search",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Vector Search",
+  "description": "Documents drop onto a tilted embedding plane and fold into points that cluster by topic; the index links neighbours, a query is embedded and lowered onto the plane, a signal hops along the graph, and a widening ring lights the nearest documents with similarity scores and a ranked list.",
+  "categories": ["components"],
+  "tags": ["special", "motion", "illustration", "vector-search", "embeddings", "semantic-search", "nearest-neighbours", "similarity", "rag", "retrieval", "vector-database", "hnsw", "animated-diagram", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": ["model-training", "data-flow", "search-index"],
+  "entry": "index.ts"
+}

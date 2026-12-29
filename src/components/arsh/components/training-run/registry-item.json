@@ -1,0 +1,15 @@
+{
+  "name": "training-run",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Training Run",
+  "description": "A fine-tuning job card with a live train and validation loss curve over a fixed step axis that doubles as epoch progress, learning rate, elapsed time and ETA, recent evals and checkpoints, pause and two-step cancel, and results with a Deploy button on completion. With no props it plays a simulated LoRA run.",
+  "categories": ["components"],
+  "tags": ["special", "ai", "fine-tuning", "training-run", "loss-curve", "lora", "epochs", "checkpoint", "eval", "learning-rate", "eta", "deploy", "ml-job", "rtl", "dark-mode"],
+  "builtFrom": [],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": ["model-training", "model-card", "provider-status"],
+  "entry": "index.ts"
+}
