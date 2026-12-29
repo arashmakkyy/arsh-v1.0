@@ -1,0 +1,15 @@
+{
+  "name": "cube-mascot",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Cube Mascot",
+  "description": "An isometric cube mascot where three shaded faces and a painted-on face show what the assistant is doing: quarter turns while thinking, printed lines while writing, a sparkle when done, one shake on error.",
+  "categories": ["components", "ai"],
+  "tags": ["ai", "mascot", "isometric cube", "assistant character", "3d cube", "thinking animation", "generating", "loading character", "agent face", "writing", "done sparkle", "error shake", "empty state", "svg animation", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["ai-mascot", "agent-status", "ai-spark"],
+  "entry": "index.ts"
+}

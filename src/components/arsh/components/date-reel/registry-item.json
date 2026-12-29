@@ -1,0 +1,15 @@
+{
+  "name": "date-reel",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Date reel",
+  "description": "A 3D wheel date and time picker with momentum scrolling, snapping, curved perspective, quick picks, and full keyboard support.",
+  "categories": ["components"],
+  "tags": ["date", "time", "picker", "wheel", "reel", "schedule", "gesture", "rtl", "dark-mode"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["date-picker", "time-picker", "time-dial", "booking-pill"],
+  "entry": "index.ts",
+  "builtFrom": []
+}

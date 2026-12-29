@@ -1,0 +1,38 @@
+{
+  "builtFrom": [],
+  "categories": [
+    "components"
+  ],
+  "dependencies": [
+    "motion"
+  ],
+  "description": "Flows between groups as ribbons around a ring: hover a group to isolate its chords, switch periods and every arc and ribbon morphs.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "chord-diagram",
+  "registryDependencies": [
+    "arsh-motion-tokens"
+  ],
+  "related": [
+    "sankey-flow",
+    "sunburst",
+    "donut-chart",
+    "beeswarm"
+  ],
+  "tags": [
+    "data",
+    "chart",
+    "chord-diagram",
+    "flows",
+    "matrix",
+    "ribbons",
+    "circular",
+    "handoffs",
+    "rtl",
+    "dark-mode",
+    "motion"
+  ],
+  "tier": "pro",
+  "title": "Chord diagram",
+  "type": "registry:ui"
+}

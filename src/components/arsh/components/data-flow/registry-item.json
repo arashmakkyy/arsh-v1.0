@@ -1,0 +1,27 @@
+{
+  "name": "data-flow",
+  "type": "registry:ui",
+  "kind": "component",
+  "tier": "pro",
+  "title": "Data Flow",
+  "description": "Data flow illustration: sources on one side, a processing core with a live count in the middle, and destinations on the other. Records travel curved paths as hollow dots, turn into solid accent squares in the core, then fan out to each destination.",
+  "categories": ["components"],
+  "tags": [
+    "special",
+    "motion",
+    "illustration",
+    "data-flow",
+    "pipeline",
+    "etl",
+    "fan-out",
+    "ingestion",
+    "transform",
+    "rtl",
+    "dark-mode"
+  ],
+  "builtFrom": [],
+  "dependencies": ["lucide-react"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": [],
+  "entry": "index.ts"
+}

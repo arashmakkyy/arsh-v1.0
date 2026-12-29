@@ -1,0 +1,15 @@
+{
+  "builtFrom": [],
+  "categories": ["components"],
+  "dependencies": ["@radix-ui/react-dropdown-menu", "lucide-react", "motion"],
+  "description": "An AI context window as a grid of 200 cells: the system prompt, tools, files, summary and messages fill it in order, a threshold row marks where compaction starts, and sending a message, attaching a file or compacting shows exactly how much still fits.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "context-window",
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["usage-meter", "model-picker", "ai-composer"],
+  "tags": ["ai", "context-window", "tokens", "token-usage", "llm-context", "compaction", "summarize-conversation", "prompt-tokens", "mcp-tools-tokens", "output-reserve", "ai-session", "token-budget", "chart", "motion", "i18n", "rtl", "dark-mode"],
+  "tier": "pro",
+  "title": "Context Window",
+  "type": "registry:ui"
+}

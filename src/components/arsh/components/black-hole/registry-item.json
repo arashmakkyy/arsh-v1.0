@@ -1,0 +1,15 @@
+{
+  "builtFrom": [],
+  "categories": ["components"],
+  "dependencies": [],
+  "description": "A delete transition that pulls the chosen items into a tiny singularity while the rest of the list bends around it; undo spins them back out.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "black-hole",
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["swipe-actions", "toast-stack", "shatter-button"],
+  "tags": ["special", "motion", "webgl", "delete-animation", "archive-transition", "singularity", "gravitational-lensing", "spiral", "undo", "rtl", "dark-mode"],
+  "tier": "pro",
+  "title": "Black hole",
+  "type": "registry:ui"
+}
