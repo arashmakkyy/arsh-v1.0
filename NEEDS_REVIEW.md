@@ -118,3 +118,33 @@ Mirror reflection/geometry match, but demo scene imagery still graphic/cartoon v
 - Branch: `feat/activity-terrain` @651970d (fix round 2 FINAL, rejected)
 - Defect: column height/saturation profile still off after 2 fix rounds — fix1 tall slender deep pillars, fix2 plateau undershot with pale gray-blue sides vs reference saturated blue modeled faces (desktop/dark/mobile/errors).
 - Needs: dedicated terrain-projection fitting pass against measured reference profile.
+
+## delivery-tracker (block) — quarantined 2026-12-29
+- Branch: `feat/delivery-tracker` @ `917bcde` (fix 2 final rejected, all 5 gates pass)
+- Defects: courier orb washed flat vs glossy pastel teal-rim reference (center rgb188,239,214 vs ref 150,224,174); delivered hero/thumb imagery anatomy/framing (slender chair ~55% beige room vs chunky slab-oak close crop ~85% blue window light; carafe bottles vs close cobalt scene); delivered updates third row not hard-clipped mid-glyph.
+- Needs: dedicated orb-gloss + imagery-matching pass in quarantine phase (cap lifted, rebuild option).
+
+## customer-galaxy (block) — quarantined 2026-12-29
+- Branch: `feat/customer-galaxy` @ `90ebd24` (fix 2 final rejected, all 5 gates pass)
+- Defects: core rounder/taller with saturated rim ring vs flat inclined pale ellipse (radial coverage bands off); arms detached white gap + chunky saturated dots vs thin sparse pale dust trails continuous from core; plan discs dense saturated vs pale airy packing.
+- Needs: dedicated galaxy-layout fitting pass in quarantine phase (cap lifted, rebuild option).
+
+## document-extract (block) — quarantined 2026-12-29
+- Branch: `feat/document-extract` @ `3a1f1e0` (fix 2 final rejected, all 5 gates pass)
+- Defects: Extract leading swap-arrows glyph missing (text-only, narrower; Extract-again glyph differs); line-items description hard-clips no ellipsis; footer confidence bars saturated + "2 to check" amber vs pale pastel + near-black; mobile rounded card border vs borderless full-bleed, sheet clips earlier; email sheet content window clips bottle row, file-menu focus border missing; dead motion.ts bridge.
+- Needs: glyph harvest, ellipsis, footer palette, mobile anatomy, email window pass in quarantine phase (cap lifted, rebuild option).
+
+## exploded-view (block) — quarantined 2026-12-29
+- Branch: `feat/exploded-view` @ `a00239d` (fix 2 final rejected, all 5 gates pass)
+- Defects: Tavola thumb muted dark-brown drawn disc vs bright saturated-amber photographic interior (amber glow upper half, thick near-black counter band ~62%, bright warm-orange bottom, elongated red smear, textured blue seat patch); sampled means close but anatomy/texture distinguishable at display size.
+- Needs: dedicated Tavola imagery pass (photoreal asset or finer drawn art) in quarantine phase (cap lifted, rebuild option).
+
+## glass-split-signin (block) — quarantined 2026-12-29
+- Branch: `feat/glass-split-signin` @ `db700f2` (fix 2 final rejected, all 5 gates pass)
+- Defects: media panel straight receding fin wall vs reference bent ribbed-glass S-curve wave (crest diagonal top-center, concave trough mid-left, pale sky top-left, fin band exits right ~55%, caustic floor lower-left ~40%); mobile strip flat fins vs arched crest with amber. Form side pixel-matched; account orb fixed.
+- Needs: dedicated media-imagery pass in quarantine phase (cap lifted, rebuild option).
+
+## invite-people (block) — quarantined 2026-12-29
+- Branch: `feat/invite-people` @ `5c6342f` (fix 2 final rejected, all 5 gates pass)
+- Defect: team-stack orb visible crescents pale flat washes vs reference saturated pools (orb1 magenta-violet, orb2 pink/cyan split, orb3 blue/cyan); saturated pool centers hidden under overlap, disc-mean Δ≤16 but visible anatomy distinguishable. Tyler orb, RTL, geometry all match.
+- Needs: move saturated secondary pools into visible crescent of each overlapped orb + deepen crescent saturation in quarantine phase (cap lifted, rebuild option).

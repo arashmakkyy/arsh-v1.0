@@ -1,0 +1,56 @@
+export interface FooterMarqueeLink {
+  label: string;
+  href?: string;
+  external?: boolean;
+}
+
+export interface FooterMarqueeColumn {
+  title: string;
+  links: FooterMarqueeLink[];
+}
+
+export const footerMarqueeColumns: FooterMarqueeColumn[] = [
+  {
+    title: "Product",
+    links: [
+      { label: "Platform" },
+      { label: "Automations" },
+      { label: "Analytics" },
+      { label: "Pricing" },
+      { label: "Changelog" },
+    ],
+  },
+  {
+    title: "Developers",
+    links: [
+      { label: "Documentation" },
+      { label: "API reference" },
+      { label: "SDKs" },
+      { label: "Status" },
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      { label: "About" },
+      { label: "Customers" },
+      { label: "Careers" },
+      { label: "Press kit" },
+    ],
+  },
+  {
+    title: "Social",
+    links: [
+      { label: "X" },
+      { label: "GitHub" },
+      { label: "LinkedIn" },
+      { label: "YouTube" },
+    ],
+  },
+];
+
+export const footerMarqueeLegal: FooterMarqueeLink[] = [
+  { label: "Privacy" },
+  { label: "Terms" },
+  { label: "Cookies" },
+];

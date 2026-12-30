@@ -1,0 +1,15 @@
+{
+  "name": "env-variables",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Environment Variables",
+  "description": "Environment variables and secrets manager with masked values, per-environment scope toggles, .env paste import with duplicate and invalid key warnings, write-only sensitive values, an environment diff by fingerprint, and a redeploy banner.",
+  "categories": ["blocks"],
+  "tags": ["env-variables", "dotenv", "secrets", "configuration", "deploy", "preview", "production", "developer-settings", "rtl", "dark-mode", "motion"],
+  "builtFrom": ["button", "checkbox", "copy-button", "input", "search-field", "segmented-control", "select", "switch", "textarea"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["api-keys", "security-settings"],
+  "entry": "index.ts"
+}

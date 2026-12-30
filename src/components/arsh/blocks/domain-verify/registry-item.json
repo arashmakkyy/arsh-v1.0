@@ -1,0 +1,15 @@
+{
+  "name": "domain-verify",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Domain Verify",
+  "description": "Custom domain setup card where customers add a domain, copy DNS records, and a live checker polls resolvers until the domain is verified and the SSL certificate is issued.",
+  "categories": ["blocks"],
+  "tags": ["custom-domain", "domain-verification", "dns-records", "cname", "txt-record", "caa", "ssl-certificate", "propagation", "rtl", "dark-mode", "motion"],
+  "builtFrom": ["button", "copy-button", "text-shimmer"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": ["api-keys", "webhooks", "integrations"],
+  "entry": "index.ts"
+}
