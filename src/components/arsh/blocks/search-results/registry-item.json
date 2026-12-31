@@ -1,0 +1,15 @@
+{
+  "name": "search-results",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Search Results",
+  "description": "A faceted workspace search page with suggestions, facet counts that follow the query, filter chips, mixed doc, person and file results with highlighted matches, a gliding keyboard cursor and a preview pane.",
+  "categories": ["blocks"],
+  "tags": ["search-results", "faceted-search", "filters", "facets", "highlight", "keyboard-navigation", "skeleton", "no-results", "workspace-search", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "builtFrom": []
+}

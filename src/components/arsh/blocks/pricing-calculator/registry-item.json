@@ -1,0 +1,15 @@
+{
+  "name": "pricing-calculator",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Pricing Calculator",
+  "description": "A seat slider and billing toggle drive plan cards with rolling prices, volume discounts, a moving recommended badge, and a trial summary.",
+  "categories": ["blocks"],
+  "tags": ["pricing-calculator", "seat-pricing", "pricing-plans", "billing-toggle", "volume-discount", "saas-pricing", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "builtFrom": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "settings-command",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Settings Command",
+  "description": "Workspace settings on one scrolling page with a sticky section nav, a search field that grows into a command palette, and an unsaved changes bar.",
+  "categories": ["blocks"],
+  "tags": ["settings-command", "settings", "preferences", "command-palette", "search-settings", "unsaved-changes", "scroll-spy", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "builtFrom": []
+}

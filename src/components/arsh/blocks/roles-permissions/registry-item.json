@@ -1,0 +1,15 @@
+{
+  "name": "roles-permissions",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Roles and Permissions",
+  "description": "A permissions matrix with role columns, collapsible permission groups, group toggles, role duplication and a review bar for unsaved changes.",
+  "categories": ["blocks"],
+  "tags": ["roles-permissions", "permissions-matrix", "rbac", "access-control", "role-editor", "permission-toggles", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "builtFrom": []
+}

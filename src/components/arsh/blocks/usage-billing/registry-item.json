@@ -1,0 +1,15 @@
+{
+  "name": "usage-billing",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Usage Billing",
+  "description": "A usage based billing dashboard with a projected spend line, meters against limits, alerts, and an upgrade that morphs into a confirm sheet.",
+  "categories": ["blocks"],
+  "tags": ["usage-billing", "billing", "usage-meters", "spend-chart", "alerts", "invoices", "upgrade", "rtl", "dark-mode", "motion"],
+  "builtFrom": [],
+  "dependencies": ["motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts"
+}

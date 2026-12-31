@@ -1,0 +1,15 @@
+{
+  "name": "multi-step-form",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Multi-step Form",
+  "description": "A guided form wizard that presents one decision at a time with a progress list, step count, Back and Continue actions, sliding steps, and a success state that preserves progress.",
+  "categories": ["blocks"],
+  "tags": ["multi-step-form", "form-wizard", "step-form", "onboarding-form", "wizard", "progress", "back-continue", "success-state", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "builtFrom": []
+}

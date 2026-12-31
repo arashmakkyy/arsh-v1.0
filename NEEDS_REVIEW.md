@@ -148,3 +148,34 @@ Mirror reflection/geometry match, but demo scene imagery still graphic/cartoon v
 - Branch: `feat/invite-people` @ `5c6342f` (fix 2 final rejected, all 5 gates pass)
 - Defect: team-stack orb visible crescents pale flat washes vs reference saturated pools (orb1 magenta-violet, orb2 pink/cyan split, orb3 blue/cyan); saturated pool centers hidden under overlap, disc-mean Δ≤16 but visible anatomy distinguishable. Tyler orb, RTL, geometry all match.
 - Needs: move saturated secondary pools into visible crescent of each overlapped orb + deepen crescent saturation in quarantine phase (cap lifted, rebuild option).
+
+## layout-morph (block) — quarantined 2026-12-29
+- Branch: `feat/layout-morph` @ `0724292` (fix 2 final rejected under old cap, all 5 gates pass)
+- Defects: maker orbs matte single-hue vs iridescent multi-hue glossy pools (disc-mean Δ up to 43); product photo composition (lamp solid slab vs open-frame shelf, throw folded vs draped fringe, carafe yellow-dominant, dusk dark silhouette vs bright island, chair panel); helix wider/upright blank side faces vs tight rotated cylinder, carousel neighbour −2.4w/+4.9h flatter tilt.
+- Needs: orb pools to sampled means Δ≤15, photo composition pass, helix/carousel 3D fitting in quarantine phase (cap lifted, rebuild option).
+
+## login (block) — quarantined 2026-12-29
+- Branch: `feat/login` @ `022b235` (fix 3 final rejected, all 5 gates pass)
+- Defects: split photo composition (ref horizontal S-ribbon tip ~35% exiting right, sky both top corners, mid-right balustrade, steps to mid-height; ours near-vertical ribbon tip ~55%, sky right half, steps lower-left); account orb pale split disc vs saturated coral core + cyan crescent; mobile header "No account?" hidden at 354 vs ref visible.
+- Needs: dedicated photo-composition pass (crop/fit to reference framing), orb pool pass, mobile breakpoint check in quarantine phase (cap lifted, rebuild option).
+
+## media-player (block) — quarantined 2026-12-30
+- Branch: `feat/media-player` @ `d5a9286` (fix 3 final rejected, all 5 gates pass)
+- Defects: Morning tide cover (ref smooth blue crest right-of-center, smooth peach-pink sky, small sun at barrel center, calm dark sea; ours larger textured teal barrel, orange-red cloud-banded sky, sun low in tunnel mouth); Glass garden cover (ref smaller centered leaf, spadix center-right, modest corner leaves, bright cobalt; ours larger yellow-green edge-to-edge, spadix left-of-center).
+- Needs: dedicated photo-composition pass (crop/fit to reference framing) in quarantine phase (cap lifted, rebuild option).
+
+## notification-preferences (block) — quarantined 2026-12-30
+- Branch: `feat/notification-preferences` @ `322d7ee` (fix3 final, cap-3). All 5 gates pass.
+- Defects: toast actor orb flat pale vs glossy saturated teal-green with cyan rim/highlight; RTL preview subtitle/channel headers left-aligned vs reference inline-start (right) mirror.
+- Quarantine fix: orb rim/gloss anatomy pass + RTL aside alignment, re-shoot toast/rtl.
+
+## offices-map (block) — quarantined 2026-12-30
+- Branch: `feat/offices-map` @ `dff1082` (fix3 final, cap-3). All 5 gates pass.
+- Defects: team orbs matte vs glossy glass (highlight, saturated pool, deep rim, cyan crescent); LA/Sydney/Lisbon/Tokyo photo composition (silver sails/sky wedge, lane pool+bridge, arch+table centered, lantern scale).
+- Quarantine fix: orb anatomy pass + dedicated photo-composition pass (crop/fit), re-shoot all rows. Demo photo assets binary — check before push.
+- profile-page (block) — quarantined 2026-12-30, branch feat/profile-page @ba37640 (fix3 final), all 5 gates pass. Defects: avatar orb matte pastel vs glossy iridescent (specular crown, saturated magenta/pink pools, deep blue-violet edge, defined cyan rim); Northwind cover wide room shot vs close crop (brick+tree left, large blue chairs bottom-cropped, metallic desk right foreground, large red lamp right); mobile evidence overlay. Quarantine phase: orb anatomy + close-crop photo pass + mobile no-overlay, re-shoot light/projects/dark/rtl/mobile.
+- release-readiness (block) — quarantined 2026-12-30, branch feat/release-readiness @f09121e (fix3 final), all 5 gates pass. Defect: owner orbs flat vs glossy (Marcus deeper green core cyan pools dark teal rim; Emma highlight band thin tan crescent). Quarantine phase: orb anatomy identical light/dark, re-shoot light/dark/mobile/ready/rtl/released.
+- prompt-studio (block) — quarantined 2026-12-30, branch feat/prompt-studio @4388290 (fix3 final, cap-3), all 5 gates pass. Defects: versions-menu orbs v4/v1 paler mint thick dark-teal rim, no green core/cyan bottom crescent (ref bright glossy green core upper-right, cyan highlight + bottom crescent, thin rim; v1 brighter than v4); v2 violet pool larger/darker, centre paler. Quarantine phase: orb core/crescent/thin-rim pass, contained violet pool, re-shoot versions-menu.
+- seat-map (block) — quarantined 2026-12-30, branch feat/seat-map @31ee354 (fix3 final, cap-3), all 5 gates pass. Defect: piano thumbnail pale-golden soundboard center/right brighter (mean Δ16,10,9) vs ref dark near-black lid mass top/center, smaller deeper-golden soundboard lower-right, keys lower-left. Quarantine phase: dedicated photo-composition pass (crop/fit or regenerate), match mean tone, re-shoot light/dark/tier-premium/mobile. Demo piano.webp binary — check before push.
+- scroll-story (block) — quarantined 2026-12-30, branch feat/scroll-story @5bf1cd9 (fix3 final, cap-3), all 5 gates pass. Defect: orbs washed/flat (Jasmine pale wash vs saturated pink/magenta cyan bottom; Hannah flat pale-mint vs glossy yellow-green deep teal bottom; Andre violet pools missing Δ15,15,1; Ava paler wash Δ3,11,15). Quarantine phase: orb saturation/gloss/rim anatomy per person identical light/dark, re-shoot light/step2/dark.
+- revenue-globe (block) — quarantined 2026-12-30, branch feat/revenue-globe @a645765 (fix3 final, cap-3), all 5 gates pass. Defects: arc set/phase + city markers (ref short faint arc, larger dark-gray dots; ours long Toronto/Miami arcs, longer stubs, tiny markers); landmass (NA east coast truncated, Greenland detached blob, Africa narrower, Fibonacci spiral vs lat-row dots, denser/darker); HQ label too pale. Quarantine phase: arc/marker anatomy at sample instant, coastline/dot texture, label tone, re-shoot light/dark/rtl/mobile.

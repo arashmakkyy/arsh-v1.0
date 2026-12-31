@@ -1,0 +1,155 @@
+import type { McpDirectoryEntry, McpServer, McpTool } from "./types";
+
+const t = (
+  name: string,
+  access: "read" | "write",
+  tokens: number,
+  enabled = true,
+): McpTool => ({ id: name, name, access, tokens, enabled });
+
+export const SAMPLE_SERVERS: McpServer[] = [
+  {
+    id: "github", name: "GitHub", brand: "github", transport: "remote",
+    endpoint: "https://api.githubcopilot.com/mcp/", status: "connected",
+    permission: "allow-reads",
+    tools: [
+      t("search_code", "read", 420), t("get_pull_request", "read", 290),
+      t("list_issues", "read", 400), t("create_issue", "write", 420),
+      t("create_pull_request", "write", 640),
+      t("merge_pull_request", "write", 360, false),
+    ],
+  },
+  {
+    id: "linear", name: "Linear", brand: "linear", transport: "remote",
+    endpoint: "https://mcp.linear.app/mcp", status: "connected",
+    permission: "allow-reads",
+    tools: [
+      t("list_issues", "read", 310), t("get_issue", "read", 260),
+      t("create_issue", "write", 450), t("update_issue", "write", 480, false),
+      t("list_projects", "read", 260, false),
+    ],
+  },
+  {
+    id: "notion", name: "Notion", brand: "notion", transport: "remote",
+    endpoint: "https://mcp.notion.com/mcp", status: "needs-auth",
+    permission: "ask",
+    scopes: ["Read pages and databases you share", "Create and edit pages"],
+    tools: [
+      t("search", "read", 300), t("get_page", "read", 260),
+      t("create_page", "write", 430, false), t("update_page", "write", 460, false),
+    ],
+  },
+  {
+    id: "slack", name: "Slack", brand: "slack", transport: "remote",
+    endpoint: "https://mcp.slack.com/mcp", status: "connected",
+    permission: "allow-reads",
+    tools: [
+      t("search_messages", "read", 360), t("get_thread", "read", 280, false),
+      t("list_channels", "read", 240), t("post_message", "write", 420),
+    ],
+  },
+  {
+    id: "sentry", name: "Sentry", brand: "sentry", transport: "remote",
+    endpoint: "https://mcp.sentry.dev/mcp", status: "error",
+    error: "tools/list timed out after 30 seconds", permission: "ask",
+    tools: [
+      t("list_issues", "read", 340), t("get_issue", "read", 280),
+      t("resolve_issue", "write", 390, false),
+    ],
+  },
+  {
+    id: "stripe", name: "Stripe", brand: "stripe", transport: "remote",
+    endpoint: "https://mcp.stripe.com", status: "connected",
+    permission: "allow-reads",
+    tools: [
+      t("list_customers", "read", 320), t("list_invoices", "read", 290),
+      t("create_refund", "write", 350, false),
+      t("create_payment_link", "write", 420, false),
+    ],
+  },
+  {
+    id: "postgresql", name: "PostgreSQL", brand: "postgresql",
+    transport: "local", status: "connected", permission: "allow-reads",
+    endpoint: "npx @northwind/mcp-postgres postgres://localhost/analytics",
+    tools: [
+      t("query", "read", 290), t("list_tables", "read", 180),
+      t("describe_table", "read", 260),
+    ],
+  },
+  {
+    id: "figma", name: "Figma", brand: "figma", transport: "local",
+    endpoint: "http://127.0.0.1:3845/mcp", status: "connected",
+    permission: "allow-reads",
+    tools: [
+      t("get_design_context", "read", 610), t("get_screenshot", "read", 240),
+      t("get_variable_defs", "read", 300, false),
+    ],
+  },
+];
+
+const dir = (
+  id: string, name: string, description: string,
+  transport: "remote" | "local", endpoint: string,
+  scopes: string[], tools: McpTool[], auth: "oauth" | "none" = "oauth",
+): McpDirectoryEntry => ({
+  id, name, brand: id, description, transport, endpoint, auth, scopes, tools,
+});
+
+export const SAMPLE_DIRECTORY: McpDirectoryEntry[] = [
+  dir("vercel", "Vercel", "Deployments, build logs and project settings",
+    "remote", "https://mcp.vercel.com",
+    ["Read projects, deployments and build logs", "Create preview deployments"],
+    [t("list_projects", "read", 240), t("list_deployments", "read", 310),
+     t("get_build_logs", "read", 380), t("create_deployment", "write", 460, false),
+     t("promote_deployment", "write", 330, false)]),
+  dir("supabase", "Supabase", "Tables, SQL and edge functions",
+    "remote", "https://mcp.supabase.com/mcp",
+    ["Read tables and schemas", "Run SQL and deploy edge functions"],
+    [t("list_tables", "read", 220), t("execute_sql", "write", 410, false),
+     t("list_edge_functions", "read", 260), t("deploy_edge_function", "write", 480, false)]),
+  dir("datadog", "Datadog", "Metrics, monitors and logs",
+    "remote", "https://mcp.datadoghq.com/mcp",
+    ["Read metrics, monitors and logs", "Create and mute monitors"],
+    [t("query_metrics", "read", 330), t("list_monitors", "read", 270),
+     t("search_logs", "read", 360), t("mute_monitor", "write", 300, false)]),
+  dir("cloudflare", "Cloudflare", "Workers, KV namespaces and DNS records",
+    "remote", "https://mcp.cloudflare.com/mcp",
+    ["Read Workers, KV and DNS records", "Deploy Workers and edit DNS"],
+    [t("list_workers", "read", 250), t("list_kv_namespaces", "read", 230),
+     t("list_dns_records", "read", 280), t("deploy_worker", "write", 470, false)]),
+  dir("googledrive", "Google Drive", "Search and read files in shared drives",
+    "remote", "https://mcp.googleapis.com/drive",
+    ["Search and read files in shared drives", "Create and share files"],
+    [t("search_files", "read", 290), t("read_file", "read", 320),
+     t("create_file", "write", 380, false), t("share_file", "write", 310, false)]),
+  dir("atlassian", "Atlassian", "Jira issues and Confluence pages",
+    "remote", "https://mcp.atlassian.com/v1/mcp",
+    ["Read Jira issues and Confluence pages", "Create and update issues"],
+    [t("search_issues", "read", 340), t("get_issue", "read", 270),
+     t("create_issue", "write", 430, false), t("search_pages", "read", 300)]),
+  dir("hubspot", "HubSpot", "Contacts, companies and deals",
+    "remote", "https://mcp.hubspot.com/mcp",
+    ["Read contacts, companies and deals", "Create and update records"],
+    [t("search_contacts", "read", 300), t("list_deals", "read", 320),
+     t("create_contact", "write", 390, false), t("update_deal", "write", 410, false)]),
+  dir("posthog", "PostHog", "Product analytics, insights and feature flags",
+    "remote", "https://mcp.posthog.com/mcp",
+    ["Read insights and feature flags", "Create flags and cohorts"],
+    [t("query_insights", "read", 370), t("list_feature_flags", "read", 260),
+     t("create_feature_flag", "write", 420, false)]),
+  dir("asana", "Asana", "Tasks, projects and comments",
+    "remote", "https://mcp.asana.com/mcp",
+    ["Read tasks, projects and comments", "Create and assign tasks"],
+    [t("search_tasks", "read", 320), t("list_projects", "read", 250),
+     t("create_task", "write", 400, false), t("add_comment", "write", 330, false)]),
+  dir("airtable", "Airtable", "Bases, tables and records",
+    "remote", "https://mcp.airtable.com/mcp",
+    ["Read bases, tables and records", "Create and update records"],
+    [t("list_bases", "read", 210), t("list_records", "read", 340),
+     t("create_record", "write", 390, false)]),
+  dir("docker", "Docker", "Containers and images on this machine",
+    "local", "npx @northwind/mcp-docker",
+    ["Read containers and images", "Start and stop containers"],
+    [t("list_containers", "read", 240), t("list_images", "read", 220),
+     t("start_container", "write", 300, false)], "none"),
+];

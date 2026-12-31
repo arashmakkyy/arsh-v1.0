@@ -1,0 +1,15 @@
+{
+  "name": "security-settings",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Security Settings",
+  "description": "An account security page with guided two-factor setup (scan, verify, backup codes), password change with strength meter, and active sessions you can revoke.",
+  "categories": ["blocks"],
+  "tags": ["security-settings", "two-factor", "2fa-setup", "totp", "qr-code", "backup-codes", "change-password", "active-sessions", "otp", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "builtFrom": []
+}

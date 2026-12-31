@@ -1,0 +1,15 @@
+{
+  "name": "onboarding-survey",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Onboarding Survey",
+  "description": "A post-signup onboarding survey where each question gets its own step of large option cards, picked with keys 1 to 4 and Enter, then a personalization checklist lands on an editable summary.",
+  "categories": ["blocks"],
+  "tags": ["onboarding-survey", "welcome-survey", "post-signup", "personalization", "role-picker", "team-size", "option-cards", "multi-step-form", "keyboard-shortcuts", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "builtFrom": []
+}
