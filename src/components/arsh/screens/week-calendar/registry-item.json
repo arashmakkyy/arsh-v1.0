@@ -1,0 +1,33 @@
+{
+  "name": "week-calendar",
+  "title": "Week calendar",
+  "kind": "screen",
+  "type": "registry:block",
+  "tier": "pro",
+  "description": "A full calendar app: week, work-week and day grids with drag create, move and resize, invites with RSVP, scheduling and booking links, an agenda panel with world clocks, and calendar overlays by account.",
+  "dependencies": ["@radix-ui/react-dropdown-menu", "lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens", "arsh-brand-icons"],
+  "related": ["month-calendar", "kanban-board"],
+  "files": [
+    { "path": "week-calendar.tsx", "type": "registry:component" },
+    { "path": "grid.tsx", "type": "registry:component" },
+    { "path": "sidebar.tsx", "type": "registry:component" },
+    { "path": "header.tsx", "type": "registry:component" },
+    { "path": "popover.tsx", "type": "registry:component" },
+    { "path": "pages.tsx", "type": "registry:component" },
+    { "path": "ui.tsx", "type": "registry:component" },
+    { "path": "glyphs.tsx", "type": "registry:component" },
+    { "path": "toast.tsx", "type": "registry:component" },
+    { "path": "data.ts", "type": "registry:component" },
+    { "path": "dates.ts", "type": "registry:component" },
+    { "path": "keyboard.ts", "type": "registry:component" },
+    { "path": "labels.ts", "type": "registry:component" },
+    { "path": "orbs.ts", "type": "registry:component" },
+    { "path": "types.ts", "type": "registry:component" },
+    { "path": "cn.ts", "type": "registry:component" },
+    { "path": "motion.ts", "type": "registry:component" },
+    { "path": "brand-icons.ts", "type": "registry:component" },
+    { "path": "index.ts", "type": "registry:component" },
+    { "path": "INTEGRATION.md", "type": "registry:file" }
+  ]
+}

@@ -1,0 +1,21 @@
+import type { WeekCalendarLabels } from "./types";
+export const DEFAULT_LABELS: WeekCalendarLabels = {
+  newEvent: "New event", jumpToDate: "Jump to date", calendars: "Calendars", people: "People",
+  today: "Today", week: "Week", workWeek: "Work week", day: "Day", threeDays: "3 days", agenda: "Agenda",
+  allDay: "All day", calendar: "Calendar", invites: "Invites", scheduling: "Scheduling",
+  sundayStart: "Sunday start", personalOnly: "Personal only",
+  collapseSidebar: "Collapse sidebar", expandSidebar: "Expand sidebar",
+  showAgenda: "Show agenda", hideAgenda: "Hide agenda",
+  previousWeek: "Previous week", nextWeek: "Next week",
+  previousMonth: "Previous month", nextMonth: "Next month",
+  addTitle: "Add title", save: "Save", cancel: "Cancel",
+  pressEnterToSave: "Press Enter to save", deleteEvent: "Delete", done: "Done",
+  going: "Going?", yes: "Yes", maybe: "Maybe", no: "No",
+  copyLink: "Copy link", copied: "Copied", organizer: "Organizer", waiting: "waiting",
+  peopleCount: "people", signOut: "Sign out", timeZones: "Time zones", localTime: "Local time",
+  waitingForYou: "Waiting for you", replies: "Replies to your meetings",
+  decline: "Decline", accept: "Accept", bookingLinks: "Booking links", newLink: "New link",
+  weeklyHours: "Weekly hours", unavailable: "Unavailable", bookedNextWeek: "Booked next week",
+  paused: "Paused", eventDeleted: "Event deleted", undo: "Undo",
+  showCalendar: "Show", invitedYou: "invited you",
+};

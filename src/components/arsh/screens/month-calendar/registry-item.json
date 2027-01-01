@@ -1,0 +1,53 @@
+{
+  "name": "month-calendar",
+  "type": "registry:block",
+  "kind": "screen",
+  "tier": "pro",
+  "title": "Month Calendar",
+  "description": "A complete calendar app with a month grid, event chips and overflow, a docked day panel with busy time, guests, video links and free gaps that can be blocked as focus time, plus calendar and text filters, drag rescheduling, invitations, upcoming events and teammate views.",
+  "categories": [
+    "calendar",
+    "scheduling",
+    "productivity"
+  ],
+  "tags": [
+    "calendar",
+    "month view",
+    "month calendar",
+    "calendar app",
+    "events",
+    "multi-day",
+    "day panel",
+    "invitations",
+    "rsvp",
+    "focus time",
+    "drag to reschedule",
+    "schedule",
+    "planner",
+    "rtl",
+    "motion"
+  ],
+  "builtFrom": [
+    "calendar",
+    "popover",
+    "checkbox",
+    "button"
+  ],
+  "dependencies": [
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-dropdown-menu",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "arsh-brand-icons"
+  ],
+  "related": [
+    "week-calendar",
+    "availability-picker",
+    "gantt-timeline"
+  ],
+  "entry": "index.ts"
+}

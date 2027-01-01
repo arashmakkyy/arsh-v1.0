@@ -1,0 +1,18 @@
+{
+  "name": "product-listing",
+  "type": "registry:block",
+  "kind": "screen",
+  "tier": "pro",
+  "title": "Product Listing",
+  "description": "A store admin products screen with collections and sales channels in the sidebar, status tabs and filters, a photo grid or drag-reorder list with live inventory totals, and a details panel that edits price, stock per size, status and channels in place, plus bulk actions with undo.",
+  "categories": ["commerce", "admin", "catalog"],
+  "tags": [
+    "products", "product listing", "store admin", "inventory", "collections",
+    "sales channels", "bulk actions", "ecommerce", "rtl", "motion"
+  ],
+  "builtFrom": ["popover", "dropdown-menu", "checkbox", "switch", "button"],
+  "dependencies": ["lucide-react", "tailwind-merge"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": ["product-detail", "cart-drawer", "invoice-studio"],
+  "entry": "index.ts"
+}

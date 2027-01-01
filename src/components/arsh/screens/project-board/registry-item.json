@@ -1,0 +1,52 @@
+{
+  "builtFrom": [
+    "tabs",
+    "dropdown-menu",
+    "dialog",
+    "checkbox",
+    "button",
+    "avatar"
+  ],
+  "categories": [
+    "productivity",
+    "project management",
+    "tasks"
+  ],
+  "dependencies": [
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-dropdown-menu",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "description": "A full project overview screen with a portfolio sidebar, live progress stats, a milestone track that picks the task list, stage-grouped tasks with filters and drag to reorder, a filterable activity log, and a details panel for the team, links and in-place task editing with subtasks and comments.",
+  "entry": "index.ts",
+  "kind": "screen",
+  "name": "project-board",
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "arsh-brand-icons"
+  ],
+  "related": [
+    "kanban-board",
+    "gantt-timeline",
+    "inbox-triage"
+  ],
+  "tags": [
+    "project board",
+    "project management",
+    "tasks",
+    "milestones",
+    "kanban",
+    "activity feed",
+    "inbox",
+    "my tasks",
+    "team",
+    "drag to reorder",
+    "rtl",
+    "motion"
+  ],
+  "tier": "pro",
+  "title": "Project Board",
+  "type": "registry:block"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "kanban-board",
+  "type": "registry:block",
+  "kind": "screen",
+  "tier": "pro",
+  "title": "Kanban board",
+  "description": "An issue board with project, cycle and personal views in the sidebar, priority, label and assignee filters, physical drag and drop with WIP limits, assignee swimlanes, and an issue details panel with properties, sub-issues, linked pull requests and activity.",
+  "categories": ["project-management", "issues", "admin"],
+  "tags": ["kanban", "issue tracker", "drag and drop", "swimlanes", "wip limits", "cycle", "keyboard", "rtl", "motion"],
+  "builtFrom": ["avatar", "button"],
+  "dependencies": [
+    "@radix-ui/react-dropdown-menu",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": ["arsh-motion-tokens", "arsh-brand-icons"],
+  "related": ["inbox-triage", "sidebar", "task-breakdown"],
+  "entry": "index.ts"
+}

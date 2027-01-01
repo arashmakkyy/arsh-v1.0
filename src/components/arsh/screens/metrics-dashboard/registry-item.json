@@ -1,0 +1,15 @@
+{
+  "name": "metrics-dashboard",
+  "type": "registry:block",
+  "kind": "screen",
+  "tier": "pro",
+  "title": "Metrics Dashboard",
+  "description": "A complete product analytics app with sites, saved views, a date range and filters. Five KPI tabs sit over one chart you can drag to zoom, with breakdowns by page, source, location and device, goals, sortable tables, and a detail panel for any row.",
+  "categories": ["analytics", "dashboard", "metrics"],
+  "tags": ["web analytics", "kpi dashboard", "filters", "saved views", "traffic", "rtl", "motion"],
+  "builtFrom": ["motion"],
+  "dependencies": ["@radix-ui/react-dropdown-menu", "@radix-ui/react-popover", "lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens", "arsh-brand-icons"],
+  "related": ["metric-explorer", "revenue-explorer", "inbox-triage"],
+  "entry": "index.ts"
+}
