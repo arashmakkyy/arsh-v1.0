@@ -1,0 +1,23 @@
+{
+  "name": "inbox-triage",
+  "type": "registry:block",
+  "kind": "screen",
+  "tier": "pro",
+  "title": "Inbox triage",
+  "description": "A support inbox where a team assigns, snoozes, resolves and replies to customer conversations, with queues, labels and team load in the sidebar and the customer's billing, tags and linked issue beside the thread. Bulk select rows, triage from the keyboard with J, K, E and H, and undo any move.",
+  "categories": ["support", "inbox", "admin"],
+  "tags": ["support inbox", "helpdesk", "email triage", "shared inbox", "ticket queue", "assign snooze resolve", "keyboard", "rtl", "motion"],
+  "builtFrom": ["avatar", "button"],
+  "dependencies": [
+    "@radix-ui/react-checkbox",
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-dropdown-menu",
+    "@radix-ui/react-switch",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "registryDependencies": ["arsh-motion-tokens", "arsh-brand-icons"],
+  "related": ["support-conversation", "notification-center", "sidebar"],
+  "entry": "index.ts"
+}

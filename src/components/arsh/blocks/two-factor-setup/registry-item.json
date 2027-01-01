@@ -1,0 +1,15 @@
+{
+  "name": "two-factor-setup",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Two-Factor Setup",
+  "description": "A three-step authenticator setup card: scan a real TOTP QR code, confirm the 6-digit code, save backup codes, then an enabled state, all in one fixed-size card.",
+  "categories": ["blocks"],
+  "tags": ["two-factor-setup", "2fa", "totp", "authenticator", "qr-code", "backup-codes", "otp", "security", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "tailwind-merge"],
+  "registryDependencies": ["arsh-brand-icons"],
+  "related": ["security-settings", "otp-input"],
+  "entry": "index.ts",
+  "builtFrom": []
+}

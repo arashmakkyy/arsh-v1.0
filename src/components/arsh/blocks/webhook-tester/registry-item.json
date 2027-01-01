@@ -1,0 +1,15 @@
+{
+  "name": "webhook-tester",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Webhook Tester",
+  "description": "Developer webhook tester: pick an event, edit its JSON payload, send a signed test event, then read the response body, headers and exact request, with retry for failed deliveries.",
+  "categories": ["blocks"],
+  "tags": ["webhook-tester", "test-webhook", "hmac-signature", "json-editor", "delivery-log", "developer-settings", "rtl", "dark-mode", "motion"],
+  "builtFrom": ["button", "copy-button", "kbd", "text-shimmer"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-brand-icons", "arsh-motion-tokens"],
+  "related": ["webhooks", "api-keys", "copy-button", "kbd"],
+  "entry": "index.ts"
+}

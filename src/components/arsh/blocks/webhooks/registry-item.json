@@ -1,0 +1,15 @@
+{
+  "name": "webhooks",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Webhooks",
+  "description": "A webhooks console with delivery history, a payload inspector and retries that roll the rate.",
+  "categories": ["blocks"],
+  "tags": ["webhooks", "developer-settings", "deliveries", "payload-inspector", "retry", "rtl", "dark-mode", "motion"],
+  "builtFrom": ["badge", "button", "checkbox", "copy-button", "input", "avatar"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": ["api-keys", "integrations", "copy-button", "env-variables"],
+  "entry": "index.ts"
+}

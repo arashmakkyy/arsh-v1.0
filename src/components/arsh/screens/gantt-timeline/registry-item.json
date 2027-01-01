@@ -1,0 +1,15 @@
+{
+  "name": "gantt-timeline",
+  "type": "registry:block",
+  "kind": "screen",
+  "tier": "pro",
+  "title": "Gantt Timeline",
+  "description": "A roadmap app screen where you drag gantt bars to reschedule, follow dependency arrows past a today line, zoom by day, week or month, and group by phase, team or owner. Selecting a task opens a details panel for owner, dates and progress, and the same plan also shows as a sortable list and an updates feed.",
+  "categories": ["project-management", "planning", "roadmap"],
+  "tags": ["gantt", "timeline", "roadmap", "drag to reschedule", "dependencies", "group by team", "rtl", "motion"],
+  "builtFrom": ["motion"],
+  "dependencies": ["lucide-react", "motion"],
+  "registryDependencies": ["arsh-motion-tokens", "arsh-brand-icons"],
+  "related": ["project-board", "kanban-board", "week-calendar"],
+  "entry": "index.ts"
+}

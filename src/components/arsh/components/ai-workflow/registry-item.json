@@ -1,0 +1,38 @@
+{
+  "builtFrom": [],
+  "categories": [
+    "ai",
+    "automation"
+  ],
+  "dependencies": [
+    "motion",
+    "lucide-react",
+    "@radix-ui/react-popover"
+  ],
+  "description": "A compact automation builder card where a trigger, an AI step, a branch and app actions sit on one hairline rail, with a test run that opens each step output inline and a command menu for adding steps.",
+  "entry": "index.ts",
+  "kind": "component",
+  "name": "ai-workflow",
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "arsh-brand-icons"
+  ],
+  "related": [
+    "agent-run",
+    "agent-plan",
+    "tool-call",
+    "connector-setup"
+  ],
+  "tags": [
+    "workflow builder",
+    "automation",
+    "trigger",
+    "branch",
+    "test run",
+    "integration",
+    "rtl"
+  ],
+  "tier": "pro",
+  "title": "AI workflow",
+  "type": "registry:ui"
+}

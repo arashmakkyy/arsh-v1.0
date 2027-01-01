@@ -1,0 +1,53 @@
+{
+  "name": "invoice-studio",
+  "type": "registry:block",
+  "kind": "screen",
+  "tier": "pro",
+  "title": "Invoice Studio",
+  "description": "A full invoicing app: invoices grouped by status beside the invoice itself, edited in place on the page with live totals, with client, terms, tax and payment methods in a details panel and a send dialog. Drag lines to reorder them, record payments or send reminders, and undo any change.",
+  "categories": [
+    "billing",
+    "invoicing",
+    "finance"
+  ],
+  "tags": [
+    "invoice editor",
+    "invoice list",
+    "send invoice dialog",
+    "line items drag reorder",
+    "billing app",
+    "receivables",
+    "rtl",
+    "motion"
+  ],
+  "builtFrom": [
+    "input",
+    "button",
+    "search-field",
+    "select",
+    "segmented-control",
+    "switch",
+    "checkbox",
+    "badge",
+    "tooltip",
+    "animated-counter"
+  ],
+  "dependencies": [
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-select",
+    "@radix-ui/react-switch",
+    "@radix-ui/react-tooltip",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "arsh-motion-tokens",
+    "arsh-brand-icons"
+  ],
+  "related": [
+    "billing-overview",
+    "checkout-summary",
+    "usage-billing"
+  ],
+  "entry": "index.ts"
+}

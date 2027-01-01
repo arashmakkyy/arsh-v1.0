@@ -1,0 +1,15 @@
+{
+  "name": "usage-pricing",
+  "type": "registry:block",
+  "kind": "block",
+  "tier": "pro",
+  "title": "Usage Pricing",
+  "description": "A pricing calculator that finds your plan as you drag seats and traffic, with a monthly or yearly toggle, plan features, and a cost breakdown.",
+  "categories": ["blocks"],
+  "tags": ["usage-pricing", "pricing-calculator", "seat-pricing", "plan-recommender", "billing-toggle", "saas-pricing", "rtl", "dark-mode", "motion"],
+  "dependencies": ["lucide-react", "motion", "tailwind-merge"],
+  "registryDependencies": ["arsh-motion-tokens"],
+  "related": [],
+  "entry": "index.ts",
+  "builtFrom": []
+}
